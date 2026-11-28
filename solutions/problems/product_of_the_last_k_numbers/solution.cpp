@@ -1,11 +1,10 @@
 class ProductOfNumbers {
 private:
-    vector<long long> prefix;
+    vector<int> prefix;
 public:
     ProductOfNumbers() {
         prefix.push_back(1);
     }
-    
     void add(int num) {
         if (num == 0) {
             prefix.clear();
@@ -23,7 +22,7 @@ public:
             return 0;
         }
         
-        return static_cast<int>(prefix[n - 1] / prefix[n - 1 - k]);
+        return prefix[n - 1] / prefix[n - 1 - k];
     }
 };
 
