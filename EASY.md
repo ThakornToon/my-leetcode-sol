@@ -1,4 +1,4 @@
-# 🟢 LeetCode Easy Problems (357)
+# 🟢 LeetCode Easy Problems (359)
 
 [⬅️ Back to All Problems](./README.md) | [Problems by Topics 📚](./TOPICS.md) | [Medium Problems 🟡](./MEDIUM.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -330,8 +330,10 @@
 | 2022 | Convert 1D Array Into 2D Array | `Array`, `Matrix`, `Simulation` | [Code](./solutions/problems/convert_1d_array_into_2d_array) |
 | 2078 | Two Furthest Houses With Different Colors | `Array`, `Greedy` | [Code](./solutions/problems/two_furthest_houses_with_different_colors) |
 | 2089 | Find Target Indices After Sorting Array | `Array`, `Binary Search`, `Sorting` | [Code](./solutions/problems/find_target_indices_after_sorting_array) |
+| 2124 | Check if All A's Appears Before All B's | `String` | [Code](./solutions/problems/check_if_all_a%27s_appears_before_all_b%27s) |
 | 2144 | Minimum Cost of Buying Candies With Discount | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/minimum_cost_of_buying_candies_with_discount) |
 | 2220 | Minimum Bit Flips to Convert Number | `Bit Manipulation` | [Code](./solutions/problems/minimum_bit_flips_to_convert_number) |
+| 2243 | Calculate Digit Sum of a String | `String`, `Simulation` | [Code](./solutions/problems/calculate_digit_sum_of_a_string) |
 | 2287 | Rearrange Characters to Make Target String | `Hash Table`, `String`, `Counting` | [Code](./solutions/problems/rearrange_characters_to_make_target_string) |
 | 2409 | Count Days Spent Together | `Math`, `String` | [Code](./solutions/problems/count_days_spent_together) |
 | 2515 | Shortest Distance to Target String in a Circular Array | `Array`, `String` | [Code](./solutions/problems/shortest_distance_to_target_string_in_a_circular_array) |

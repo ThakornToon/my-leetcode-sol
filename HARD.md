@@ -1,4 +1,4 @@
-# 🔴 LeetCode Hard Problems (198)
+# 🔴 LeetCode Hard Problems (203)
 
 [Easy Problems 🟢](./EASY.md) | [Medium Problems 🟡](./MEDIUM.md) | [Problems by Topics 📚](./TOPICS.md) | [⬅️ Back to All Problems](./README.md)
 
@@ -52,8 +52,11 @@
 | 403 | Frog Jump | `Array`, `Dynamic Programming` | [Code](./solutions/problems/frog_jump) |
 | 410 | Split Array Largest Sum | `Array`, `Binary Search`, `Dynamic Programming`, `Greedy`, `Prefix Sum` | [Code](./solutions/problems/split_array_largest_sum) |
 | 420 | Strong Password Checker | `String`, `Greedy`, `Heap (Priority Queue)` | [Code](./solutions/problems/strong_password_checker) |
+| 432 | All O`one Data Structure | `Hash Table`, `Linked List`, `Design`, `Doubly-Linked List` | [Code](./solutions/problems/all_o%60one_data_structure) |
 | 440 | K-th Smallest in Lexicographical Order | `Trie` | [Code](./solutions/problems/k-th_smallest_in_lexicographical_order) |
+| 446 | Arithmetic Slices II - Subsequence | `Array`, `Dynamic Programming` | [Code](./solutions/problems/arithmetic_slices_ii_-_subsequence) |
 | 458 | Poor Pigs | `Math`, `Dynamic Programming`, `Combinatorics` | [Code](./solutions/problems/poor_pigs) |
+| 460 | LFU Cache | `Hash Table`, `Linked List`, `Design`, `Doubly-Linked List` | [Code](./solutions/problems/lfu_cache) |
 | 466 | Count The Repetitions | `Two Pointers`, `String`, `Dynamic Programming` | [Code](./solutions/problems/count_the_repetitions) |
 | 479 | Largest Palindrome Product | `Math`, `Enumeration` | [Code](./solutions/problems/largest_palindrome_product) |
 | 480 | Sliding Window Median | `Array`, `Hash Table`, `Sliding Window`, `Heap (Priority Queue)`, `Treap` | [Code](./solutions/problems/sliding_window_median) |
@@ -192,7 +195,9 @@
 | 2267 | Check if There Is a Valid Parentheses String Path | `Array`, `Dynamic Programming`, `Matrix`, `Bracket Sequences` | [Code](./solutions/problems/_check_if_there_is_a_valid_parentheses_string_path) |
 | 2484 | Count Palindromic Subsequences | `String`, `Dynamic Programming` | [Code](./solutions/problems/count_palindromic_subsequences) |
 | 2897 | Apply Operations on Array to Maximize Sum of Squares | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [Code](./solutions/problems/apply_operations_on_array_to_maximize_sum_of_squares) |
+| 2911 | Minimum Changes to Make K Semi-palindromes | `Two Pointers`, `String`, `Dynamic Programming` | [Code](./solutions/problems/minimum_changes_to_make_k_semi-palindromes) |
 | 3013 | Divide an Array Into Subarrays With Minimum Cost II | `Array`, `Hash Table`, `Sliding Window`, `Heap (Priority Queue)` | [Code](./solutions/problems/divide_an_array_into_subarrays_with_minimum_cost_ii) |
+| 3041 | Maximize Consecutive Elements in an Array After Modification | `Array`, `Dynamic Programming`, `Sorting` | [Code](./solutions/problems/maximize_consecutive_elements_in_an_array_after_modification) |
 | 3093 | Longest Common Suffix Queries | `Array`, `String`, `Trie` | [Code](./solutions/problems/longest_common_suffix_queries) |
 | 3161 | Block Placement Queries | `Array`, `Binary Search`, `Binary Indexed Tree`, `Segment Tree`, `Ordered Set` | [Code](./solutions/problems/block_placement_queries) |
 | 3420 | Count Non-Decreasing Subarrays After K Operations | `Array`, `Stack`, `Segment Tree`, `Queue`, `Sliding Window`, `Monotonic Stack`, `Monotonic Queue` | [Code](./solutions/problems/count_non-decreasing_subarrays_after_k_operations) |

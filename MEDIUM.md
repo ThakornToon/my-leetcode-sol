@@ -1,4 +1,4 @@
-# 🟡 LeetCode Medium Problems (663)
+# 🟡 LeetCode Medium Problems (671)
 
 [Easy Problems 🟢](./EASY.md) | [⬅️ Back to All Problems](./README.md) | [Problems by Topics 📚](./TOPICS.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -158,6 +158,8 @@
 | 376 | Wiggle Subsequence | `Array`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/wiggle_subsequence) |
 | 377 | Combination Sum IV | `Array`, `Dynamic Programming` | [Code](./solutions/problems/combination_sum_iv) |
 | 378 | Kth Smallest Element in a Sorted Matrix | `Array`, `Binary Search`, `Sorting`, `Heap (Priority Queue)`, `Matrix` | [Code](./solutions/problems/kth_smallest_element_in_a_sorted_matrix) |
+| 382 | Linked List Random Node | `Linked List`, `Math`, `Reservoir Sampling`, `Randomized` | [Code](./solutions/problems/linked_list_random_node) |
+| 384 | Shuffle an Array | `Array`, `Math`, `Design`, `Randomized` | [Code](./solutions/problems/shuffle_an_array) |
 | 385 | Mini Parser | `String`, `Stack`, `Depth-First Search` | [Code](./solutions/problems/mini_parser) |
 | 386 | Lexicographical Numbers | `Depth-First Search`, `Trie` | [Code](./solutions/problems/lexicographical_numbers) |
 | 388 | Longest Absolute File Path | `String`, `Stack`, `Depth-First Search` | [Code](./solutions/problems/longest_absolute_file_path) |
@@ -167,6 +169,7 @@
 | 395 | Longest Substring with At Least K Repeating Characters | `Hash Table`, `String`, `Divide and Conquer`, `Sliding Window` | [Code](./solutions/problems/longest_substring_with_at_least_k_repeating_characters) |
 | 396 | Rotate Function | `Array`, `Math`, `Dynamic Programming` | [Code](./solutions/problems/rotate_function) |
 | 397 | Integer Replacement | `Dynamic Programming`, `Greedy`, `Bit Manipulation`, `Memoization` | [Code](./solutions/problems/integer_replacement) |
+| 398 | Random Pick Index | `Hash Table`, `Math`, `Reservoir Sampling`, `Randomized` | [Code](./solutions/problems/random_pick_index) |
 | 399 | Evaluate Division | `Array`, `String`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Graph Theory`, `Shortest Path`, `Bellman–Ford Algorithm`, `Floyd–Warshall Algorithm` | [Code](./solutions/problems/evaluate_division) |
 | 400 | Nth Digit | `Math`, `Binary Search` | [Code](./solutions/problems/nth_digit) |
 | 402 | Remove K Digits | `String`, `Stack`, `Greedy`, `Monotonic Stack` | [Code](./solutions/problems/remove_k_digits) |
@@ -175,8 +178,10 @@
 | 416 | Partition Equal Subset Sum | `Array`, `Dynamic Programming`, `Knapsack Problem`, `0-1 Knapsack` | [Code](./solutions/problems/partition_equal_subset_sum) |
 | 417 | Pacific Atlantic Water Flow | `Array`, `Depth-First Search`, `Breadth-First Search`, `Matrix` | [Code](./solutions/problems/pacific_atlantic_water_flow) |
 | 419 | Battleships in a Board | `Array`, `Depth-First Search`, `Matrix` | [Code](./solutions/problems/battleships_in_a_board) |
+| 421 | Maximum XOR of Two Numbers in an Array | `Array`, `Hash Table`, `Bit Manipulation`, `Trie` | [Code](./solutions/problems/maximum_xor_of_two_numbers_in_an_array) |
 | 423 | Reconstruct Original Digits from English | `Hash Table`, `Math`, `String` | [Code](./solutions/problems/reconstruct_original_digits_from_english) |
 | 424 | Longest Repeating Character Replacement | `Hash Table`, `String`, `Sliding Window` | [Code](./solutions/problems/longest_repeating_character_replacement) |
+| 429 | N-ary Tree Level Order Traversal | `Tree`, `Breadth-First Search` | [Code](./solutions/problems/n-ary_tree_level_order_traversal) |
 | 430 | Flatten a Multilevel Doubly Linked List | `Linked List`, `Depth-First Search`, `Doubly-Linked List` | [Code](./solutions/problems/flatten_a_multilevel_doubly_linked_list) |
 | 433 | Minimum Genetic Mutation | `Hash Table`, `String`, `Breadth-First Search`, `Bidirectional Search` | [Code](./solutions/problems/minimum_genetic_mutation) |
 | 435 | Non-overlapping Intervals | `Array`, `Dynamic Programming`, `Greedy`, `Sorting` | [Code](./solutions/problems/non-overlapping_intervals) |
@@ -620,6 +625,7 @@
 | 2161 | Partition Array According to Given Pivot | `Array`, `Two Pointers`, `Simulation` | [Code](./solutions/problems/partition_array_according_to_given_pivot) |
 | 2333 | Minimum Sum of Squared Difference | `Array`, `Binary Search`, `Greedy`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/minimum_sum_of_squared_difference) |
 | 2452 | Words Within Two Edits of Dictionary | `Array`, `String`, `Trie` | [Code](./solutions/problems/words_within_two_edits_of_dictionary) |
+| 2567 | Minimum Score by Changing Two Elements | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/minimum_score_by_changing_two_elements) |
 | 2596 | Check Knight Tour Configuration | `Array`, `Depth-First Search`, `Breadth-First Search`, `Matrix`, `Simulation` | [Code](./solutions/problems/check_knight_tour_configuration) |
 | 2615 | Sum of Distances | `Array`, `Hash Table`, `Prefix Sum` | [Code](./solutions/problems/sum_of_distances) |
 | 2657 | Find the Prefix Common Array of Two Arrays | `Array`, `Hash Table`, `Bit Manipulation` | [Code](./solutions/problems/find_the_prefix_common_array_of_two_arrays) |
@@ -627,6 +633,7 @@
 | 2770 | Maximum Number of Jumps to Reach the Last Index | `Array`, `Dynamic Programming` | [Code](./solutions/problems/maximum_number_of_jumps_to_reach_the_last_index) |
 | 2840 | Check if Strings Can be Made Equal With Operations II | `Hash Table`, `String`, `Sorting` | [Code](./solutions/problems/check_if_strings_can_be_made_equal_with_operations_ii) |
 | 2906 | Construct Product Matrix | `Array`, `Matrix`, `Prefix Sum` | [Code](./solutions/problems/construct_product_matrix) |
+| 2914 | Minimum Number of Changes to Make Binary String Beautiful | `String` | [Code](./solutions/problems/minimum_number_of_changes_to_make_binary_string_beautiful) |
 | 2943 | Maximize Area of Square Hole in Grid | `Array`, `Sorting` | [Code](./solutions/problems/maximize_area_of_square_hole_in_grid) |
 | 2952 | Minimum Number of Coins to be Added | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/minimum_number_of_coins_to_be_added) |
 | 2975 | Maximum Square Area by Removing Fences From a Field | `Array`, `Hash Table`, `Enumeration` | [Code](./solutions/problems/maximum_square_area_by_removing_fences_from_a_field) |
@@ -636,6 +643,7 @@
 | 3121 | Count the Number of Special Characters II | `Hash Table`, `String` | [Code](./solutions/problems/count_the_number_of_special_characters_ii) |
 | 3212 | Count Submatrices With Equal Frequency of X and Y | `Array`, `Matrix`, `Prefix Sum` | [Code](./solutions/problems/count_submatrices_with_equal_frequency_of_x_and_y) |
 | 3315 | Construct the Minimum Bitwise Array II | `Array`, `Bit Manipulation` | [Code](./solutions/problems/construct_the_minimum_bitwise_array_ii) |
+| 3331 | Find Subtree Sizes After Changes | `Array`, `Hash Table`, `String`, `Tree`, `Depth-First Search` | [Code](./solutions/problems/find_subtree_sizes_after_changes) |
 | 3418 | Maximum Amount of Money Robot Can Earn | `Array`, `Dynamic Programming`, `Matrix` | [Code](./solutions/problems/maximum_amount_of_money_robot_can_earn) |
 | 3453 | Separate Squares I | `Array`, `Binary Search` | [Code](./solutions/problems/separate_squares_i) |
 | 3488 | Closest Equal Element Queries | `Array`, `Hash Table`, `Binary Search` | [Code](./solutions/problems/closest_equal_element_queries) |
