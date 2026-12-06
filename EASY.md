@@ -1,4 +1,4 @@
-# 🟢 LeetCode Easy Problems (359)
+# 🟢 LeetCode Easy Problems (362)
 
 [⬅️ Back to All Problems](./README.md) | [Problems by Topics 📚](./TOPICS.md) | [Medium Problems 🟡](./MEDIUM.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -141,6 +141,8 @@
 | 700 | Search in a Binary Search Tree | `Tree`, `Binary Search Tree`, `Binary Tree` | [Code](./solutions/problems/search_in_a_binary_search_tree) |
 | 703 | Kth Largest Element in a Stream | `Tree`, `Design`, `Binary Search Tree`, `Heap (Priority Queue)`, `Binary Tree`, `Data Stream` | [Code](./solutions/problems/kth_largest_element_in_a_stream) |
 | 704 | Binary Search | `Array`, `Binary Search` | [Code](./solutions/problems/binary_search) |
+| 705 | Design HashSet | `Array`, `Hash Table`, `Linked List`, `Design`, `Hash Function` | [Code](./solutions/problems/design_hashset) |
+| 706 | Design HashMap | `Array`, `Hash Table`, `Linked List`, `Design`, `Hash Function` | [Code](./solutions/problems/design_hashmap) |
 | 709 | To Lower Case | `String` | [Code](./solutions/problems/to_lower_case) |
 | 717 | 1-bit and 2-bit Characters | `Array` | [Code](./solutions/problems/1-bit_and_2-bit_characters) |
 | 724 | Find Pivot Index | `Array`, `Prefix Sum` | [Code](./solutions/problems/find_pivot_index) |
@@ -354,6 +356,7 @@
 | 3360 | Stone Removal Game | `Math`, `Simulation` | [Code](./solutions/problems/stone_removal_game) |
 | 3364 | Minimum Positive Sum Subarray | `Array`, `Sliding Window`, `Prefix Sum` | [Code](./solutions/problems/minimum_positive_sum_subarray_) |
 | 3379 | Transformed Array | `Array`, `Simulation` | [Code](./solutions/problems/transformed_array) |
+| 3411 | Maximum Subarray With Equal Products | `Array`, `Math`, `Sliding Window`, `Enumeration`, `Number Theory` | [Code](./solutions/problems/maximum_subarray_with_equal_products) |
 | 3507 | Minimum Pair Removal to Sort Array I | `Array`, `Hash Table`, `Linked List`, `Heap (Priority Queue)`, `Simulation`, `Doubly-Linked List`, `Ordered Set` | [Code](./solutions/problems/minimum_pair_removal_to_sort_array_i) |
 | 3633 | Earliest Finish Time for Land and Water Rides I | `Array`, `Two Pointers`, `Binary Search`, `Greedy`, `Sorting` | [Code](./solutions/problems/earliest_finish_time_for_land_and_water_rides_i) |
 | 3637 | Trionic Array I | `Array` | [Code](./solutions/problems/trionic_array_i) |

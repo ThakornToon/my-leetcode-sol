@@ -1,4 +1,4 @@
-# 🔴 LeetCode Hard Problems (203)
+# 🔴 LeetCode Hard Problems (205)
 
 [Easy Problems 🟢](./EASY.md) | [Medium Problems 🟡](./MEDIUM.md) | [Problems by Topics 📚](./TOPICS.md) | [⬅️ Back to All Problems](./README.md)
 
@@ -192,6 +192,7 @@
 | 1755 | Closest Subsequence Sum | `Array`, `Two Pointers`, `Dynamic Programming`, `Bit Manipulation`, `Meet in the Middle`, `Sorting`, `Bitmask` | [Code](./solutions/problems/closest_subsequence_sum) |
 | 1770 | Maximum Score from Performing Multiplication Operations | `Array`, `Dynamic Programming` | [Code](./solutions/problems/maximum_score_from_performing_multiplication_operations) |
 | 1872 | Stone Game VIII | `Array`, `Math`, `Dynamic Programming`, `Minimax`, `Prefix Sum`, `Game Theory`, `Zero-Sum Game` | [Code](./solutions/problems/stone_game_viii) |
+| 2076 | Process Restricted Friend Requests | `Union-Find`, `Graph Theory` | [Code](./solutions/problems/process_restricted_friend_requests) |
 | 2267 | Check if There Is a Valid Parentheses String Path | `Array`, `Dynamic Programming`, `Matrix`, `Bracket Sequences` | [Code](./solutions/problems/_check_if_there_is_a_valid_parentheses_string_path) |
 | 2484 | Count Palindromic Subsequences | `String`, `Dynamic Programming` | [Code](./solutions/problems/count_palindromic_subsequences) |
 | 2897 | Apply Operations on Array to Maximize Sum of Squares | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [Code](./solutions/problems/apply_operations_on_array_to_maximize_sum_of_squares) |
@@ -207,3 +208,4 @@
 | 3699 | Number of ZigZag Arrays I | `Dynamic Programming`, `Prefix Sum` | [Code](./solutions/problems/number_of_zigzag_arrays_i) |
 | 3753 | Total Waviness of Numbers in Range II | `Math`, `Dynamic Programming` | [Code](./solutions/problems/total_waviness_of_numbers_in_range_ii) |
 | 3886 | Sum of Sortable Integers | `Array`, `Math`, `Sorting`, `Enumeration` | [Code](./solutions/problems/sum_of_sortable_integers) |
+| 3934 | Smallest Unique Subarray | `Array`, `Hash Table`, `Binary Search`, `Rolling Hash`, `Suffix Array`, `Hash Function` | [Code](./solutions/problems/smallest_unique_subarray) |

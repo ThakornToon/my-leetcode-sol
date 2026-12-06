@@ -1,4 +1,4 @@
-# 🟡 LeetCode Medium Problems (671)
+# 🟡 LeetCode Medium Problems (676)
 
 [Easy Problems 🟢](./EASY.md) | [⬅️ Back to All Problems](./README.md) | [Problems by Topics 📚](./TOPICS.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -258,6 +258,7 @@
 | 648 | Replace Words | `Array`, `Hash Table`, `String`, `Trie` | [Code](./solutions/problems/replace_words) |
 | 649 | Dota2 Senate | `String`, `Greedy`, `Queue` | [Code](./solutions/problems/dota2_senate) |
 | 650 | 2 Keys Keyboard | `Math`, `Dynamic Programming` | [Code](./solutions/problems/2_keys_keyboard) |
+| 652 | Find Duplicate Subtrees | `Hash Table`, `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/find_duplicate_subtrees) |
 | 654 | Maximum Binary Tree | `Array`, `Divide and Conquer`, `Stack`, `Tree`, `Monotonic Stack`, `Binary Tree`, `Cartesian Tree` | [Code](./solutions/problems/maximum_binary_tree) |
 | 655 | Print Binary Tree | `Tree`, `Depth-First Search`, `Breadth-First Search`, `Binary Tree` | [Code](./solutions/problems/print_binary_tree) |
 | 658 | Find K Closest Elements | `Array`, `Two Pointers`, `Binary Search`, `Sliding Window`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/find_k_closest_elements) |
@@ -270,6 +271,7 @@
 | 672 | Bulb Switcher II | `Math`, `Bit Manipulation`, `Depth-First Search`, `Breadth-First Search` | [Code](./solutions/problems/bulb_switcher_ii) |
 | 673 | Number of Longest Increasing Subsequence | `Array`, `Dynamic Programming`, `Binary Indexed Tree`, `Segment Tree`, `Longest Increasing Subsequence` | [Code](./solutions/problems/number_of_longest_increasing_subsequence) |
 | 676 | Implement Magic Dictionary | `Hash Table`, `String`, `Depth-First Search`, `Design`, `Trie` | [Code](./solutions/problems/implement_magic_dictionary) |
+| 677 | Map Sum Pairs | `Hash Table`, `String`, `Design`, `Trie` | [Code](./solutions/problems/map_sum_pairs) |
 | 678 | Valid Parenthesis String | `String`, `Dynamic Programming`, `Stack`, `Greedy`, `Bracket Sequences` | [Code](./solutions/problems/valid_parenthesis_string) |
 | 686 | Repeated String Match | `String`, `String Matching`, `Z Algorithm`, `Knuth–Morris–Pratt Algorithm`, `Boyer–Moore String-Search Algorithm` | [Code](./solutions/problems/repeated_string_match) |
 | 687 | Longest Univalue Path | `Tree`, `Depth-First Search`, `Binary Tree`, `DP on Trees` | [Code](./solutions/problems/longest_univalue_path) |
@@ -486,6 +488,7 @@
 | 1343 | Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold | `Array`, `Sliding Window` | [Code](./solutions/problems/number_of_sub-arrays_of_size_k_and_average_greater_than_or_equal_to_threshold) |
 | 1344 | Angle Between Hands of a Clock | `Math` | [Code](./solutions/problems/angle_between_hands_of_a_clock) |
 | 1347 | Minimum Number of Steps to Make Two Strings Anagram | `Hash Table`, `String`, `Counting` | [Code](./solutions/problems/minimum_number_of_steps_to_make_two_strings_anagram) |
+| 1352 | Product of the Last K Numbers | `Array`, `Math`, `Design`, `Data Stream`, `Prefix Sum` | [Code](./solutions/problems/product_of_the_last_k_numbers) |
 | 1353 | Maximum Number of Events That Can Be Attended | `Array`, `Greedy`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/maximum_number_of_events_that_can_be_attended) |
 | 1358 | Number of Substrings Containing All Three Characters | `Hash Table`, `String`, `Sliding Window` | [Code](./solutions/problems/number_of_substrings_containing_all_three_characters) |
 | 1362 | Closest Divisors | `Math`, `Prime Factorization` | [Code](./solutions/problems/closest_divisors) |
@@ -674,4 +677,6 @@
 | 3863 | Minimum Operations to Sort a String | `String` | [Code](./solutions/problems/minimum_operations_to_sort_a_string) |
 | 3882 | Minimum XOR Path in a Grid | `Array`, `Dynamic Programming`, `Bit Manipulation`, `Matrix` | [Code](./solutions/problems/minimum_xor_path_in_a_grid) |
 | 3942 | Minimum Operations to Sort a Permutation | `Array` | [Code](./solutions/problems/minimum_operations_to_sort_a_permutation) |
+| 3946 | Maximum Number of Items From Sale I | `Array`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/maximum_number_of_items_from_sale_i) |
+| 3947 | Maximum Number of Items From Sale II | `Array`, `Greedy`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/maximum_number_of_items_from_sale_ii) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | `String`, `Graph Theory`, `Heap (Priority Queue)`, `Shortest Path` | [Code](./solutions/problems/shortest_path_with_at_most_k_consecutive_identical_characters) |
