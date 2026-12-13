@@ -1,4 +1,4 @@
-# 🔴 LeetCode Hard Problems (212)
+# 🔴 LeetCode Hard Problems (221)
 
 [Easy Problems 🟢](./EASY.md) | [Medium Problems 🟡](./MEDIUM.md) | [Problems by Topics 📚](./TOPICS.md) | [⬅️ Back to All Problems](./README.md)
 
@@ -105,21 +105,30 @@
 | 871 | Minimum Number of Refueling Stops | `Array`, `Dynamic Programming`, `Greedy`, `Heap (Priority Queue)` | [Code](./solutions/problems/minimum_number_of_refueling_stops) |
 | 878 | Nth Magical Number | `Math`, `Binary Search`, `Least Common Multiple`, `Inclusion-Exclusion Principle` | [Code](./solutions/problems/nth_magical_number) |
 | 879 | Profitable Schemes | `Array`, `Dynamic Programming`, `Knapsack Problem`, `0-1 Knapsack` | [Code](./solutions/problems/profitable_schemes) |
+| 882 | Reachable Nodes In Subdivided Graph | `Graph Theory`, `Heap (Priority Queue)`, `Shortest Path`, `Dijkstra's Algorithm` | [Code](./solutions/problems/reachable_nodes_in_subdivided_graph) |
 | 887 | Super Egg Drop | `Math`, `Binary Search`, `Dynamic Programming` | [Code](./solutions/problems/super_egg_drop) |
 | 891 | Sum of Subsequence Widths | `Array`, `Math`, `Sorting` | [Code](./solutions/problems/sum_of_subsequence_widths) |
+| 895 | Maximum Frequency Stack | `Hash Table`, `Stack`, `Design`, `Ordered Set` | [Code](./solutions/problems/maximum_frequency_stack) |
 | 899 | Orderly Queue | `Math`, `String`, `Sorting`, `Lexicographically Minimal String Rotation` | [Code](./solutions/problems/orderly_queue) |
 | 902 | Numbers At Most N Given Digit Set | `Array`, `Math`, `String`, `Binary Search`, `Dynamic Programming` | [Code](./solutions/problems/numbers_at_most_n_given_digit_set) |
 | 906 | Super Palindromes | `Math`, `String`, `Enumeration` | [Code](./solutions/problems/super_palindromes) |
 | 920 | Number of Music Playlists | `Math`, `Dynamic Programming`, `Combinatorics` | [Code](./solutions/problems/number_of_music_playlists) |
+| 924 | Minimize Malware Spread | `Array`, `Hash Table`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Graph Theory` | [Code](./solutions/problems/minimize_malware_spread) |
 | 927 | Three Equal Parts | `Array`, `Math` | [Code](./solutions/problems/three_equal_parts) |
+| 928 | Minimize Malware Spread II | `Array`, `Hash Table`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Graph Theory` | [Code](./solutions/problems/minimize_malware_spread_ii) |
 | 936 | Stamping The Sequence | `String`, `Stack`, `Greedy`, `Queue` | [Code](./solutions/problems/stamping_the_sequence) |
 | 940 | Distinct Subsequences II | `String`, `Dynamic Programming` | [Code](./solutions/problems/distinct_subsequences_ii) |
+| 952 | Largest Component Size by Common Factor | `Array`, `Hash Table`, `Math`, `Union-Find`, `Number Theory`, `Prime Factorization` | [Code](./solutions/problems/largest_component_size_by_common_factor) |
+| 956 | Tallest Billboard | `Array`, `Dynamic Programming`, `Meet in the Middle`, `Knapsack Problem`, `0-1 Knapsack` | [Code](./solutions/problems/tallest_billboard) |
 | 960 | Delete Columns to Make Sorted III | `Array`, `String`, `Dynamic Programming` | [Code](./solutions/problems/delete_columns_to_make_sorted_iii) |
 | 964 | Least Operators to Express Number | `Math`, `Dynamic Programming`, `Memoization` | [Code](./solutions/problems/least_operators_to_express_number) |
 | 972 | Equal Rational Numbers | `Math`, `String` | [Code](./solutions/problems/equal_rational_numbers) |
 | 975 | Odd Even Jump | `Array`, `Dynamic Programming`, `Stack`, `Sorting`, `Monotonic Stack`, `Ordered Set` | [Code](./solutions/problems/odd_even_jump) |
 | 980 | Unique Paths III | `Array`, `Backtracking`, `Bit Manipulation`, `Matrix`, `Hamiltonian Path` | [Code](./solutions/problems/unique_paths_iii) |
 | 982 | Triples with Bitwise AND Equal To Zero | `Array`, `Hash Table`, `Bit Manipulation` | [Code](./solutions/problems/triples_with_bitwise_and_equal_to_zero) |
+| 987 | Vertical Order Traversal of a Binary Tree | `Hash Table`, `Tree`, `Depth-First Search`, `Breadth-First Search`, `Sorting`, `Binary Tree` | [Code](./solutions/problems/vertical_order_traversal_of_a_binary_tree) |
+| 992 | Subarrays with K Different Integers | `Array`, `Hash Table`, `Sliding Window`, `Counting` | [Code](./solutions/problems/subarrays_with_k_different_integers) |
+| 995 | Minimum Number of K Consecutive Bit Flips | `Array`, `Bit Manipulation`, `Queue`, `Sliding Window`, `Prefix Sum`, `Brute-Force Search` | [Code](./solutions/problems/minimum_number_of_k_consecutive_bit_flips) |
 | 996 | Number of Squareful Arrays | `Array`, `Hash Table`, `Math`, `Dynamic Programming`, `Backtracking`, `Bit Manipulation`, `Bitmask` | [Code](./solutions/problems/number_of_squareful_arrays) |
 | 1000 | Minimum Cost to Merge Stones | `Array`, `Dynamic Programming`, `Prefix Sum` | [Code](./solutions/problems/minimum_cost_to_merge_stones) |
 | 1001 | Grid Illumination | `Array`, `Hash Table` | [Code](./solutions/problems/grid_illumination) |

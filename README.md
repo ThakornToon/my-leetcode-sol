@@ -5,7 +5,7 @@
 
 - [📖 My LeetCode Journey](#my-leetcode-journey)
 - [📂 Browse Problems by Category](#browse-problems)
-- [📋 All Solved Problems (1264 Problems)](#all-solved-problems)
+- [📋 All Solved Problems (1303 Problems)](#all-solved-problems)
 - [⚙️ How to Set This Up Yourself](#how-to-set-this-up-yourself)
 
 ---
@@ -27,16 +27,16 @@
 
 ### <a id="browse-problems"></a>📂 Browse Problems
 
-- 🟢 **[Easy Problems (363)](./EASY.md)**
-- 🟡 **[Medium Problems (689)](./MEDIUM.md)**
-- 🔴 **[Hard Problems (212)](./HARD.md)**
-- 📚 **[Problems by Topics (144 Topics)](./TOPICS.md)**
+- 🟢 **[Easy Problems (370)](./EASY.md)**
+- 🟡 **[Medium Problems (712)](./MEDIUM.md)**
+- 🔴 **[Hard Problems (221)](./HARD.md)**
+- 📚 **[Problems by Topics (145 Topics)](./TOPICS.md)**
 
 [⬆️ Back to Contents](#contents)
 
 ---
 
-### <a id="all-solved-problems"></a>📋 All Solved Problems (1264 Problems)
+### <a id="all-solved-problems"></a>📋 All Solved Problems (1303 Problems)
 
 | No | Name | Difficulty | Topics | Code Link |
 | :---: | :--- | :---: | :--- | :---: |
@@ -640,9 +640,11 @@
 | 846 | Hand of Straights | Medium | `Array`, `Hash Table`, `Greedy`, `Sorting` | [Code](./solutions/problems/hand_of_straights) |
 | 848 | Shifting Letters | Medium | `Array`, `String`, `Prefix Sum` | [Code](./solutions/problems/shifting_letters) |
 | 849 | Maximize Distance to Closest Person | Medium | `Array` | [Code](./solutions/problems/maximize_distance_to_closest_person) |
+| 851 | Loud and Rich | Medium | `Array`, `Depth-First Search`, `Graph Theory`, `Topological Sort`, `Directed Acyclic Graph` | [Code](./solutions/problems/loud_and_rich) |
 | 852 | Peak Index in a Mountain Array | Medium | `Array`, `Binary Search`, `Ternary Search` | [Code](./solutions/problems/peak_index_in_a_mountain_array) |
 | 853 | Car Fleet | Medium | `Array`, `Stack`, `Sorting`, `Monotonic Stack` | [Code](./solutions/problems/car_fleet) |
 | 854 | K-Similar Strings | Hard | `Hash Table`, `String`, `Breadth-First Search` | [Code](./solutions/problems/k-similar_strings) |
+| 855 | Exam Room | Medium | `Design`, `Heap (Priority Queue)`, `Ordered Set` | [Code](./solutions/problems/exam_room) |
 | 856 | Score of Parentheses | Medium | `String`, `Stack`, `Bracket Sequences` | [Code](./solutions/problems/score_of_parentheses) |
 | 857 | Minimum Cost to Hire K Workers | Hard | `Array`, `Greedy`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/minimum_cost_to_hire_k_workers) |
 | 858 | Mirror Reflection | Medium | `Math`, `Geometry`, `Number Theory`, `Least Common Multiple`, `Greatest Common Divisor` | [Code](./solutions/problems/mirror_reflection) |
@@ -650,12 +652,14 @@
 | 860 | Lemonade Change | Easy | `Array`, `Greedy` | [Code](./solutions/problems/lemonade_change) |
 | 861 | Score After Flipping Matrix | Medium | `Array`, `Greedy`, `Bit Manipulation`, `Matrix` | [Code](./solutions/problems/score_after_flipping_matrix) |
 | 862 | Shortest Subarray with Sum at Least K | Hard | `Array`, `Binary Search`, `Queue`, `Sliding Window`, `Heap (Priority Queue)`, `Prefix Sum`, `Monotonic Queue` | [Code](./solutions/problems/shortest_subarray_with_sum_at_least_k) |
+| 865 | Smallest Subtree with all the Deepest Nodes | Medium | `Hash Table`, `Tree`, `Depth-First Search`, `Breadth-First Search`, `Binary Tree`, `Binary Lifting`, `Lowest Common Ancestor`, `DP on Trees` | [Code](./solutions/problems/smallest_subtree_with_all_the_deepest_nodes) |
 | 866 | Prime Palindrome | Medium | `Math`, `Number Theory`, `Primality Test` | [Code](./solutions/problems/prime_palindrome) |
 | 867 | Transpose Matrix | Easy | `Array`, `Matrix`, `Simulation` | [Code](./solutions/problems/transpose_matrix) |
 | 868 | Binary Gap | Easy | `Bit Manipulation` | [Code](./solutions/problems/binary_gap) |
 | 869 | Reordered Power of 2 | Medium | `Hash Table`, `Math`, `Sorting`, `Counting`, `Enumeration` | [Code](./solutions/problems/reordered_power_of_2) |
 | 870 | Advantage Shuffle | Medium | `Array`, `Two Pointers`, `Greedy`, `Sorting` | [Code](./solutions/problems/advantage_shuffle) |
 | 871 | Minimum Number of Refueling Stops | Hard | `Array`, `Dynamic Programming`, `Greedy`, `Heap (Priority Queue)` | [Code](./solutions/problems/minimum_number_of_refueling_stops) |
+| 872 | Leaf-Similar Trees | Easy | `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/leaf-similar_trees) |
 | 873 | Length of Longest Fibonacci Subsequence | Medium | `Array`, `Hash Table`, `Dynamic Programming` | [Code](./solutions/problems/length_of_longest_fibonacci_subsequence) |
 | 874 | Walking Robot Simulation | Medium | `Array`, `Hash Table`, `Simulation` | [Code](./solutions/problems/walking_robot_simulation) |
 | 875 | Koko Eating Bananas | Medium | `Array`, `Binary Search` | [Code](./solutions/problems/koko_eating_bananas) |
@@ -665,45 +669,59 @@
 | 879 | Profitable Schemes | Hard | `Array`, `Dynamic Programming`, `Knapsack Problem`, `0-1 Knapsack` | [Code](./solutions/problems/profitable_schemes) |
 | 880 | Decoded String at Index | Medium | `String`, `Stack` | [Code](./solutions/problems/decoded_string_at_index) |
 | 881 | Boats to Save People | Medium | `Array`, `Two Pointers`, `Greedy`, `Sorting`, `Timsort` | [Code](./solutions/problems/boats_to_save_people) |
+| 882 | Reachable Nodes In Subdivided Graph | Hard | `Graph Theory`, `Heap (Priority Queue)`, `Shortest Path`, `Dijkstra's Algorithm` | [Code](./solutions/problems/reachable_nodes_in_subdivided_graph) |
 | 883 | Projection Area of 3D Shapes | Easy | `Array`, `Math`, `Geometry`, `Matrix` | [Code](./solutions/problems/projection_area_of_3d_shapes) |
 | 884 | Uncommon Words from Two Sentences | Easy | `Hash Table`, `String`, `Counting` | [Code](./solutions/problems/uncommon_words_from_two_sentences) |
 | 885 | Spiral Matrix III | Medium | `Array`, `Matrix`, `Simulation` | [Code](./solutions/problems/spiral_matrix_iii) |
 | 887 | Super Egg Drop | Hard | `Math`, `Binary Search`, `Dynamic Programming` | [Code](./solutions/problems/super_egg_drop) |
 | 888 | Fair Candy Swap | Easy | `Array`, `Hash Table`, `Binary Search`, `Sorting` | [Code](./solutions/problems/fair_candy_swap) |
+| 889 | Construct Binary Tree from Preorder and Postorder Traversal | Medium | `Array`, `Hash Table`, `Divide and Conquer`, `Tree`, `Binary Tree` | [Code](./solutions/problems/construct_binary_tree_from_preorder_and_postorder_traversal) |
 | 890 | Find and Replace Pattern | Medium | `Array`, `Hash Table`, `String` | [Code](./solutions/problems/find_and_replace_pattern) |
 | 891 | Sum of Subsequence Widths | Hard | `Array`, `Math`, `Sorting` | [Code](./solutions/problems/sum_of_subsequence_widths) |
 | 892 | Surface Area of 3D Shapes | Easy | `Array`, `Math`, `Geometry`, `Matrix` | [Code](./solutions/problems/surface_area_of_3d_shapes) |
 | 893 | Groups of Special-Equivalent Strings | Medium | `Array`, `Hash Table`, `String`, `Sorting` | [Code](./solutions/problems/groups_of_special-equivalent_strings) |
+| 894 | All Possible Full Binary Trees | Medium | `Dynamic Programming`, `Tree`, `Recursion`, `Memoization`, `Binary Tree` | [Code](./solutions/problems/all_possible_full_binary_trees) |
+| 895 | Maximum Frequency Stack | Hard | `Hash Table`, `Stack`, `Design`, `Ordered Set` | [Code](./solutions/problems/maximum_frequency_stack) |
 | 896 | Monotonic Array | Easy | `Array` | [Code](./solutions/problems/monotonic_array) |
+| 897 | Increasing Order Search Tree | Easy | `Stack`, `Tree`, `Depth-First Search`, `Binary Search Tree`, `Binary Tree` | [Code](./solutions/problems/increasing_order_search_tree) |
 | 898 | Bitwise ORs of Subarrays | Medium | `Array`, `Dynamic Programming`, `Bit Manipulation` | [Code](./solutions/problems/bitwise_ors_of_subarrays) |
 | 899 | Orderly Queue | Hard | `Math`, `String`, `Sorting`, `Lexicographically Minimal String Rotation` | [Code](./solutions/problems/orderly_queue) |
+| 900 | RLE Iterator | Medium | `Array`, `Design`, `Counting`, `Iterator` | [Code](./solutions/problems/rle_iterator) |
+| 901 | Online Stock Span | Medium | `Stack`, `Design`, `Monotonic Stack`, `Data Stream` | [Code](./solutions/problems/online_stock_span) |
 | 902 | Numbers At Most N Given Digit Set | Hard | `Array`, `Math`, `String`, `Binary Search`, `Dynamic Programming` | [Code](./solutions/problems/numbers_at_most_n_given_digit_set) |
 | 904 | Fruit Into Baskets | Medium | `Array`, `Hash Table`, `Sliding Window` | [Code](./solutions/problems/fruit_into_baskets) |
 | 905 | Sort Array By Parity | Easy | `Array`, `Two Pointers`, `Sorting` | [Code](./solutions/problems/sort_array_by_parity) |
 | 906 | Super Palindromes | Hard | `Math`, `String`, `Enumeration` | [Code](./solutions/problems/super_palindromes) |
 | 907 | Sum of Subarray Minimums | Medium | `Array`, `Dynamic Programming`, `Stack`, `Monotonic Stack` | [Code](./solutions/problems/sum_of_subarray_minimums) |
 | 908 | Smallest Range I | Easy | `Array`, `Math` | [Code](./solutions/problems/smallest_range_i) |
+| 909 | Snakes and Ladders | Medium | `Array`, `Breadth-First Search`, `Matrix` | [Code](./solutions/problems/snakes_and_ladders) |
 | 910 | Smallest Range II | Medium | `Array`, `Math`, `Greedy`, `Sorting` | [Code](./solutions/problems/smallest_range_ii) |
+| 911 | Online Election | Medium | `Array`, `Hash Table`, `Binary Search`, `Design` | [Code](./solutions/problems/online_election) |
 | 912 | Sort an Array | Medium | `Array`, `Divide and Conquer`, `Sorting`, `Heap (Priority Queue)`, `Merge Sort`, `Bucket Sort`, `Radix Sort`, `Counting Sort` | [Code](./solutions/problems/sort_an_array) |
 | 914 | X of a Kind in a Deck of Cards | Easy | `Array`, `Hash Table`, `Math`, `Counting`, `Number Theory`, `Euclidean Algorithm`, `Greatest Common Divisor` | [Code](./solutions/problems/x_of_a_kind_in_a_deck_of_cards) |
 | 915 | Partition Array into Disjoint Intervals | Medium | `Array` | [Code](./solutions/problems/partition_array_into_disjoint_intervals) |
 | 916 | Word Subsets | Medium | `Array`, `Hash Table`, `String` | [Code](./solutions/problems/word_subsets) |
 | 917 | Reverse Only Letters | Easy | `Two Pointers`, `String` | [Code](./solutions/problems/reverse_only_letters) |
 | 918 | Maximum Sum Circular Subarray | Medium | `Array`, `Divide and Conquer`, `Dynamic Programming`, `Queue`, `Monotonic Queue` | [Code](./solutions/problems/maximum_sum_circular_subarray) |
+| 919 | Complete Binary Tree Inserter | Medium | `Tree`, `Breadth-First Search`, `Design`, `Binary Tree` | [Code](./solutions/problems/complete_binary_tree_inserter) |
 | 920 | Number of Music Playlists | Hard | `Math`, `Dynamic Programming`, `Combinatorics` | [Code](./solutions/problems/number_of_music_playlists) |
 | 921 | Minimum Add to Make Parentheses Valid | Medium | `String`, `Stack`, `Greedy`, `Bracket Sequences` | [Code](./solutions/problems/minimum_add_to_make_parentheses_valid) |
 | 922 | Sort Array By Parity II | Easy | `Array`, `Two Pointers`, `Sorting` | [Code](./solutions/problems/sort_array_by_parity_ii) |
 | 923 | 3Sum With Multiplicity | Medium | `Array`, `Hash Table`, `Two Pointers`, `Sorting`, `Counting` | [Code](./solutions/problems/3sum_with_multiplicity) |
+| 924 | Minimize Malware Spread | Hard | `Array`, `Hash Table`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Graph Theory` | [Code](./solutions/problems/minimize_malware_spread) |
 | 925 | Long Pressed Name | Easy | `Two Pointers`, `String` | [Code](./solutions/problems/long_pressed_name) |
 | 926 | Flip String to Monotone Increasing | Medium | `String`, `Dynamic Programming` | [Code](./solutions/problems/flip_string_to_monotone_increasing) |
 | 927 | Three Equal Parts | Hard | `Array`, `Math` | [Code](./solutions/problems/three_equal_parts) |
+| 928 | Minimize Malware Spread II | Hard | `Array`, `Hash Table`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Graph Theory` | [Code](./solutions/problems/minimize_malware_spread_ii) |
 | 929 | Unique Email Addresses | Easy | `Array`, `Hash Table`, `String` | [Code](./solutions/problems/unique_email_addresses) |
 | 930 | Binary Subarrays With Sum | Medium | `Array`, `Hash Table`, `Sliding Window`, `Prefix Sum` | [Code](./solutions/problems/binary_subarrays_with_sum) |
 | 931 | Minimum Falling Path Sum | Medium | `Array`, `Dynamic Programming`, `Matrix` | [Code](./solutions/problems/minimum_falling_path_sum) |
+| 933 | Number of Recent Calls | Easy | `Design`, `Queue`, `Data Stream` | [Code](./solutions/problems/number_of_recent_calls) |
 | 934 | Shortest Bridge | Medium | `Array`, `Depth-First Search`, `Breadth-First Search`, `Matrix` | [Code](./solutions/problems/shortest_bridge) |
 | 935 | Knight Dialer | Medium | `Dynamic Programming` | [Code](./solutions/problems/knight_dialer) |
 | 936 | Stamping The Sequence | Hard | `String`, `Stack`, `Greedy`, `Queue` | [Code](./solutions/problems/stamping_the_sequence) |
 | 937 | Reorder Data in Log Files | Medium | `Array`, `String`, `Sorting` | [Code](./solutions/problems/reorder_data_in_log_files) |
+| 938 | Range Sum of BST | Easy | `Tree`, `Depth-First Search`, `Binary Search Tree`, `Binary Tree` | [Code](./solutions/problems/range_sum_of_bst) |
 | 939 | Minimum Area Rectangle | Medium | `Array`, `Hash Table`, `Math`, `Geometry`, `Sorting` | [Code](./solutions/problems/minimum_area_rectangle) |
 | 940 | Distinct Subsequences II | Hard | `String`, `Dynamic Programming` | [Code](./solutions/problems/distinct_subsequences_ii) |
 | 941 | Valid Mountain Array | Easy | `Array` | [Code](./solutions/problems/valid_mountain_array) |
@@ -711,19 +729,25 @@
 | 944 | Delete Columns to Make Sorted | Easy | `Array`, `String`, `Longest Increasing Subsequence` | [Code](./solutions/problems/delete_columns_to_make_sorted) |
 | 945 | Minimum Increment to Make Array Unique | Medium | `Array`, `Greedy`, `Sorting`, `Counting` | [Code](./solutions/problems/minimum_increment_to_make_array_unique) |
 | 946 | Validate Stack Sequences | Medium | `Array`, `Stack`, `Simulation` | [Code](./solutions/problems/validate_stack_sequences) |
+| 947 | Most Stones Removed with Same Row or Column | Medium | `Hash Table`, `Depth-First Search`, `Union-Find`, `Graph Theory`, `Bipartite Graph` | [Code](./solutions/problems/most_stones_removed_with_same_row_or_column) |
 | 948 | Bag of Tokens | Medium | `Array`, `Two Pointers`, `Greedy`, `Sorting` | [Code](./solutions/problems/bag_of_tokens) |
 | 949 | Largest Time for Given Digits | Medium | `Array`, `String`, `Backtracking`, `Enumeration` | [Code](./solutions/problems/largest_time_for_given_digits) |
 | 950 | Reveal Cards In Increasing Order | Medium | `Array`, `Queue`, `Sorting`, `Simulation` | [Code](./solutions/problems/reveal_cards_in_increasing_order) |
+| 951 | Flip Equivalent Binary Trees | Medium | `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/flip_equivalent_binary_trees) |
+| 952 | Largest Component Size by Common Factor | Hard | `Array`, `Hash Table`, `Math`, `Union-Find`, `Number Theory`, `Prime Factorization` | [Code](./solutions/problems/largest_component_size_by_common_factor) |
 | 953 | Verifying an Alien Dictionary | Easy | `Array`, `Hash Table`, `String` | [Code](./solutions/problems/verifying_an_alien_dictionary) |
 | 954 | Array of Doubled Pairs | Medium | `Array`, `Hash Table`, `Greedy`, `Sorting` | [Code](./solutions/problems/array_of_doubled_pairs) |
 | 955 | Delete Columns to Make Sorted II | Medium | `Array`, `String`, `Greedy` | [Code](./solutions/problems/delete_columns_to_make_sorted_ii) |
+| 956 | Tallest Billboard | Hard | `Array`, `Dynamic Programming`, `Meet in the Middle`, `Knapsack Problem`, `0-1 Knapsack` | [Code](./solutions/problems/tallest_billboard) |
 | 957 | Prison Cells After N Days | Medium | `Array`, `Hash Table`, `Math`, `Bit Manipulation`, `Floyd's Cycle Finding Algorithm` | [Code](./solutions/problems/prison_cells_after_n_days) |
+| 958 | Check Completeness of a Binary Tree | Medium | `Tree`, `Breadth-First Search`, `Binary Tree` | [Code](./solutions/problems/check_completeness_of_a_binary_tree) |
 | 959 | Regions Cut By Slashes | Medium | `Array`, `Hash Table`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Matrix`, `Planar Graph` | [Code](./solutions/problems/regions_cut_by_slashes) |
 | 960 | Delete Columns to Make Sorted III | Hard | `Array`, `String`, `Dynamic Programming` | [Code](./solutions/problems/delete_columns_to_make_sorted_iii) |
 | 961 | N-Repeated Element in Size 2N Array | Easy | `Array`, `Hash Table`, `Pigeonhole Principle` | [Code](./solutions/problems/n-repeated_element_in_size_2n_array) |
 | 962 | Maximum Width Ramp | Medium | `Array`, `Two Pointers`, `Stack`, `Monotonic Stack` | [Code](./solutions/problems/maximum_width_ramp) |
 | 963 | Minimum Area Rectangle II | Medium | `Array`, `Hash Table`, `Math`, `Geometry` | [Code](./solutions/problems/minimum_area_rectangle_ii) |
 | 964 | Least Operators to Express Number | Hard | `Math`, `Dynamic Programming`, `Memoization` | [Code](./solutions/problems/least_operators_to_express_number) |
+| 965 | Univalued Binary Tree | Easy | `Tree`, `Depth-First Search`, `Breadth-First Search`, `Binary Tree` | [Code](./solutions/problems/univalued_binary_tree) |
 | 966 | Vowel Spellchecker | Medium | `Array`, `Hash Table`, `String` | [Code](./solutions/problems/vowel_spellchecker) |
 | 967 | Numbers With Same Consecutive Differences | Medium | `Backtracking`, `Breadth-First Search` | [Code](./solutions/problems/numbers_with_same_consecutive_differences) |
 | 969 | Pancake Sorting | Medium | `Array`, `Two Pointers`, `Greedy`, `Sorting` | [Code](./solutions/problems/pancake_sorting) |
@@ -736,16 +760,24 @@
 | 977 | Squares of a Sorted Array | Easy | `Array`, `Two Pointers`, `Sorting` | [Code](./solutions/problems/squares_of_a_sorted_array) |
 | 978 | Longest Turbulent Subarray | Medium | `Array`, `Dynamic Programming`, `Sliding Window` | [Code](./solutions/problems/longest_turbulent_subarray) |
 | 980 | Unique Paths III | Hard | `Array`, `Backtracking`, `Bit Manipulation`, `Matrix`, `Hamiltonian Path` | [Code](./solutions/problems/unique_paths_iii) |
+| 981 | Time Based Key-Value Store | Medium | `Hash Table`, `String`, `Binary Search`, `Design` | [Code](./solutions/problems/time_based_key-value_store) |
 | 982 | Triples with Bitwise AND Equal To Zero | Hard | `Array`, `Hash Table`, `Bit Manipulation` | [Code](./solutions/problems/triples_with_bitwise_and_equal_to_zero) |
 | 983 | Minimum Cost For Tickets | Medium | `Array`, `Dynamic Programming` | [Code](./solutions/problems/minimum_cost_for_tickets) |
 | 984 | String Without AAA or BBB | Medium | `String`, `Greedy` | [Code](./solutions/problems/string_without_aaa_or_bbb) |
 | 985 | Sum of Even Numbers After Queries | Medium | `Array`, `Simulation` | [Code](./solutions/problems/sum_of_even_numbers_after_queries) |
 | 986 | Interval List Intersections | Medium | `Array`, `Two Pointers`, `Sweep Line` | [Code](./solutions/problems/interval_list_intersections) |
+| 987 | Vertical Order Traversal of a Binary Tree | Hard | `Hash Table`, `Tree`, `Depth-First Search`, `Breadth-First Search`, `Sorting`, `Binary Tree` | [Code](./solutions/problems/vertical_order_traversal_of_a_binary_tree) |
+| 988 | Smallest String Starting From Leaf | Medium | `String`, `Backtracking`, `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/smallest_string_starting_from_leaf) |
 | 989 | Add to Array-Form of Integer | Easy | `Array`, `Math` | [Code](./solutions/problems/add_to_array-form_of_integer) |
+| 990 | Satisfiability of Equality Equations | Medium | `Array`, `String`, `Union-Find`, `Graph Theory` | [Code](./solutions/problems/satisfiability_of_equality_equations) |
 | 991 | Broken Calculator | Medium | `Math`, `Greedy` | [Code](./solutions/problems/broken_calculator) |
+| 992 | Subarrays with K Different Integers | Hard | `Array`, `Hash Table`, `Sliding Window`, `Counting` | [Code](./solutions/problems/subarrays_with_k_different_integers) |
+| 993 | Cousins in Binary Tree | Easy | `Tree`, `Depth-First Search`, `Breadth-First Search`, `Binary Tree` | [Code](./solutions/problems/cousins_in_binary_tree) |
 | 994 | Rotting Oranges | Medium | `Array`, `Breadth-First Search`, `Matrix` | [Code](./solutions/problems/rotting_oranges) |
+| 995 | Minimum Number of K Consecutive Bit Flips | Hard | `Array`, `Bit Manipulation`, `Queue`, `Sliding Window`, `Prefix Sum`, `Brute-Force Search` | [Code](./solutions/problems/minimum_number_of_k_consecutive_bit_flips) |
 | 996 | Number of Squareful Arrays | Hard | `Array`, `Hash Table`, `Math`, `Dynamic Programming`, `Backtracking`, `Bit Manipulation`, `Bitmask` | [Code](./solutions/problems/number_of_squareful_arrays) |
 | 997 | Find the Town Judge | Easy | `Array`, `Hash Table`, `Graph Theory` | [Code](./solutions/problems/find_the_town_judge) |
+| 998 | Maximum Binary Tree II | Medium | `Tree`, `Binary Tree` | [Code](./solutions/problems/maximum_binary_tree_ii) |
 | 999 | Available Captures for Rook | Easy | `Array`, `Matrix`, `Simulation` | [Code](./solutions/problems/available_captures_for_rook) |
 | 1000 | Minimum Cost to Merge Stones | Hard | `Array`, `Dynamic Programming`, `Prefix Sum` | [Code](./solutions/problems/minimum_cost_to_merge_stones) |
 | 1001 | Grid Illumination | Hard | `Array`, `Hash Table` | [Code](./solutions/problems/grid_illumination) |
@@ -810,6 +842,7 @@
 | 1109 | Corporate Flight Bookings | Medium | `Array`, `Prefix Sum` | [Code](./solutions/problems/corporate_flight_bookings) |
 | 1111 | Maximum Nesting Depth of Two Valid Parentheses Strings | Medium | `String`, `Stack`, `Bracket Sequences` | [Code](./solutions/problems/maximum_nesting_depth_of_two_valid_parentheses_strings) |
 | 1122 | Relative Sort Array | Easy | `Array`, `Hash Table`, `Sorting`, `Counting Sort`, `Quicksort`, `Bubble Sort` | [Code](./solutions/problems/relative_sort_array) |
+| 1123 | Lowest Common Ancestor of Deepest Leaves | Medium | `Hash Table`, `Tree`, `Depth-First Search`, `Breadth-First Search`, `Binary Tree`, `Binary Lifting`, `Lowest Common Ancestor`, `DP on Trees` | [Code](./solutions/problems/lowest_common_ancestor_of_deepest_leaves) |
 | 1124 | Longest Well-Performing Interval | Medium | `Array`, `Hash Table`, `Stack`, `Monotonic Stack`, `Prefix Sum` | [Code](./solutions/problems/longest_well-performing_interval) |
 | 1125 | Smallest Sufficient Team | Hard | `Array`, `Dynamic Programming`, `Bit Manipulation`, `Bitmask` | [Code](./solutions/problems/smallest_sufficient_team) |
 | 1128 | Number of Equivalent Domino Pairs | Easy | `Array`, `Hash Table`, `Counting` | [Code](./solutions/problems/number_of_equivalent_domino_pairs) |
@@ -1173,6 +1206,7 @@
 | 1773 | Count Items Matching a Rule | Easy | `Array`, `String` | [Code](./solutions/problems/count_items_matching_a_rule) |
 | 1774 | Closest Dessert Cost | Medium | `Array`, `Dynamic Programming`, `Backtracking`, `Knapsack Problem`, `Mixed Knapsack` | [Code](./solutions/problems/closest_dessert_cost) |
 | 1784 | Check if Binary String Has at Most One Segment of Ones | Easy | `String` | [Code](./solutions/problems/check_if_binary_string_has_at_most_one_segment_of_ones) |
+| 1844 | Replace All Digits with Characters | Easy | `String` | [Code](./solutions/problems/replace_all_digits_with_characters) |
 | 1846 | Maximum Element After Decreasing and Rearranging | Medium | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/maximum_element_after_decreasing_and_rearranging) |
 | 1848 | Minimum Distance to the Target Element | Easy | `Array` | [Code](./solutions/problems/minimum_distance_to_the_target_element) |
 | 1855 | Maximum Distance Between a Pair of Values | Medium | `Array`, `Two Pointers`, `Binary Search` | [Code](./solutions/problems/maximum_distance_between_a_pair_of_values) |
@@ -1194,6 +1228,7 @@
 | 2075 | Decode the Slanted Ciphertext | Medium | `String`, `Simulation` | [Code](./solutions/problems/decode_the_slanted_ciphertext) |
 | 2076 | Process Restricted Friend Requests | Hard | `Union-Find`, `Graph Theory` | [Code](./solutions/problems/process_restricted_friend_requests) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | `Array`, `Greedy` | [Code](./solutions/problems/two_furthest_houses_with_different_colors) |
+| 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | `String`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/minimum_number_of_food_buckets_to_feed_the_hamsters) |
 | 2089 | Find Target Indices After Sorting Array | Easy | `Array`, `Binary Search`, `Sorting` | [Code](./solutions/problems/find_target_indices_after_sorting_array) |
 | 2097 | Valid Arrangement of Pairs | Hard | `Array`, `Depth-First Search`, `Graph Theory`, `Eulerian Circuit`, `Eulerian Path`, `Semi-Eulerian Graph` | [Code](./solutions/problems/valid_arrangement_of_pairs) |
 | 2124 | Check if All A's Appears Before All B's | Easy | `String` | [Code](./solutions/problems/check_if_all_a%27s_appears_before_all_b%27s) |
@@ -1202,8 +1237,10 @@
 | 2161 | Partition Array According to Given Pivot | Medium | `Array`, `Two Pointers`, `Simulation` | [Code](./solutions/problems/partition_array_according_to_given_pivot) |
 | 2220 | Minimum Bit Flips to Convert Number | Easy | `Bit Manipulation` | [Code](./solutions/problems/minimum_bit_flips_to_convert_number) |
 | 2243 | Calculate Digit Sum of a String | Easy | `String`, `Simulation` | [Code](./solutions/problems/calculate_digit_sum_of_a_string) |
+| 2256 | Minimum Average Difference | Medium | `Array`, `Prefix Sum` | [Code](./solutions/problems/minimum_average_difference) |
 | 2267 | Check if There Is a Valid Parentheses String Path | Hard | `Array`, `Dynamic Programming`, `Matrix`, `Bracket Sequences` | [Code](./solutions/problems/_check_if_there_is_a_valid_parentheses_string_path) |
 | 2287 | Rearrange Characters to Make Target String | Easy | `Hash Table`, `String`, `Counting` | [Code](./solutions/problems/rearrange_characters_to_make_target_string) |
+| 2295 | Replace Elements in an Array | Medium | `Array`, `Hash Table`, `Simulation` | [Code](./solutions/problems/replace_elements_in_an_array) |
 | 2333 | Minimum Sum of Squared Difference | Medium | `Array`, `Binary Search`, `Greedy`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/minimum_sum_of_squared_difference) |
 | 2409 | Count Days Spent Together | Easy | `Math`, `String` | [Code](./solutions/problems/count_days_spent_together) |
 | 2452 | Words Within Two Edits of Dictionary | Medium | `Array`, `String`, `Trie` | [Code](./solutions/problems/words_within_two_edits_of_dictionary) |
@@ -1284,6 +1321,7 @@
 | 3719 | Longest Balanced Subarray I | Medium | `Array`, `Hash Table`, `Divide and Conquer`, `Segment Tree`, `Prefix Sum` | [Code](./solutions/problems/longest_balanced_subarray_i) |
 | 3723 | Maximize Sum of Squares of Digits | Medium | `Math`, `Greedy` | [Code](./solutions/problems/maximize_sum_of_squares_of_digits) |
 | 3727 | Maximum Alternating Sum of Squares | Medium | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/maximum_alternating_sum_of_squares) |
+| 3732 | Maximum Product of Three Elements After One Replacement | Medium | `Array`, `Math`, `Greedy`, `Sorting` | [Code](./solutions/problems/maximum_product_of_three_elements_after_one_replacement) |
 | 3736 | Minimum Moves to Equal Array Elements III | Easy | `Array`, `Math` | [Code](./solutions/problems/minimum_moves_to_equal_array_elements_iii) |
 | 3740 | Minimum Distance Between Three Equal Elements I | Easy | `Array`, `Hash Table` | [Code](./solutions/problems/minimum_distance_between_three_equal_elements_i) |
 | 3741 | Minimum Distance Between Three Equal Elements II | Medium | `Array`, `Hash Table` | [Code](./solutions/problems/minimum_distance_between_three_equal_elements_ii) |
@@ -1304,6 +1342,7 @@
 | 3947 | Maximum Number of Items From Sale II | Medium | `Array`, `Greedy`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/maximum_number_of_items_from_sale_ii) |
 | 3963 | Create Grid With Exactly One Path | Easy | - | [Code](./solutions/problems/create_grid_with_exactly_one_path) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | `String`, `Graph Theory`, `Heap (Priority Queue)`, `Shortest Path` | [Code](./solutions/problems/shortest_path_with_at_most_k_consecutive_identical_characters) |
+| 3983 | Subsequence After One Replacement | Medium | `Two Pointers`, `String` | [Code](./solutions/problems/subsequence_after_one_replacement) |
 
 [⬆️ Back to Contents](#contents)
 

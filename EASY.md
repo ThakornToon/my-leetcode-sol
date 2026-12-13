@@ -1,4 +1,4 @@
-# 🟢 LeetCode Easy Problems (363)
+# 🟢 LeetCode Easy Problems (370)
 
 [⬅️ Back to All Problems](./README.md) | [Problems by Topics 📚](./TOPICS.md) | [Medium Problems 🟡](./MEDIUM.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -171,12 +171,14 @@
 | 860 | Lemonade Change | `Array`, `Greedy` | [Code](./solutions/problems/lemonade_change) |
 | 867 | Transpose Matrix | `Array`, `Matrix`, `Simulation` | [Code](./solutions/problems/transpose_matrix) |
 | 868 | Binary Gap | `Bit Manipulation` | [Code](./solutions/problems/binary_gap) |
+| 872 | Leaf-Similar Trees | `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/leaf-similar_trees) |
 | 876 | Middle of the Linked List | `Linked List`, `Two Pointers` | [Code](./solutions/problems/middle_of_the_linked_list) |
 | 883 | Projection Area of 3D Shapes | `Array`, `Math`, `Geometry`, `Matrix` | [Code](./solutions/problems/projection_area_of_3d_shapes) |
 | 884 | Uncommon Words from Two Sentences | `Hash Table`, `String`, `Counting` | [Code](./solutions/problems/uncommon_words_from_two_sentences) |
 | 888 | Fair Candy Swap | `Array`, `Hash Table`, `Binary Search`, `Sorting` | [Code](./solutions/problems/fair_candy_swap) |
 | 892 | Surface Area of 3D Shapes | `Array`, `Math`, `Geometry`, `Matrix` | [Code](./solutions/problems/surface_area_of_3d_shapes) |
 | 896 | Monotonic Array | `Array` | [Code](./solutions/problems/monotonic_array) |
+| 897 | Increasing Order Search Tree | `Stack`, `Tree`, `Depth-First Search`, `Binary Search Tree`, `Binary Tree` | [Code](./solutions/problems/increasing_order_search_tree) |
 | 905 | Sort Array By Parity | `Array`, `Two Pointers`, `Sorting` | [Code](./solutions/problems/sort_array_by_parity) |
 | 908 | Smallest Range I | `Array`, `Math` | [Code](./solutions/problems/smallest_range_i) |
 | 914 | X of a Kind in a Deck of Cards | `Array`, `Hash Table`, `Math`, `Counting`, `Number Theory`, `Euclidean Algorithm`, `Greatest Common Divisor` | [Code](./solutions/problems/x_of_a_kind_in_a_deck_of_cards) |
@@ -184,14 +186,18 @@
 | 922 | Sort Array By Parity II | `Array`, `Two Pointers`, `Sorting` | [Code](./solutions/problems/sort_array_by_parity_ii) |
 | 925 | Long Pressed Name | `Two Pointers`, `String` | [Code](./solutions/problems/long_pressed_name) |
 | 929 | Unique Email Addresses | `Array`, `Hash Table`, `String` | [Code](./solutions/problems/unique_email_addresses) |
+| 933 | Number of Recent Calls | `Design`, `Queue`, `Data Stream` | [Code](./solutions/problems/number_of_recent_calls) |
+| 938 | Range Sum of BST | `Tree`, `Depth-First Search`, `Binary Search Tree`, `Binary Tree` | [Code](./solutions/problems/range_sum_of_bst) |
 | 941 | Valid Mountain Array | `Array` | [Code](./solutions/problems/valid_mountain_array) |
 | 942 | DI String Match | `Array`, `Two Pointers`, `String`, `Greedy` | [Code](./solutions/problems/di_string_match) |
 | 944 | Delete Columns to Make Sorted | `Array`, `String`, `Longest Increasing Subsequence` | [Code](./solutions/problems/delete_columns_to_make_sorted) |
 | 953 | Verifying an Alien Dictionary | `Array`, `Hash Table`, `String` | [Code](./solutions/problems/verifying_an_alien_dictionary) |
 | 961 | N-Repeated Element in Size 2N Array | `Array`, `Hash Table`, `Pigeonhole Principle` | [Code](./solutions/problems/n-repeated_element_in_size_2n_array) |
+| 965 | Univalued Binary Tree | `Tree`, `Depth-First Search`, `Breadth-First Search`, `Binary Tree` | [Code](./solutions/problems/univalued_binary_tree) |
 | 976 | Largest Perimeter Triangle | `Array`, `Math`, `Greedy`, `Sorting`, `Quicksort`, `Polygons` | [Code](./solutions/problems/largest_perimeter_triangle) |
 | 977 | Squares of a Sorted Array | `Array`, `Two Pointers`, `Sorting` | [Code](./solutions/problems/squares_of_a_sorted_array) |
 | 989 | Add to Array-Form of Integer | `Array`, `Math` | [Code](./solutions/problems/add_to_array-form_of_integer) |
+| 993 | Cousins in Binary Tree | `Tree`, `Depth-First Search`, `Breadth-First Search`, `Binary Tree` | [Code](./solutions/problems/cousins_in_binary_tree) |
 | 997 | Find the Town Judge | `Array`, `Hash Table`, `Graph Theory` | [Code](./solutions/problems/find_the_town_judge) |
 | 999 | Available Captures for Rook | `Array`, `Matrix`, `Simulation` | [Code](./solutions/problems/available_captures_for_rook) |
 | 1002 | Find Common Characters | `Array`, `Hash Table`, `String` | [Code](./solutions/problems/find_common_characters) |
@@ -325,6 +331,7 @@
 | 1768 | Merge Strings Alternately | `Two Pointers`, `String` | [Code](./solutions/problems/merge_strings_alternately) |
 | 1773 | Count Items Matching a Rule | `Array`, `String` | [Code](./solutions/problems/count_items_matching_a_rule) |
 | 1784 | Check if Binary String Has at Most One Segment of Ones | `String` | [Code](./solutions/problems/check_if_binary_string_has_at_most_one_segment_of_ones) |
+| 1844 | Replace All Digits with Characters | `String` | [Code](./solutions/problems/replace_all_digits_with_characters) |
 | 1848 | Minimum Distance to the Target Element | `Array` | [Code](./solutions/problems/minimum_distance_to_the_target_element) |
 | 1886 | Determine Whether Matrix Can Be Obtained By Rotation | `Array`, `Matrix` | [Code](./solutions/problems/determine_whether_matrix_can_be_obtained_by_rotation) |
 | 1967 | Number of Strings That Appear as Substrings in Word | `Array`, `String` | [Code](./solutions/problems/number_of_strings_that_appear_as_substrings_in_word) |
