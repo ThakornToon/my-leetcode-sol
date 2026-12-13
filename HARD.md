@@ -1,4 +1,4 @@
-# 🔴 LeetCode Hard Problems (205)
+# 🔴 LeetCode Hard Problems (212)
 
 [Easy Problems 🟢](./EASY.md) | [Medium Problems 🟡](./MEDIUM.md) | [Problems by Topics 📚](./TOPICS.md) | [⬅️ Back to All Problems](./README.md)
 
@@ -78,21 +78,27 @@
 | 715 | Range Module | `Design`, `Segment Tree`, `Ordered Set` | [Code](./solutions/problems/range_module) |
 | 719 | Find K-th Smallest Pair Distance | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [Code](./solutions/problems/find_k-th_smallest_pair_distance) |
 | 726 | Number of Atoms | `Hash Table`, `String`, `Stack`, `Sorting` | [Code](./solutions/problems/number_of_atoms) |
+| 730 | Count Different Palindromic Subsequences | `String`, `Dynamic Programming` | [Code](./solutions/problems/count_different_palindromic_subsequences) |
 | 732 | My Calendar III | `Binary Search`, `Design`, `Segment Tree`, `Prefix Sum`, `Ordered Set` | [Code](./solutions/problems/my_calendar_iii) |
+| 745 | Prefix and Suffix Search | `Array`, `Hash Table`, `String`, `Design`, `Trie` | [Code](./solutions/problems/prefix_and_suffix_search) |
 | 757 | Set Intersection Size At Least Two | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/set_intersection_size_at_least_two) |
 | 765 | Couples Holding Hands | `Greedy`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Graph Theory` | [Code](./solutions/problems/couples_holding_hands) |
 | 768 | Max Chunks To Make Sorted II | `Array`, `Stack`, `Greedy`, `Sorting`, `Monotonic Stack` | [Code](./solutions/problems/max_chunks_to_make_sorted_ii) |
 | 773 | Sliding Puzzle | `Array`, `Dynamic Programming`, `Backtracking`, `Breadth-First Search`, `Memoization`, `Matrix`, `Heuristic Search`, `Bidirectional Search`, `A* Search` | [Code](./solutions/problems/sliding_puzzle) |
+| 778 | Swim in Rising Water | `Array`, `Binary Search`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Minimax`, `Heap (Priority Queue)`, `Matrix`, `Dijkstra's Algorithm` | [Code](./solutions/problems/swim_in_rising_water) |
 | 780 | Reaching Points | `Math`, `Euclidean Algorithm`, `Greatest Common Divisor` | [Code](./solutions/problems/reaching_points) |
 | 793 | Preimage Size of Factorial Zeroes Function | `Math`, `Binary Search` | [Code](./solutions/problems/preimage_size_of_factorial_zeroes_function) |
 | 798 | Smallest Rotation with Highest Score | `Array`, `Prefix Sum` | [Code](./solutions/problems/smallest_rotation_with_highest_score) |
+| 801 | Minimum Swaps To Make Sequences Increasing | `Array`, `Dynamic Programming` | [Code](./solutions/problems/minimum_swaps_to_make_sequences_increasing) |
 | 803 | Bricks Falling When Hit | `Array`, `Union-Find`, `Matrix` | [Code](./solutions/problems/bricks_falling_when_hit) |
 | 805 | Split Array With Same Average | `Array`, `Hash Table`, `Math`, `Dynamic Programming`, `Bit Manipulation`, `Meet in the Middle`, `Bitmask` | [Code](./solutions/problems/split_array_with_same_average) |
 | 810 | Chalkboard XOR Game | `Array`, `Math`, `Bit Manipulation`, `Brainteaser`, `Game Theory`, `Zero-Sum Game`, `Impartial Game` | [Code](./solutions/problems/chalkboard_xor_game) |
 | 815 | Bus Routes | `Array`, `Hash Table`, `Breadth-First Search` | [Code](./solutions/problems/bus_routes) |
+| 818 | Race Car | `Dynamic Programming`, `Heuristic Search`, `A* Search` | [Code](./solutions/problems/race_car) |
 | 827 | Making A Large Island | `Array`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Matrix` | [Code](./solutions/problems/making_a_large_island) |
 | 828 | Count Unique Characters of All Substrings of a Given String | `Hash Table`, `String`, `Dynamic Programming` | [Code](./solutions/problems/count_unique_characters_of_all_substrings_of_a_given_string) |
 | 829 | Consecutive Numbers Sum | `Math`, `Enumeration` | [Code](./solutions/problems/consecutive_numbers_sum) |
+| 839 | Similar String Groups | `Array`, `Hash Table`, `String`, `Depth-First Search`, `Breadth-First Search`, `Union-Find` | [Code](./solutions/problems/similar_string_groups) |
 | 854 | K-Similar Strings | `Hash Table`, `String`, `Breadth-First Search` | [Code](./solutions/problems/k-similar_strings) |
 | 857 | Minimum Cost to Hire K Workers | `Array`, `Greedy`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/minimum_cost_to_hire_k_workers) |
 | 862 | Shortest Subarray with Sum at Least K | `Array`, `Binary Search`, `Queue`, `Sliding Window`, `Heap (Priority Queue)`, `Prefix Sum`, `Monotonic Queue` | [Code](./solutions/problems/shortest_subarray_with_sum_at_least_k) |
@@ -193,6 +199,7 @@
 | 1770 | Maximum Score from Performing Multiplication Operations | `Array`, `Dynamic Programming` | [Code](./solutions/problems/maximum_score_from_performing_multiplication_operations) |
 | 1872 | Stone Game VIII | `Array`, `Math`, `Dynamic Programming`, `Minimax`, `Prefix Sum`, `Game Theory`, `Zero-Sum Game` | [Code](./solutions/problems/stone_game_viii) |
 | 2076 | Process Restricted Friend Requests | `Union-Find`, `Graph Theory` | [Code](./solutions/problems/process_restricted_friend_requests) |
+| 2097 | Valid Arrangement of Pairs | `Array`, `Depth-First Search`, `Graph Theory`, `Eulerian Circuit`, `Eulerian Path`, `Semi-Eulerian Graph` | [Code](./solutions/problems/valid_arrangement_of_pairs) |
 | 2267 | Check if There Is a Valid Parentheses String Path | `Array`, `Dynamic Programming`, `Matrix`, `Bracket Sequences` | [Code](./solutions/problems/_check_if_there_is_a_valid_parentheses_string_path) |
 | 2484 | Count Palindromic Subsequences | `String`, `Dynamic Programming` | [Code](./solutions/problems/count_palindromic_subsequences) |
 | 2897 | Apply Operations on Array to Maximize Sum of Squares | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [Code](./solutions/problems/apply_operations_on_array_to_maximize_sum_of_squares) |

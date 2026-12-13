@@ -1,4 +1,4 @@
-# 📚 LeetCode Problems by Topics (139 Topics)
+# 📚 LeetCode Problems by Topics (144 Topics)
 
 [⬅️ Back to All Problems](./README.md) | [Easy Problems 🟢](./EASY.md) | [Medium Problems 🟡](./MEDIUM.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -6,14 +6,14 @@
 
 > Click on any topic to jump to its problem list.
 
-[`Array` (731)](#array) · [`String` (327)](#string) · [`Hash Table` (252)](#hash-table) · [`Math` (242)](#math) · [`Dynamic Programming` (231)](#dynamic-programming) · [`Sorting` (192)](#sorting) · [`Greedy` (158)](#greedy) · [`Matrix` (116)](#matrix) · [`Two Pointers` (114)](#two-pointers) · [`Binary Search` (109)](#binary-search) · [`Depth-First Search` (101)](#depth-first-search) · [`Bit Manipulation` (93)](#bit-manipulation) · [`Breadth-First Search` (85)](#breadth-first-search) · [`Stack` (76)](#stack) · [`Prefix Sum` (75)](#prefix-sum) · [`Tree` (70)](#tree) · [`Simulation` (67)](#simulation) · [`Binary Tree` (64)](#binary-tree) · [`Heap (Priority Queue)` (60)](#heap-priority-queue) · [`Sliding Window` (57)](#sliding-window) · [`Backtracking` (54)](#backtracking) · [`Counting` (51)](#counting) · [`Linked List` (42)](#linked-list) · [`Design` (30)](#design) · [`Recursion` (27)](#recursion) · [`Divide and Conquer` (25)](#divide-and-conquer) · [`Monotonic Stack` (25)](#monotonic-stack) · [`Enumeration` (23)](#enumeration) · [`Geometry` (20)](#geometry) · [`Union-Find` (20)](#union-find) · [`Binary Search Tree` (18)](#binary-search-tree) · [`Ordered Set` (18)](#ordered-set) · [`Trie` (18)](#trie) · [`Segment Tree` (17)](#segment-tree) · [`Game Theory` (16)](#game-theory) · [`Queue` (16)](#queue) · [`Memoization` (15)](#memoization) · [`Bracket Sequences` (13)](#bracket-sequences) · [`Bitmask` (12)](#bitmask) · [`Graph Theory` (11)](#graph-theory) · [`Binary Indexed Tree` (10)](#binary-indexed-tree) · [`Knapsack Problem` (10)](#knapsack-problem) · [`Minimax` (10)](#minimax) · [`Number Theory` (10)](#number-theory) · [`Zero-Sum Game` (10)](#zero-sum-game) · [`Greatest Common Divisor` (9)](#greatest-common-divisor) · [`Longest Increasing Subsequence` (9)](#longest-increasing-subsequence) · [`String Matching` (9)](#string-matching) · [`Combinatorics` (8)](#combinatorics) · [`Euclidean Algorithm` (8)](#euclidean-algorithm) · [`Brainteaser` (7)](#brainteaser) · [`Hash Function` (7)](#hash-function) · [`Monotonic Queue` (7)](#monotonic-queue) · [`Bucket Sort` (6)](#bucket-sort) · [`Counting Sort` (6)](#counting-sort) · [`DP on Trees` (6)](#dp-on-trees) · [`Merge Sort` (6)](#merge-sort) · [`0-1 Knapsack` (5)](#0-1-knapsack) · [`Doubly-Linked List` (5)](#doubly-linked-list) · [`Floyd's Cycle Finding Algorithm` (5)](#floyds-cycle-finding-algorithm) · [`Longest Common Subsequence` (5)](#longest-common-subsequence) · [`Pigeonhole Principle` (5)](#pigeonhole-principle) · [`Probability and Statistics` (5)](#probability-and-statistics) · [`Quickselect` (5)](#quickselect) · [`Quicksort` (5)](#quicksort) · [`Bidirectional Search` (4)](#bidirectional-search) · [`Complete Knapsack` (4)](#complete-knapsack) · [`Data Stream` (4)](#data-stream) · [`Interactive` (4)](#interactive) · [`Primality Test` (4)](#primality-test) · [`Randomized` (4)](#randomized) · [`Rolling Hash` (4)](#rolling-hash) · [`Treap` (4)](#treap) · [`Z Algorithm` (4)](#z-algorithm) · [`Algorithm X` (3)](#algorithm-x) · [`Boyer–Moore String-Search Algorithm` (3)](#boyermoore-string-search-algorithm) · [`Bubble Sort` (3)](#bubble-sort) · [`Impartial Game` (3)](#impartial-game) · [`Knuth–Morris–Pratt Algorithm` (3)](#knuthmorrispratt-algorithm) · [`Least Common Multiple` (3)](#least-common-multiple) · [`Nim Game` (3)](#nim-game) · [`Prime Factorization` (3)](#prime-factorization) · [`Sieve Theory` (3)](#sieve-theory) · [`Sweep Line` (3)](#sweep-line) · [`Binary Lifting` (2)](#binary-lifting) · [`Bipartite Graph` (2)](#bipartite-graph) · [`Boyer–Moore Majority Vote Algorithm` (2)](#boyermoore-majority-vote-algorithm) · [`Bézout's Lemma` (2)](#bzouts-lemma) · [`Directed Acyclic Graph` (2)](#directed-acyclic-graph) · [`Extended Euclidean Algorithm` (2)](#extended-euclidean-algorithm) · [`Flow Network` (2)](#flow-network) · [`Graph Coloring` (2)](#graph-coloring) · [`Inclusion-Exclusion Principle` (2)](#inclusion-exclusion-principle) · [`Lowest Common Ancestor` (2)](#lowest-common-ancestor) · [`Meet in the Middle` (2)](#meet-in-the-middle) · [`Polygons` (2)](#polygons) · [`Prime Number Sieve` (2)](#prime-number-sieve) · [`Radix Sort` (2)](#radix-sort) · [`Range Minimum/Maximum Query` (2)](#range-minimummaximum-query) · [`Reservoir Sampling` (2)](#reservoir-sampling) · [`Shortest Path` (2)](#shortest-path) · [`Ternary Search` (2)](#ternary-search) · [`Topological Sort` (2)](#topological-sort) · [`A* Search` (1)](#a-search) · [`Articulation Point` (1)](#articulation-point) · [`Bellman–Ford Algorithm` (1)](#bellmanford-algorithm) · [`Cartesian Tree` (1)](#cartesian-tree) · [`Dancing Links` (1)](#dancing-links) · [`Dijkstra's Algorithm` (1)](#dijkstras-algorithm) · [`Dinic's Algorithm` (1)](#dinics-algorithm) · [`Edmonds–Karp Algorithm` (1)](#edmondskarp-algorithm) · [`Floyd–Warshall Algorithm` (1)](#floydwarshall-algorithm) · [`Hamiltonian Path` (1)](#hamiltonian-path) · [`Heuristic Search` (1)](#heuristic-search) · [`Hungarian Algorithm` (1)](#hungarian-algorithm) · [`Iterator` (1)](#iterator) · [`K-D Tree` (1)](#k-d-tree) · [`Lexicographically Minimal String Rotation` (1)](#lexicographically-minimal-string-rotation) · [`Linear Algebra` (1)](#linear-algebra) · [`Lyndon Factorization` (1)](#lyndon-factorization) · [`MPM Algorithm` (1)](#mpm-algorithm) · [`Manacher` (1)](#manacher) · [`Matching (Graph)` (1)](#matching-graph) · [`Maximum Flow` (1)](#maximum-flow) · [`Maximum Matching` (1)](#maximum-matching) · [`Minimum Cut` (1)](#minimum-cut) · [`Mixed Knapsack` (1)](#mixed-knapsack) · [`Newton's Method` (1)](#newtons-method) · [`Planar Graph` (1)](#planar-graph) · [`Push-Relabel Algorithm` (1)](#push-relabel-algorithm) · [`Rejection Sampling` (1)](#rejection-sampling) · [`Sparse Table` (1)](#sparse-table) · [`Sprague–Grundy Theorem` (1)](#spraguegrundy-theorem) · [`Sqrt Decomposition` (1)](#sqrt-decomposition) · [`Strongly Connected Component` (1)](#strongly-connected-component) · [`Successive Shortest Path Algorithm` (1)](#successive-shortest-path-algorithm) · [`Suffix Array` (1)](#suffix-array) · [`Timsort` (1)](#timsort) · [`Tournament Sort` (1)](#tournament-sort)
+[`Array` (743)](#array) · [`String` (336)](#string) · [`Hash Table` (260)](#hash-table) · [`Math` (242)](#math) · [`Dynamic Programming` (237)](#dynamic-programming) · [`Sorting` (195)](#sorting) · [`Greedy` (158)](#greedy) · [`Matrix` (117)](#matrix) · [`Two Pointers` (115)](#two-pointers) · [`Binary Search` (111)](#binary-search) · [`Depth-First Search` (111)](#depth-first-search) · [`Bit Manipulation` (93)](#bit-manipulation) · [`Breadth-First Search` (93)](#breadth-first-search) · [`Stack` (77)](#stack) · [`Prefix Sum` (75)](#prefix-sum) · [`Tree` (71)](#tree) · [`Simulation` (68)](#simulation) · [`Binary Tree` (65)](#binary-tree) · [`Heap (Priority Queue)` (63)](#heap-priority-queue) · [`Sliding Window` (57)](#sliding-window) · [`Backtracking` (55)](#backtracking) · [`Counting` (51)](#counting) · [`Linked List` (43)](#linked-list) · [`Design` (32)](#design) · [`Recursion` (27)](#recursion) · [`Divide and Conquer` (25)](#divide-and-conquer) · [`Monotonic Stack` (25)](#monotonic-stack) · [`Union-Find` (24)](#union-find) · [`Enumeration` (23)](#enumeration) · [`Trie` (21)](#trie) · [`Geometry` (20)](#geometry) · [`Binary Search Tree` (18)](#binary-search-tree) · [`Ordered Set` (18)](#ordered-set) · [`Segment Tree` (17)](#segment-tree) · [`Game Theory` (16)](#game-theory) · [`Graph Theory` (16)](#graph-theory) · [`Queue` (16)](#queue) · [`Memoization` (15)](#memoization) · [`Bracket Sequences` (13)](#bracket-sequences) · [`Bitmask` (12)](#bitmask) · [`Minimax` (11)](#minimax) · [`Binary Indexed Tree` (10)](#binary-indexed-tree) · [`Knapsack Problem` (10)](#knapsack-problem) · [`Number Theory` (10)](#number-theory) · [`Zero-Sum Game` (10)](#zero-sum-game) · [`Greatest Common Divisor` (9)](#greatest-common-divisor) · [`Longest Increasing Subsequence` (9)](#longest-increasing-subsequence) · [`String Matching` (9)](#string-matching) · [`Combinatorics` (8)](#combinatorics) · [`Euclidean Algorithm` (8)](#euclidean-algorithm) · [`Brainteaser` (7)](#brainteaser) · [`Hash Function` (7)](#hash-function) · [`Monotonic Queue` (7)](#monotonic-queue) · [`Bucket Sort` (6)](#bucket-sort) · [`Counting Sort` (6)](#counting-sort) · [`DP on Trees` (6)](#dp-on-trees) · [`Merge Sort` (6)](#merge-sort) · [`0-1 Knapsack` (5)](#0-1-knapsack) · [`Doubly-Linked List` (5)](#doubly-linked-list) · [`Floyd's Cycle Finding Algorithm` (5)](#floyds-cycle-finding-algorithm) · [`Longest Common Subsequence` (5)](#longest-common-subsequence) · [`Pigeonhole Principle` (5)](#pigeonhole-principle) · [`Probability and Statistics` (5)](#probability-and-statistics) · [`Quickselect` (5)](#quickselect) · [`Quicksort` (5)](#quicksort) · [`Bidirectional Search` (4)](#bidirectional-search) · [`Complete Knapsack` (4)](#complete-knapsack) · [`Data Stream` (4)](#data-stream) · [`Interactive` (4)](#interactive) · [`Primality Test` (4)](#primality-test) · [`Randomized` (4)](#randomized) · [`Rolling Hash` (4)](#rolling-hash) · [`Shortest Path` (4)](#shortest-path) · [`Treap` (4)](#treap) · [`Z Algorithm` (4)](#z-algorithm) · [`Algorithm X` (3)](#algorithm-x) · [`Boyer–Moore String-Search Algorithm` (3)](#boyermoore-string-search-algorithm) · [`Bubble Sort` (3)](#bubble-sort) · [`Dijkstra's Algorithm` (3)](#dijkstras-algorithm) · [`Directed Acyclic Graph` (3)](#directed-acyclic-graph) · [`Impartial Game` (3)](#impartial-game) · [`Knuth–Morris–Pratt Algorithm` (3)](#knuthmorrispratt-algorithm) · [`Least Common Multiple` (3)](#least-common-multiple) · [`Nim Game` (3)](#nim-game) · [`Prime Factorization` (3)](#prime-factorization) · [`Sieve Theory` (3)](#sieve-theory) · [`Sweep Line` (3)](#sweep-line) · [`Topological Sort` (3)](#topological-sort) · [`A* Search` (2)](#a-search) · [`Binary Lifting` (2)](#binary-lifting) · [`Bipartite Graph` (2)](#bipartite-graph) · [`Boyer–Moore Majority Vote Algorithm` (2)](#boyermoore-majority-vote-algorithm) · [`Bézout's Lemma` (2)](#bzouts-lemma) · [`Extended Euclidean Algorithm` (2)](#extended-euclidean-algorithm) · [`Flow Network` (2)](#flow-network) · [`Graph Coloring` (2)](#graph-coloring) · [`Heuristic Search` (2)](#heuristic-search) · [`Inclusion-Exclusion Principle` (2)](#inclusion-exclusion-principle) · [`Lowest Common Ancestor` (2)](#lowest-common-ancestor) · [`Meet in the Middle` (2)](#meet-in-the-middle) · [`Polygons` (2)](#polygons) · [`Prime Number Sieve` (2)](#prime-number-sieve) · [`Radix Sort` (2)](#radix-sort) · [`Range Minimum/Maximum Query` (2)](#range-minimummaximum-query) · [`Reservoir Sampling` (2)](#reservoir-sampling) · [`Ternary Search` (2)](#ternary-search) · [`Articulation Point` (1)](#articulation-point) · [`Bellman–Ford Algorithm` (1)](#bellmanford-algorithm) · [`Cartesian Tree` (1)](#cartesian-tree) · [`Dancing Links` (1)](#dancing-links) · [`Dinic's Algorithm` (1)](#dinics-algorithm) · [`Edmonds–Karp Algorithm` (1)](#edmondskarp-algorithm) · [`Eulerian Circuit` (1)](#eulerian-circuit) · [`Eulerian Path` (1)](#eulerian-path) · [`Floyd–Warshall Algorithm` (1)](#floydwarshall-algorithm) · [`Hamiltonian Path` (1)](#hamiltonian-path) · [`Hungarian Algorithm` (1)](#hungarian-algorithm) · [`Iterator` (1)](#iterator) · [`K-D Tree` (1)](#k-d-tree) · [`Kosaraju's Algorithm` (1)](#kosarajus-algorithm) · [`Lexicographically Minimal String Rotation` (1)](#lexicographically-minimal-string-rotation) · [`Linear Algebra` (1)](#linear-algebra) · [`Lyndon Factorization` (1)](#lyndon-factorization) · [`MPM Algorithm` (1)](#mpm-algorithm) · [`Manacher` (1)](#manacher) · [`Matching (Graph)` (1)](#matching-graph) · [`Maximum Flow` (1)](#maximum-flow) · [`Maximum Matching` (1)](#maximum-matching) · [`Minimum Cut` (1)](#minimum-cut) · [`Mixed Knapsack` (1)](#mixed-knapsack) · [`Newton's Method` (1)](#newtons-method) · [`Planar Graph` (1)](#planar-graph) · [`Push-Relabel Algorithm` (1)](#push-relabel-algorithm) · [`Rejection Sampling` (1)](#rejection-sampling) · [`Semi-Eulerian Graph` (1)](#semi-eulerian-graph) · [`Sparse Table` (1)](#sparse-table) · [`Sprague–Grundy Theorem` (1)](#spraguegrundy-theorem) · [`Sqrt Decomposition` (1)](#sqrt-decomposition) · [`Strongly Connected Component` (1)](#strongly-connected-component) · [`Successive Shortest Path Algorithm` (1)](#successive-shortest-path-algorithm) · [`Suffix Array` (1)](#suffix-array) · [`Tarjan's SCC Algorithm` (1)](#tarjans-scc-algorithm) · [`Timsort` (1)](#timsort) · [`Tournament Sort` (1)](#tournament-sort)
 
 ---
 
-### <a id="array"></a>Array (731)
+### <a id="array"></a>Array (743)
 
 <details>
-<summary><b>View 731 problems</b></summary>
+<summary><b>View 743 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -244,6 +244,7 @@
 | 718 | Maximum Length of Repeated Subarray | Medium | [Code](./solutions/problems/maximum_length_of_repeated_subarray) |
 | 719 | Find K-th Smallest Pair Distance | Hard | [Code](./solutions/problems/find_k-th_smallest_pair_distance) |
 | 720 | Longest Word in Dictionary | Medium | [Code](./solutions/problems/longest_word_in_dictionary) |
+| 721 | Accounts Merge | Medium | [Code](./solutions/problems/accounts_merge) |
 | 722 | Remove Comments | Medium | [Code](./solutions/problems/remove_comments) |
 | 724 | Find Pivot Index | Easy | [Code](./solutions/problems/find_pivot_index) |
 | 729 | My Calendar I | Medium | [Code](./solutions/problems/my_calendar_i) |
@@ -253,22 +254,27 @@
 | 739 | Daily Temperatures | Medium | [Code](./solutions/problems/daily_temperatures) |
 | 740 | Delete and Earn | Medium | [Code](./solutions/problems/delete_and_earn) |
 | 744 | Find Smallest Letter Greater Than Target | Easy | [Code](./solutions/problems/find_smallest_letter_greater_than_target) |
+| 745 | Prefix and Suffix Search | Hard | [Code](./solutions/problems/prefix_and_suffix_search) |
 | 746 | Min Cost Climbing Stairs | Easy | [Code](./solutions/problems/min_cost_climbing_stairs) |
 | 747 | Largest Number At Least Twice of Others | Easy | [Code](./solutions/problems/largest_number_at_least_twice_of_others) |
 | 748 | Shortest Completing Word | Easy | [Code](./solutions/problems/shortest_completing_word) |
 | 752 | Open the Lock | Medium | [Code](./solutions/problems/open_the_lock) |
 | 757 | Set Intersection Size At Least Two | Hard | [Code](./solutions/problems/set_intersection_size_at_least_two) |
+| 764 | Largest Plus Sign | Medium | [Code](./solutions/problems/largest_plus_sign) |
 | 766 | Toeplitz Matrix | Easy | [Code](./solutions/problems/toeplitz_matrix) |
 | 768 | Max Chunks To Make Sorted II | Hard | [Code](./solutions/problems/max_chunks_to_make_sorted_ii) |
 | 769 | Max Chunks To Make Sorted | Medium | [Code](./solutions/problems/max_chunks_to_make_sorted) |
 | 773 | Sliding Puzzle | Hard | [Code](./solutions/problems/sliding_puzzle) |
 | 775 | Global and Local Inversions | Medium | [Code](./solutions/problems/global_and_local_inversions) |
+| 778 | Swim in Rising Water | Hard | [Code](./solutions/problems/swim_in_rising_water) |
 | 781 | Rabbits in Forest | Medium | [Code](./solutions/problems/rabbits_in_forest) |
 | 786 | K-th Smallest Prime Fraction | Medium | [Code](./solutions/problems/k-th_smallest_prime_fraction) |
 | 789 | Escape The Ghosts | Medium | [Code](./solutions/problems/escape_the_ghosts) |
+| 792 | Number of Matching Subsequences | Medium | [Code](./solutions/problems/number_of_matching_subsequences) |
 | 794 | Valid Tic-Tac-Toe State | Medium | [Code](./solutions/problems/valid_tic-tac-toe_state) |
 | 795 | Number of Subarrays with Bounded Maximum | Medium | [Code](./solutions/problems/number_of_subarrays_with_bounded_maximum) |
 | 798 | Smallest Rotation with Highest Score | Hard | [Code](./solutions/problems/smallest_rotation_with_highest_score) |
+| 801 | Minimum Swaps To Make Sequences Increasing | Hard | [Code](./solutions/problems/minimum_swaps_to_make_sequences_increasing) |
 | 803 | Bricks Falling When Hit | Hard | [Code](./solutions/problems/bricks_falling_when_hit) |
 | 804 | Unique Morse Code Words | Easy | [Code](./solutions/problems/unique_morse_code_words) |
 | 805 | Split Array With Same Average | Hard | [Code](./solutions/problems/split_array_with_same_average) |
@@ -280,7 +286,9 @@
 | 812 | Largest Triangle Area | Easy | [Code](./solutions/problems/largest_triangle_area) |
 | 813 | Largest Sum of Averages | Medium | [Code](./solutions/problems/largest_sum_of_averages) |
 | 815 | Bus Routes | Hard | [Code](./solutions/problems/bus_routes) |
+| 817 | Linked List Components | Medium | [Code](./solutions/problems/linked_list_components) |
 | 819 | Most Common Word | Easy | [Code](./solutions/problems/most_common_word) |
+| 820 | Short Encoding of Words | Medium | [Code](./solutions/problems/short_encoding_of_words) |
 | 821 | Shortest Distance to a Character | Easy | [Code](./solutions/problems/shortest_distance_to_a_character) |
 | 822 | Card Flipping Game | Medium | [Code](./solutions/problems/card_flipping_game) |
 | 825 | Friends Of Appropriate Ages | Medium | [Code](./solutions/problems/friends_of_appropriate_ages) |
@@ -289,6 +297,7 @@
 | 832 | Flipping an Image | Easy | [Code](./solutions/problems/flipping_an_image) |
 | 833 | Find And Replace in String | Medium | [Code](./solutions/problems/find_and_replace_in_string) |
 | 835 | Image Overlap | Medium | [Code](./solutions/problems/image_overlap) |
+| 839 | Similar String Groups | Hard | [Code](./solutions/problems/similar_string_groups) |
 | 840 | Magic Squares In Grid | Medium | [Code](./solutions/problems/magic_squares_in_grid) |
 | 845 | Longest Mountain in Array | Medium | [Code](./solutions/problems/longest_mountain_in_array) |
 | 846 | Hand of Straights | Medium | [Code](./solutions/problems/hand_of_straights) |
@@ -432,6 +441,7 @@
 | 1187 | Make Array Strictly Increasing | Hard | [Code](./solutions/problems/make_array_strictly_increasing) |
 | 1191 | K-Concatenation Maximum Sum | Medium | [Code](./solutions/problems/k-concatenation_maximum_sum) |
 | 1200 | Minimum Absolute Difference | Easy | [Code](./solutions/problems/minimum_absolute_difference) |
+| 1202 | Smallest String With Swaps | Medium | [Code](./solutions/problems/smallest_string_with_swaps) |
 | 1207 | Unique Number of Occurrences | Easy | [Code](./solutions/problems/unique_number_of_occurrences) |
 | 1210 | Minimum Moves to Reach Target with Rotations | Hard | [Code](./solutions/problems/minimum_moves_to_reach_target_with_rotations) |
 | 1217 | Minimum Cost to Move Chips to The Same Position | Easy | [Code](./solutions/problems/minimum_cost_to_move_chips_to_the_same_position) |
@@ -491,6 +501,7 @@
 | 1352 | Product of the Last K Numbers | Medium | [Code](./solutions/problems/product_of_the_last_k_numbers) |
 | 1353 | Maximum Number of Events That Can Be Attended | Medium | [Code](./solutions/problems/maximum_number_of_events_that_can_be_attended) |
 | 1356 | Sort Integers by The Number of 1 Bits | Easy | [Code](./solutions/problems/sort_integers_by_the_number_of_1_bits) |
+| 1357 | Apply Discount Every n Orders | Medium | [Code](./solutions/problems/apply_discount_every_n_orders) |
 | 1363 | Largest Multiple of Three | Hard | [Code](./solutions/problems/largest_multiple_of_three) |
 | 1365 | How Many Numbers Are Smaller Than the Current Number | Easy | [Code](./solutions/problems/how_many_numbers_are_smaller_than_the_current_number) |
 | 1366 | Rank Teams by Votes | Medium | [Code](./solutions/problems/rank_teams_by_votes) |
@@ -667,6 +678,7 @@
 | 2029 | Stone Game IX | Medium | [Code](./solutions/problems/stone_game_ix) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | [Code](./solutions/problems/two_furthest_houses_with_different_colors) |
 | 2089 | Find Target Indices After Sorting Array | Easy | [Code](./solutions/problems/find_target_indices_after_sorting_array) |
+| 2097 | Valid Arrangement of Pairs | Hard | [Code](./solutions/problems/valid_arrangement_of_pairs) |
 | 2126 | Destroying Asteroids | Medium | [Code](./solutions/problems/destroying_asteroids) |
 | 2144 | Minimum Cost of Buying Candies With Discount | Easy | [Code](./solutions/problems/minimum_cost_of_buying_candies_with_discount) |
 | 2161 | Partition Array According to Given Pivot | Medium | [Code](./solutions/problems/partition_array_according_to_given_pivot) |
@@ -753,10 +765,10 @@
 
 </details>
 
-### <a id="string"></a>String (327)
+### <a id="string"></a>String (336)
 
 <details>
-<summary><b>View 327 problems</b></summary>
+<summary><b>View 336 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -885,8 +897,11 @@
 | 709 | To Lower Case | Easy | [Code](./solutions/problems/to_lower_case) |
 | 712 | Minimum ASCII Delete Sum for Two Strings | Medium | [Code](./solutions/problems/minimum_ascii_delete_sum_for_two_strings) |
 | 720 | Longest Word in Dictionary | Medium | [Code](./solutions/problems/longest_word_in_dictionary) |
+| 721 | Accounts Merge | Medium | [Code](./solutions/problems/accounts_merge) |
 | 722 | Remove Comments | Medium | [Code](./solutions/problems/remove_comments) |
 | 726 | Number of Atoms | Hard | [Code](./solutions/problems/number_of_atoms) |
+| 730 | Count Different Palindromic Subsequences | Hard | [Code](./solutions/problems/count_different_palindromic_subsequences) |
+| 745 | Prefix and Suffix Search | Hard | [Code](./solutions/problems/prefix_and_suffix_search) |
 | 748 | Shortest Completing Word | Easy | [Code](./solutions/problems/shortest_completing_word) |
 | 752 | Open the Lock | Medium | [Code](./solutions/problems/open_the_lock) |
 | 756 | Pyramid Transition Matrix | Medium | [Code](./solutions/problems/pyramid_transition_matrix) |
@@ -896,6 +911,7 @@
 | 777 | Swap Adjacent in LR String | Medium | [Code](./solutions/problems/swap_adjacent_in_lr_string) |
 | 784 | Letter Case Permutation | Medium | [Code](./solutions/problems/letter_case_permutation) |
 | 791 | Custom Sort String | Medium | [Code](./solutions/problems/custom_sort_string) |
+| 792 | Number of Matching Subsequences | Medium | [Code](./solutions/problems/number_of_matching_subsequences) |
 | 796 | Rotate String | Easy | [Code](./solutions/problems/rotate_string) |
 | 804 | Unique Morse Code Words | Easy | [Code](./solutions/problems/unique_morse_code_words) |
 | 806 | Number of Lines To Write String | Easy | [Code](./solutions/problems/number_of_lines_to_write_string) |
@@ -903,6 +919,7 @@
 | 811 | Subdomain Visit Count | Medium | [Code](./solutions/problems/subdomain_visit_count) |
 | 816 | Ambiguous Coordinates | Medium | [Code](./solutions/problems/ambiguous_coordinates) |
 | 819 | Most Common Word | Easy | [Code](./solutions/problems/most_common_word) |
+| 820 | Short Encoding of Words | Medium | [Code](./solutions/problems/short_encoding_of_words) |
 | 821 | Shortest Distance to a Character | Easy | [Code](./solutions/problems/shortest_distance_to_a_character) |
 | 824 | Goat Latin | Easy | [Code](./solutions/problems/goat_latin) |
 | 828 | Count Unique Characters of All Substrings of a Given String | Hard | [Code](./solutions/problems/count_unique_characters_of_all_substrings_of_a_given_string) |
@@ -910,6 +927,7 @@
 | 831 | Masking Personal Information | Medium | [Code](./solutions/problems/masking_personal_information) |
 | 833 | Find And Replace in String | Medium | [Code](./solutions/problems/find_and_replace_in_string) |
 | 838 | Push Dominoes | Medium | [Code](./solutions/problems/push_dominoes) |
+| 839 | Similar String Groups | Hard | [Code](./solutions/problems/similar_string_groups) |
 | 842 | Split Array into Fibonacci Sequence | Medium | [Code](./solutions/problems/split_array_into_fibonacci_sequence) |
 | 844 | Backspace String Compare | Easy | [Code](./solutions/problems/backspace_string_compare) |
 | 848 | Shifting Letters | Medium | [Code](./solutions/problems/shifting_letters) |
@@ -967,6 +985,7 @@
 | 1178 | Number of Valid Words for Each Puzzle | Hard | [Code](./solutions/problems/number_of_valid_words_for_each_puzzle) |
 | 1189 | Maximum Number of Balloons | Easy | [Code](./solutions/problems/maximum_number_of_balloons) |
 | 1190 | Reverse Substrings Between Each Pair of Parentheses | Medium | [Code](./solutions/problems/reverse_substrings_between_each_pair_of_parentheses) |
+| 1202 | Smallest String With Swaps | Medium | [Code](./solutions/problems/smallest_string_with_swaps) |
 | 1208 | Get Equal Substrings Within Budget | Medium | [Code](./solutions/problems/get_equal_substrings_within_budget) |
 | 1209 | Remove All Adjacent Duplicates in String II | Medium | [Code](./solutions/problems/remove_all_adjacent_duplicates_in_string_ii) |
 | 1221 | Split a String in Balanced Strings | Easy | [Code](./solutions/problems/split_a_string_in_balanced_strings) |
@@ -1082,20 +1101,22 @@
 | 3120 | Count the Number of Special Characters I | Easy | [Code](./solutions/problems/count_the_number_of_special_characters_i) |
 | 3121 | Count the Number of Special Characters II | Medium | [Code](./solutions/problems/count_the_number_of_special_characters_ii) |
 | 3331 | Find Subtree Sizes After Changes | Medium | [Code](./solutions/problems/find_subtree_sizes_after_changes) |
+| 3561 | Resulting String After Adjacent Removals | Medium | [Code](./solutions/problems/resulting_string_after_adjacent_removals) |
 | 3713 | Longest Balanced Substring I | Medium | [Code](./solutions/problems/longest_balanced_substring_i) |
 | 3714 | Longest Balanced Substring II | Medium | [Code](./solutions/problems/longest_balanced_substring_ii) |
 | 3838 | Weighted Word Mapping | Easy | [Code](./solutions/problems/weighted_word_mapping) |
 | 3863 | Minimum Operations to Sort a String | Medium | [Code](./solutions/problems/minimum_operations_to_sort_a_string) |
+| 3884 | First Matching Character From Both Ends | Easy | [Code](./solutions/problems/first_matching_character_from_both_ends) |
 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [Code](./solutions/problems/shortest_path_with_at_most_k_consecutive_identical_characters) |
 
 [⬆️ Back to Top](#quick-navigation)
 
 </details>
 
-### <a id="hash-table"></a>Hash Table (252)
+### <a id="hash-table"></a>Hash Table (260)
 
 <details>
-<summary><b>View 252 problems</b></summary>
+<summary><b>View 260 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -1186,8 +1207,10 @@
 | 705 | Design HashSet | Easy | [Code](./solutions/problems/design_hashset) |
 | 706 | Design HashMap | Easy | [Code](./solutions/problems/design_hashmap) |
 | 720 | Longest Word in Dictionary | Medium | [Code](./solutions/problems/longest_word_in_dictionary) |
+| 721 | Accounts Merge | Medium | [Code](./solutions/problems/accounts_merge) |
 | 726 | Number of Atoms | Hard | [Code](./solutions/problems/number_of_atoms) |
 | 740 | Delete and Earn | Medium | [Code](./solutions/problems/delete_and_earn) |
+| 745 | Prefix and Suffix Search | Hard | [Code](./solutions/problems/prefix_and_suffix_search) |
 | 748 | Shortest Completing Word | Easy | [Code](./solutions/problems/shortest_completing_word) |
 | 752 | Open the Lock | Medium | [Code](./solutions/problems/open_the_lock) |
 | 756 | Pyramid Transition Matrix | Medium | [Code](./solutions/problems/pyramid_transition_matrix) |
@@ -1196,14 +1219,18 @@
 | 771 | Jewels and Stones | Easy | [Code](./solutions/problems/jewels_and_stones) |
 | 781 | Rabbits in Forest | Medium | [Code](./solutions/problems/rabbits_in_forest) |
 | 791 | Custom Sort String | Medium | [Code](./solutions/problems/custom_sort_string) |
+| 792 | Number of Matching Subsequences | Medium | [Code](./solutions/problems/number_of_matching_subsequences) |
 | 804 | Unique Morse Code Words | Easy | [Code](./solutions/problems/unique_morse_code_words) |
 | 805 | Split Array With Same Average | Hard | [Code](./solutions/problems/split_array_with_same_average) |
 | 811 | Subdomain Visit Count | Medium | [Code](./solutions/problems/subdomain_visit_count) |
 | 815 | Bus Routes | Hard | [Code](./solutions/problems/bus_routes) |
+| 817 | Linked List Components | Medium | [Code](./solutions/problems/linked_list_components) |
 | 819 | Most Common Word | Easy | [Code](./solutions/problems/most_common_word) |
+| 820 | Short Encoding of Words | Medium | [Code](./solutions/problems/short_encoding_of_words) |
 | 822 | Card Flipping Game | Medium | [Code](./solutions/problems/card_flipping_game) |
 | 828 | Count Unique Characters of All Substrings of a Given String | Hard | [Code](./solutions/problems/count_unique_characters_of_all_substrings_of_a_given_string) |
 | 833 | Find And Replace in String | Medium | [Code](./solutions/problems/find_and_replace_in_string) |
+| 839 | Similar String Groups | Hard | [Code](./solutions/problems/similar_string_groups) |
 | 840 | Magic Squares In Grid | Medium | [Code](./solutions/problems/magic_squares_in_grid) |
 | 846 | Hand of Straights | Medium | [Code](./solutions/problems/hand_of_straights) |
 | 854 | K-Similar Strings | Hard | [Code](./solutions/problems/k-similar_strings) |
@@ -1256,6 +1283,7 @@
 | 1177 | Can Make Palindrome from Substring | Medium | [Code](./solutions/problems/can_make_palindrome_from_substring) |
 | 1178 | Number of Valid Words for Each Puzzle | Hard | [Code](./solutions/problems/number_of_valid_words_for_each_puzzle) |
 | 1189 | Maximum Number of Balloons | Easy | [Code](./solutions/problems/maximum_number_of_balloons) |
+| 1202 | Smallest String With Swaps | Medium | [Code](./solutions/problems/smallest_string_with_swaps) |
 | 1207 | Unique Number of Occurrences | Easy | [Code](./solutions/problems/unique_number_of_occurrences) |
 | 1218 | Longest Arithmetic Subsequence of Given Difference | Medium | [Code](./solutions/problems/longest_arithmetic_subsequence_of_given_difference) |
 | 1224 | Maximum Equal Frequency | Hard | [Code](./solutions/problems/maximum_equal_frequency) |
@@ -1271,6 +1299,7 @@
 | 1345 | Jump Game IV | Hard | [Code](./solutions/problems/jump_game_iv) |
 | 1346 | Check If N and Its Double Exist | Easy | [Code](./solutions/problems/check_if_n_and_its_double_exist) |
 | 1347 | Minimum Number of Steps to Make Two Strings Anagram | Medium | [Code](./solutions/problems/minimum_number_of_steps_to_make_two_strings_anagram) |
+| 1357 | Apply Discount Every n Orders | Medium | [Code](./solutions/problems/apply_discount_every_n_orders) |
 | 1358 | Number of Substrings Containing All Three Characters | Medium | [Code](./solutions/problems/number_of_substrings_containing_all_three_characters) |
 | 1365 | How Many Numbers Are Smaller Than the Current Number | Easy | [Code](./solutions/problems/how_many_numbers_are_smaller_than_the_current_number) |
 | 1366 | Rank Teams by Votes | Medium | [Code](./solutions/problems/rank_teams_by_votes) |
@@ -1610,10 +1639,10 @@
 
 </details>
 
-### <a id="dynamic-programming"></a>Dynamic Programming (231)
+### <a id="dynamic-programming"></a>Dynamic Programming (237)
 
 <details>
-<summary><b>View 231 problems</b></summary>
+<summary><b>View 237 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -1707,15 +1736,21 @@
 | 712 | Minimum ASCII Delete Sum for Two Strings | Medium | [Code](./solutions/problems/minimum_ascii_delete_sum_for_two_strings) |
 | 714 | Best Time to Buy and Sell Stock with Transaction Fee | Medium | [Code](./solutions/problems/best_time_to_buy_and_sell_stock_with_transaction_fee) |
 | 718 | Maximum Length of Repeated Subarray | Medium | [Code](./solutions/problems/maximum_length_of_repeated_subarray) |
+| 730 | Count Different Palindromic Subsequences | Hard | [Code](./solutions/problems/count_different_palindromic_subsequences) |
 | 740 | Delete and Earn | Medium | [Code](./solutions/problems/delete_and_earn) |
 | 746 | Min Cost Climbing Stairs | Easy | [Code](./solutions/problems/min_cost_climbing_stairs) |
+| 764 | Largest Plus Sign | Medium | [Code](./solutions/problems/largest_plus_sign) |
 | 773 | Sliding Puzzle | Hard | [Code](./solutions/problems/sliding_puzzle) |
+| 787 | Cheapest Flights Within K Stops | Medium | [Code](./solutions/problems/cheapest_flights_within_k_stops) |
 | 788 | Rotated Digits | Medium | [Code](./solutions/problems/rotated_digits) |
 | 790 | Domino and Tromino Tiling | Medium | [Code](./solutions/problems/domino_and_tromino_tiling) |
+| 792 | Number of Matching Subsequences | Medium | [Code](./solutions/problems/number_of_matching_subsequences) |
 | 799 | Champagne Tower | Medium | [Code](./solutions/problems/champagne_tower) |
+| 801 | Minimum Swaps To Make Sequences Increasing | Hard | [Code](./solutions/problems/minimum_swaps_to_make_sequences_increasing) |
 | 805 | Split Array With Same Average | Hard | [Code](./solutions/problems/split_array_with_same_average) |
 | 808 | Soup Servings | Medium | [Code](./solutions/problems/soup_servings) |
 | 813 | Largest Sum of Averages | Medium | [Code](./solutions/problems/largest_sum_of_averages) |
+| 818 | Race Car | Hard | [Code](./solutions/problems/race_car) |
 | 828 | Count Unique Characters of All Substrings of a Given String | Hard | [Code](./solutions/problems/count_unique_characters_of_all_substrings_of_a_given_string) |
 | 837 | New 21 Game | Medium | [Code](./solutions/problems/new_21_game) |
 | 838 | Push Dominoes | Medium | [Code](./solutions/problems/push_dominoes) |
@@ -1853,10 +1888,10 @@
 
 </details>
 
-### <a id="sorting"></a>Sorting (192)
+### <a id="sorting"></a>Sorting (195)
 
 <details>
-<summary><b>View 192 problems</b></summary>
+<summary><b>View 195 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -1918,6 +1953,7 @@
 | 692 | Top K Frequent Words | Medium | [Code](./solutions/problems/top_k_frequent_words) |
 | 719 | Find K-th Smallest Pair Distance | Hard | [Code](./solutions/problems/find_k-th_smallest_pair_distance) |
 | 720 | Longest Word in Dictionary | Medium | [Code](./solutions/problems/longest_word_in_dictionary) |
+| 721 | Accounts Merge | Medium | [Code](./solutions/problems/accounts_merge) |
 | 726 | Number of Atoms | Hard | [Code](./solutions/problems/number_of_atoms) |
 | 747 | Largest Number At Least Twice of Others | Easy | [Code](./solutions/problems/largest_number_at_least_twice_of_others) |
 | 757 | Set Intersection Size At Least Two | Hard | [Code](./solutions/problems/set_intersection_size_at_least_two) |
@@ -1926,6 +1962,7 @@
 | 769 | Max Chunks To Make Sorted | Medium | [Code](./solutions/problems/max_chunks_to_make_sorted) |
 | 786 | K-th Smallest Prime Fraction | Medium | [Code](./solutions/problems/k-th_smallest_prime_fraction) |
 | 791 | Custom Sort String | Medium | [Code](./solutions/problems/custom_sort_string) |
+| 792 | Number of Matching Subsequences | Medium | [Code](./solutions/problems/number_of_matching_subsequences) |
 | 825 | Friends Of Appropriate Ages | Medium | [Code](./solutions/problems/friends_of_appropriate_ages) |
 | 826 | Most Profit Assigning Work | Medium | [Code](./solutions/problems/most_profit_assigning_work) |
 | 833 | Find And Replace in String | Medium | [Code](./solutions/problems/find_and_replace_in_string) |
@@ -1968,6 +2005,7 @@
 | 1170 | Compare Strings by Frequency of the Smallest Character | Medium | [Code](./solutions/problems/compare_strings_by_frequency_of_the_smallest_character) |
 | 1187 | Make Array Strictly Increasing | Hard | [Code](./solutions/problems/make_array_strictly_increasing) |
 | 1200 | Minimum Absolute Difference | Easy | [Code](./solutions/problems/minimum_absolute_difference) |
+| 1202 | Smallest String With Swaps | Medium | [Code](./solutions/problems/smallest_string_with_swaps) |
 | 1235 | Maximum Profit in Job Scheduling | Hard | [Code](./solutions/problems/maximum_profit_in_job_scheduling) |
 | 1262 | Greatest Sum Divisible by Three | Medium | [Code](./solutions/problems/greatest_sum_divisible_by_three) |
 | 1288 | Remove Covered Intervals | Medium | [Code](./solutions/problems/remove_covered_intervals) |
@@ -2227,10 +2265,10 @@
 
 </details>
 
-### <a id="matrix"></a>Matrix (116)
+### <a id="matrix"></a>Matrix (117)
 
 <details>
-<summary><b>View 116 problems</b></summary>
+<summary><b>View 117 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -2269,6 +2307,7 @@
 | 733 | Flood Fill | Easy | [Code](./solutions/problems/flood_fill) |
 | 766 | Toeplitz Matrix | Easy | [Code](./solutions/problems/toeplitz_matrix) |
 | 773 | Sliding Puzzle | Hard | [Code](./solutions/problems/sliding_puzzle) |
+| 778 | Swim in Rising Water | Hard | [Code](./solutions/problems/swim_in_rising_water) |
 | 794 | Valid Tic-Tac-Toe State | Medium | [Code](./solutions/problems/valid_tic-tac-toe_state) |
 | 803 | Bricks Falling When Hit | Hard | [Code](./solutions/problems/bricks_falling_when_hit) |
 | 807 | Max Increase to Keep City Skyline | Medium | [Code](./solutions/problems/max_increase_to_keep_city_skyline) |
@@ -2355,10 +2394,10 @@
 
 </details>
 
-### <a id="two-pointers"></a>Two Pointers (114)
+### <a id="two-pointers"></a>Two Pointers (115)
 
 <details>
-<summary><b>View 114 problems</b></summary>
+<summary><b>View 115 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -2476,15 +2515,16 @@
 | 3633 | Earliest Finish Time for Land and Water Rides I | Easy | [Code](./solutions/problems/earliest_finish_time_for_land_and_water_rides_i) |
 | 3635 | Earliest Finish Time for Land and Water Rides II | Medium | [Code](./solutions/problems/earliest_finish_time_for_land_and_water_rides_ii) |
 | 3643 | Flip Square Submatrix Vertically | Easy | [Code](./solutions/problems/flip_square_submatrix_vertically) |
+| 3884 | First Matching Character From Both Ends | Easy | [Code](./solutions/problems/first_matching_character_from_both_ends) |
 
 [⬆️ Back to Top](#quick-navigation)
 
 </details>
 
-### <a id="binary-search"></a>Binary Search (109)
+### <a id="binary-search"></a>Binary Search (111)
 
 <details>
-<summary><b>View 109 problems</b></summary>
+<summary><b>View 111 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -2540,7 +2580,9 @@
 | 732 | My Calendar III | Hard | [Code](./solutions/problems/my_calendar_iii) |
 | 744 | Find Smallest Letter Greater Than Target | Easy | [Code](./solutions/problems/find_smallest_letter_greater_than_target) |
 | 754 | Reach a Number | Medium | [Code](./solutions/problems/reach_a_number) |
+| 778 | Swim in Rising Water | Hard | [Code](./solutions/problems/swim_in_rising_water) |
 | 786 | K-th Smallest Prime Fraction | Medium | [Code](./solutions/problems/k-th_smallest_prime_fraction) |
+| 792 | Number of Matching Subsequences | Medium | [Code](./solutions/problems/number_of_matching_subsequences) |
 | 793 | Preimage Size of Factorial Zeroes Function | Hard | [Code](./solutions/problems/preimage_size_of_factorial_zeroes_function) |
 | 825 | Friends Of Appropriate Ages | Medium | [Code](./solutions/problems/friends_of_appropriate_ages) |
 | 826 | Most Profit Assigning Work | Medium | [Code](./solutions/problems/most_profit_assigning_work) |
@@ -2602,10 +2644,10 @@
 
 </details>
 
-### <a id="depth-first-search"></a>Depth-First Search (101)
+### <a id="depth-first-search"></a>Depth-First Search (111)
 
 <details>
-<summary><b>View 101 problems</b></summary>
+<summary><b>View 111 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -2684,11 +2726,19 @@
 | 687 | Longest Univalue Path | Medium | [Code](./solutions/problems/longest_univalue_path) |
 | 690 | Employee Importance | Medium | [Code](./solutions/problems/employee_importance) |
 | 695 | Max Area of Island | Medium | [Code](./solutions/problems/max_area_of_island) |
+| 721 | Accounts Merge | Medium | [Code](./solutions/problems/accounts_merge) |
 | 733 | Flood Fill | Easy | [Code](./solutions/problems/flood_fill) |
+| 743 | Network Delay Time | Medium | [Code](./solutions/problems/network_delay_time) |
 | 765 | Couples Holding Hands | Hard | [Code](./solutions/problems/couples_holding_hands) |
+| 778 | Swim in Rising Water | Hard | [Code](./solutions/problems/swim_in_rising_water) |
 | 783 | Minimum Distance Between BST Nodes | Easy | [Code](./solutions/problems/minimum_distance_between_bst_nodes) |
 | 785 | Is Graph Bipartite? | Medium | [Code](./solutions/problems/is_graph_bipartite%3F) |
+| 787 | Cheapest Flights Within K Stops | Medium | [Code](./solutions/problems/cheapest_flights_within_k_stops) |
+| 797 | All Paths From Source to Target | Medium | [Code](./solutions/problems/all_paths_from_source_to_target) |
+| 802 | Find Eventual Safe States | Medium | [Code](./solutions/problems/find_eventual_safe_states) |
+| 814 | Binary Tree Pruning | Medium | [Code](./solutions/problems/binary_tree_pruning) |
 | 827 | Making A Large Island | Hard | [Code](./solutions/problems/making_a_large_island) |
+| 839 | Similar String Groups | Hard | [Code](./solutions/problems/similar_string_groups) |
 | 841 | Keys and Rooms | Medium | [Code](./solutions/problems/keys_and_rooms) |
 | 934 | Shortest Bridge | Medium | [Code](./solutions/problems/shortest_bridge) |
 | 959 | Regions Cut By Slashes | Medium | [Code](./solutions/problems/regions_cut_by_slashes) |
@@ -2697,6 +2747,7 @@
 | 1034 | Coloring A Border | Medium | [Code](./solutions/problems/coloring_a_border) |
 | 1036 | Escape a Large Maze | Hard | [Code](./solutions/problems/escape_a_large_maze) |
 | 1161 | Maximum Level Sum of a Binary Tree | Medium | [Code](./solutions/problems/maximum_level_sum_of_a_binary_tree) |
+| 1202 | Smallest String With Swaps | Medium | [Code](./solutions/problems/smallest_string_with_swaps) |
 | 1233 | Remove Sub-Folders from the Filesystem | Medium | [Code](./solutions/problems/remove_sub-folders_from_the_filesystem) |
 | 1254 | Number of Closed Islands | Medium | [Code](./solutions/problems/number_of_closed_islands) |
 | 1267 | Count Servers that Communicate | Medium | [Code](./solutions/problems/count_servers_that_communicate) |
@@ -2707,6 +2758,7 @@
 | 1625 | Lexicographically Smallest String After Applying Operations | Medium | [Code](./solutions/problems/lexicographically_smallest_string_after_applying_operations) |
 | 1631 | Path With Minimum Effort | Medium | [Code](./solutions/problems/path_with_minimum_effort) |
 | 1743 | Restore the Array From Adjacent Pairs | Medium | [Code](./solutions/problems/restore_the_array_from_adjacent_pairs) |
+| 2097 | Valid Arrangement of Pairs | Hard | [Code](./solutions/problems/valid_arrangement_of_pairs) |
 | 2596 | Check Knight Tour Configuration | Medium | [Code](./solutions/problems/check_knight_tour_configuration) |
 | 3331 | Find Subtree Sizes After Changes | Medium | [Code](./solutions/problems/find_subtree_sizes_after_changes) |
 | 3619 | Count Islands With Total Value Divisible by K | Medium | [Code](./solutions/problems/count_islands_with_total_value_divisible_by_k) |
@@ -2820,10 +2872,10 @@
 
 </details>
 
-### <a id="breadth-first-search"></a>Breadth-First Search (85)
+### <a id="breadth-first-search"></a>Breadth-First Search (93)
 
 <details>
-<summary><b>View 85 problems</b></summary>
+<summary><b>View 93 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -2874,14 +2926,21 @@
 | 675 | Cut Off Trees for Golf Event | Hard | [Code](./solutions/problems/cut_off_trees_for_golf_event) |
 | 690 | Employee Importance | Medium | [Code](./solutions/problems/employee_importance) |
 | 695 | Max Area of Island | Medium | [Code](./solutions/problems/max_area_of_island) |
+| 721 | Accounts Merge | Medium | [Code](./solutions/problems/accounts_merge) |
 | 733 | Flood Fill | Easy | [Code](./solutions/problems/flood_fill) |
+| 743 | Network Delay Time | Medium | [Code](./solutions/problems/network_delay_time) |
 | 752 | Open the Lock | Medium | [Code](./solutions/problems/open_the_lock) |
 | 765 | Couples Holding Hands | Hard | [Code](./solutions/problems/couples_holding_hands) |
 | 773 | Sliding Puzzle | Hard | [Code](./solutions/problems/sliding_puzzle) |
+| 778 | Swim in Rising Water | Hard | [Code](./solutions/problems/swim_in_rising_water) |
 | 783 | Minimum Distance Between BST Nodes | Easy | [Code](./solutions/problems/minimum_distance_between_bst_nodes) |
 | 785 | Is Graph Bipartite? | Medium | [Code](./solutions/problems/is_graph_bipartite%3F) |
+| 787 | Cheapest Flights Within K Stops | Medium | [Code](./solutions/problems/cheapest_flights_within_k_stops) |
+| 797 | All Paths From Source to Target | Medium | [Code](./solutions/problems/all_paths_from_source_to_target) |
+| 802 | Find Eventual Safe States | Medium | [Code](./solutions/problems/find_eventual_safe_states) |
 | 815 | Bus Routes | Hard | [Code](./solutions/problems/bus_routes) |
 | 827 | Making A Large Island | Hard | [Code](./solutions/problems/making_a_large_island) |
+| 839 | Similar String Groups | Hard | [Code](./solutions/problems/similar_string_groups) |
 | 841 | Keys and Rooms | Medium | [Code](./solutions/problems/keys_and_rooms) |
 | 854 | K-Similar Strings | Hard | [Code](./solutions/problems/k-similar_strings) |
 | 934 | Shortest Bridge | Medium | [Code](./solutions/problems/shortest_bridge) |
@@ -2894,6 +2953,7 @@
 | 1091 | Shortest Path in Binary Matrix | Medium | [Code](./solutions/problems/shortest_path_in_binary_matrix) |
 | 1161 | Maximum Level Sum of a Binary Tree | Medium | [Code](./solutions/problems/maximum_level_sum_of_a_binary_tree) |
 | 1162 | As Far from Land as Possible | Medium | [Code](./solutions/problems/as_far_from_land_as_possible) |
+| 1202 | Smallest String With Swaps | Medium | [Code](./solutions/problems/smallest_string_with_swaps) |
 | 1210 | Minimum Moves to Reach Target with Rotations | Hard | [Code](./solutions/problems/minimum_moves_to_reach_target_with_rotations) |
 | 1254 | Number of Closed Islands | Medium | [Code](./solutions/problems/number_of_closed_islands) |
 | 1263 | Minimum Moves to Move a Box to Their Target Location | Hard | [Code](./solutions/problems/minimum_moves_to_move_a_box_to_their_target_location) |
@@ -2917,10 +2977,10 @@
 
 </details>
 
-### <a id="stack"></a>Stack (76)
+### <a id="stack"></a>Stack (77)
 
 <details>
-<summary><b>View 76 problems</b></summary>
+<summary><b>View 77 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3000,6 +3060,7 @@
 | 1700 | Number of Students Unable to Eat Lunch | Easy | [Code](./solutions/problems/number_of_students_unable_to_eat_lunch) |
 | 1717 | Maximum Score From Removing Substrings | Medium | [Code](./solutions/problems/maximum_score_from_removing_substrings) |
 | 3420 | Count Non-Decreasing Subarrays After K Operations | Hard | [Code](./solutions/problems/count_non-decreasing_subarrays_after_k_operations) |
+| 3561 | Resulting String After Adjacent Removals | Medium | [Code](./solutions/problems/resulting_string_after_adjacent_removals) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -3092,10 +3153,10 @@
 
 </details>
 
-### <a id="tree"></a>Tree (70)
+### <a id="tree"></a>Tree (71)
 
 <details>
-<summary><b>View 70 problems</b></summary>
+<summary><b>View 71 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3166,6 +3227,7 @@
 | 701 | Insert into a Binary Search Tree | Medium | [Code](./solutions/problems/insert_into_a_binary_search_tree) |
 | 703 | Kth Largest Element in a Stream | Easy | [Code](./solutions/problems/kth_largest_element_in_a_stream) |
 | 783 | Minimum Distance Between BST Nodes | Easy | [Code](./solutions/problems/minimum_distance_between_bst_nodes) |
+| 814 | Binary Tree Pruning | Medium | [Code](./solutions/problems/binary_tree_pruning) |
 | 1022 | Sum of Root To Leaf Binary Numbers | Easy | [Code](./solutions/problems/sum_of_root_to_leaf_binary_numbers) |
 | 1161 | Maximum Level Sum of a Binary Tree | Medium | [Code](./solutions/problems/maximum_level_sum_of_a_binary_tree) |
 | 3331 | Find Subtree Sizes After Changes | Medium | [Code](./solutions/problems/find_subtree_sizes_after_changes) |
@@ -3174,10 +3236,10 @@
 
 </details>
 
-### <a id="simulation"></a>Simulation (67)
+### <a id="simulation"></a>Simulation (68)
 
 <details>
-<summary><b>View 67 problems</b></summary>
+<summary><b>View 68 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3246,6 +3308,7 @@
 | 3360 | Stone Removal Game | Easy | [Code](./solutions/problems/stone_removal_game) |
 | 3379 | Transformed Array | Easy | [Code](./solutions/problems/transformed_array) |
 | 3507 | Minimum Pair Removal to Sort Array I | Easy | [Code](./solutions/problems/minimum_pair_removal_to_sort_array_i) |
+| 3561 | Resulting String After Adjacent Removals | Medium | [Code](./solutions/problems/resulting_string_after_adjacent_removals) |
 | 3653 | XOR After Range Multiplication Queries I | Medium | [Code](./solutions/problems/xor_after_range_multiplication_queries_i) |
 | 3838 | Weighted Word Mapping | Easy | [Code](./solutions/problems/weighted_word_mapping) |
 
@@ -3253,10 +3316,10 @@
 
 </details>
 
-### <a id="binary-tree"></a>Binary Tree (64)
+### <a id="binary-tree"></a>Binary Tree (65)
 
 <details>
-<summary><b>View 64 problems</b></summary>
+<summary><b>View 65 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3322,6 +3385,7 @@
 | 701 | Insert into a Binary Search Tree | Medium | [Code](./solutions/problems/insert_into_a_binary_search_tree) |
 | 703 | Kth Largest Element in a Stream | Easy | [Code](./solutions/problems/kth_largest_element_in_a_stream) |
 | 783 | Minimum Distance Between BST Nodes | Easy | [Code](./solutions/problems/minimum_distance_between_bst_nodes) |
+| 814 | Binary Tree Pruning | Medium | [Code](./solutions/problems/binary_tree_pruning) |
 | 1022 | Sum of Root To Leaf Binary Numbers | Easy | [Code](./solutions/problems/sum_of_root_to_leaf_binary_numbers) |
 | 1161 | Maximum Level Sum of a Binary Tree | Medium | [Code](./solutions/problems/maximum_level_sum_of_a_binary_tree) |
 
@@ -3329,10 +3393,10 @@
 
 </details>
 
-### <a id="heap-priority-queue"></a>Heap (Priority Queue) (60)
+### <a id="heap-priority-queue"></a>Heap (Priority Queue) (63)
 
 <details>
-<summary><b>View 60 problems</b></summary>
+<summary><b>View 63 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3357,8 +3421,11 @@
 | 675 | Cut Off Trees for Golf Event | Hard | [Code](./solutions/problems/cut_off_trees_for_golf_event) |
 | 692 | Top K Frequent Words | Medium | [Code](./solutions/problems/top_k_frequent_words) |
 | 703 | Kth Largest Element in a Stream | Easy | [Code](./solutions/problems/kth_largest_element_in_a_stream) |
+| 743 | Network Delay Time | Medium | [Code](./solutions/problems/network_delay_time) |
 | 767 | Reorganize String | Medium | [Code](./solutions/problems/reorganize_string) |
+| 778 | Swim in Rising Water | Hard | [Code](./solutions/problems/swim_in_rising_water) |
 | 786 | K-th Smallest Prime Fraction | Medium | [Code](./solutions/problems/k-th_smallest_prime_fraction) |
+| 787 | Cheapest Flights Within K Stops | Medium | [Code](./solutions/problems/cheapest_flights_within_k_stops) |
 | 857 | Minimum Cost to Hire K Workers | Hard | [Code](./solutions/problems/minimum_cost_to_hire_k_workers) |
 | 862 | Shortest Subarray with Sum at Least K | Hard | [Code](./solutions/problems/shortest_subarray_with_sum_at_least_k) |
 | 871 | Minimum Number of Refueling Stops | Hard | [Code](./solutions/problems/minimum_number_of_refueling_stops) |
@@ -3470,10 +3537,10 @@
 
 </details>
 
-### <a id="backtracking"></a>Backtracking (54)
+### <a id="backtracking"></a>Backtracking (55)
 
 <details>
-<summary><b>View 54 problems</b></summary>
+<summary><b>View 55 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3511,6 +3578,7 @@
 | 756 | Pyramid Transition Matrix | Medium | [Code](./solutions/problems/pyramid_transition_matrix) |
 | 773 | Sliding Puzzle | Hard | [Code](./solutions/problems/sliding_puzzle) |
 | 784 | Letter Case Permutation | Medium | [Code](./solutions/problems/letter_case_permutation) |
+| 797 | All Paths From Source to Target | Medium | [Code](./solutions/problems/all_paths_from_source_to_target) |
 | 816 | Ambiguous Coordinates | Medium | [Code](./solutions/problems/ambiguous_coordinates) |
 | 842 | Split Array into Fibonacci Sequence | Medium | [Code](./solutions/problems/split_array_into_fibonacci_sequence) |
 | 949 | Largest Time for Given Digits | Medium | [Code](./solutions/problems/largest_time_for_given_digits) |
@@ -3599,10 +3667,10 @@
 
 </details>
 
-### <a id="linked-list"></a>Linked List (42)
+### <a id="linked-list"></a>Linked List (43)
 
 <details>
-<summary><b>View 42 problems</b></summary>
+<summary><b>View 43 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3646,6 +3714,7 @@
 | 706 | Design HashMap | Easy | [Code](./solutions/problems/design_hashmap) |
 | 707 | Design Linked List | Medium | [Code](./solutions/problems/design_linked_list) |
 | 725 | Split Linked List in Parts | Medium | [Code](./solutions/problems/split_linked_list_in_parts) |
+| 817 | Linked List Components | Medium | [Code](./solutions/problems/linked_list_components) |
 | 876 | Middle of the Linked List | Easy | [Code](./solutions/problems/middle_of_the_linked_list) |
 | 3507 | Minimum Pair Removal to Sort Array I | Easy | [Code](./solutions/problems/minimum_pair_removal_to_sort_array_i) |
 
@@ -3653,10 +3722,10 @@
 
 </details>
 
-### <a id="design"></a>Design (30)
+### <a id="design"></a>Design (32)
 
 <details>
-<summary><b>View 30 problems</b></summary>
+<summary><b>View 32 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3689,7 +3758,9 @@
 | 729 | My Calendar I | Medium | [Code](./solutions/problems/my_calendar_i) |
 | 731 | My Calendar II | Medium | [Code](./solutions/problems/my_calendar_ii) |
 | 732 | My Calendar III | Hard | [Code](./solutions/problems/my_calendar_iii) |
+| 745 | Prefix and Suffix Search | Hard | [Code](./solutions/problems/prefix_and_suffix_search) |
 | 1352 | Product of the Last K Numbers | Medium | [Code](./solutions/problems/product_of_the_last_k_numbers) |
+| 1357 | Apply Discount Every n Orders | Medium | [Code](./solutions/problems/apply_discount_every_n_orders) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -3808,6 +3879,42 @@
 
 </details>
 
+### <a id="union-find"></a>Union-Find (24)
+
+<details>
+<summary><b>View 24 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 128 | Longest Consecutive Sequence | Medium | [Code](./solutions/problems/longest_consecutive_sequence) |
+| 130 | Surrounded Regions | Medium | [Code](./solutions/problems/surrounded_regions) |
+| 200 | Number of Islands | Medium | [Code](./solutions/problems/number_of_islands) |
+| 352 | Data Stream as Disjoint Intervals | Hard | [Code](./solutions/problems/data_stream_as_disjoint_intervals) |
+| 399 | Evaluate Division | Medium | [Code](./solutions/problems/evaluate_division) |
+| 547 | Number of Provinces | Medium | [Code](./solutions/problems/number_of_provinces) |
+| 695 | Max Area of Island | Medium | [Code](./solutions/problems/max_area_of_island) |
+| 721 | Accounts Merge | Medium | [Code](./solutions/problems/accounts_merge) |
+| 765 | Couples Holding Hands | Hard | [Code](./solutions/problems/couples_holding_hands) |
+| 778 | Swim in Rising Water | Hard | [Code](./solutions/problems/swim_in_rising_water) |
+| 785 | Is Graph Bipartite? | Medium | [Code](./solutions/problems/is_graph_bipartite%3F) |
+| 803 | Bricks Falling When Hit | Hard | [Code](./solutions/problems/bricks_falling_when_hit) |
+| 827 | Making A Large Island | Hard | [Code](./solutions/problems/making_a_large_island) |
+| 839 | Similar String Groups | Hard | [Code](./solutions/problems/similar_string_groups) |
+| 959 | Regions Cut By Slashes | Medium | [Code](./solutions/problems/regions_cut_by_slashes) |
+| 1020 | Number of Enclaves | Medium | [Code](./solutions/problems/number_of_enclaves) |
+| 1202 | Smallest String With Swaps | Medium | [Code](./solutions/problems/smallest_string_with_swaps) |
+| 1254 | Number of Closed Islands | Medium | [Code](./solutions/problems/number_of_closed_islands) |
+| 1267 | Count Servers that Communicate | Medium | [Code](./solutions/problems/count_servers_that_communicate) |
+| 1391 | Check if There is a Valid Path in a Grid | Medium | [Code](./solutions/problems/check_if_there_is_a_valid_path_in_a_grid) |
+| 1559 | Detect Cycles in 2D Grid | Medium | [Code](./solutions/problems/detect_cycles_in_2d_grid) |
+| 1631 | Path With Minimum Effort | Medium | [Code](./solutions/problems/path_with_minimum_effort) |
+| 2076 | Process Restricted Friend Requests | Hard | [Code](./solutions/problems/process_restricted_friend_requests) |
+| 3619 | Count Islands With Total Value Divisible by K | Medium | [Code](./solutions/problems/count_islands_with_total_value_divisible_by_k) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
 ### <a id="enumeration"></a>Enumeration (23)
 
 <details>
@@ -3843,6 +3950,39 @@
 
 </details>
 
+### <a id="trie"></a>Trie (21)
+
+<details>
+<summary><b>View 21 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 14 | Longest Common Prefix | Easy | [Code](./solutions/problems/longest_common_prefix) |
+| 208 | Implement Trie (Prefix Tree) | Medium | [Code](./solutions/problems/implement_trie_%28prefix_tree%29) |
+| 211 | Design Add and Search Words Data Structure | Medium | [Code](./solutions/problems/design_add_and_search_words_data_structure) |
+| 212 | Word Search II | Hard | [Code](./solutions/problems/word_search_ii) |
+| 386 | Lexicographical Numbers | Medium | [Code](./solutions/problems/lexicographical_numbers) |
+| 421 | Maximum XOR of Two Numbers in an Array | Medium | [Code](./solutions/problems/maximum_xor_of_two_numbers_in_an_array) |
+| 440 | K-th Smallest in Lexicographical Order | Hard | [Code](./solutions/problems/k-th_smallest_in_lexicographical_order) |
+| 648 | Replace Words | Medium | [Code](./solutions/problems/replace_words) |
+| 676 | Implement Magic Dictionary | Medium | [Code](./solutions/problems/implement_magic_dictionary) |
+| 677 | Map Sum Pairs | Medium | [Code](./solutions/problems/map_sum_pairs) |
+| 692 | Top K Frequent Words | Medium | [Code](./solutions/problems/top_k_frequent_words) |
+| 720 | Longest Word in Dictionary | Medium | [Code](./solutions/problems/longest_word_in_dictionary) |
+| 745 | Prefix and Suffix Search | Hard | [Code](./solutions/problems/prefix_and_suffix_search) |
+| 792 | Number of Matching Subsequences | Medium | [Code](./solutions/problems/number_of_matching_subsequences) |
+| 820 | Short Encoding of Words | Medium | [Code](./solutions/problems/short_encoding_of_words) |
+| 1023 | Camelcase Matching | Medium | [Code](./solutions/problems/camelcase_matching) |
+| 1178 | Number of Valid Words for Each Puzzle | Hard | [Code](./solutions/problems/number_of_valid_words_for_each_puzzle) |
+| 1233 | Remove Sub-Folders from the Filesystem | Medium | [Code](./solutions/problems/remove_sub-folders_from_the_filesystem) |
+| 2452 | Words Within Two Edits of Dictionary | Medium | [Code](./solutions/problems/words_within_two_edits_of_dictionary) |
+| 3043 | Find the Length of the Longest Common Prefix | Medium | [Code](./solutions/problems/find_the_length_of_the_longest_common_prefix) |
+| 3093 | Longest Common Suffix Queries | Hard | [Code](./solutions/problems/longest_common_suffix_queries) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
 ### <a id="geometry"></a>Geometry (20)
 
 <details>
@@ -3870,38 +4010,6 @@
 | 1401 | Circle and Rectangle Overlapping | Medium | [Code](./solutions/problems/circle_and_rectangle_overlapping) |
 | 1610 | Maximum Number of Visible Points | Hard | [Code](./solutions/problems/maximum_number_of_visible_points) |
 | 3047 | Find the Largest Area of Square Inside Two Rectangles | Medium | [Code](./solutions/problems/find_the_largest_area_of_square_inside_two_rectangles) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
-### <a id="union-find"></a>Union-Find (20)
-
-<details>
-<summary><b>View 20 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 128 | Longest Consecutive Sequence | Medium | [Code](./solutions/problems/longest_consecutive_sequence) |
-| 130 | Surrounded Regions | Medium | [Code](./solutions/problems/surrounded_regions) |
-| 200 | Number of Islands | Medium | [Code](./solutions/problems/number_of_islands) |
-| 352 | Data Stream as Disjoint Intervals | Hard | [Code](./solutions/problems/data_stream_as_disjoint_intervals) |
-| 399 | Evaluate Division | Medium | [Code](./solutions/problems/evaluate_division) |
-| 547 | Number of Provinces | Medium | [Code](./solutions/problems/number_of_provinces) |
-| 695 | Max Area of Island | Medium | [Code](./solutions/problems/max_area_of_island) |
-| 765 | Couples Holding Hands | Hard | [Code](./solutions/problems/couples_holding_hands) |
-| 785 | Is Graph Bipartite? | Medium | [Code](./solutions/problems/is_graph_bipartite%3F) |
-| 803 | Bricks Falling When Hit | Hard | [Code](./solutions/problems/bricks_falling_when_hit) |
-| 827 | Making A Large Island | Hard | [Code](./solutions/problems/making_a_large_island) |
-| 959 | Regions Cut By Slashes | Medium | [Code](./solutions/problems/regions_cut_by_slashes) |
-| 1020 | Number of Enclaves | Medium | [Code](./solutions/problems/number_of_enclaves) |
-| 1254 | Number of Closed Islands | Medium | [Code](./solutions/problems/number_of_closed_islands) |
-| 1267 | Count Servers that Communicate | Medium | [Code](./solutions/problems/count_servers_that_communicate) |
-| 1391 | Check if There is a Valid Path in a Grid | Medium | [Code](./solutions/problems/check_if_there_is_a_valid_path_in_a_grid) |
-| 1559 | Detect Cycles in 2D Grid | Medium | [Code](./solutions/problems/detect_cycles_in_2d_grid) |
-| 1631 | Path With Minimum Effort | Medium | [Code](./solutions/problems/path_with_minimum_effort) |
-| 2076 | Process Restricted Friend Requests | Hard | [Code](./solutions/problems/process_restricted_friend_requests) |
-| 3619 | Count Islands With Total Value Divisible by K | Medium | [Code](./solutions/problems/count_islands_with_total_value_divisible_by_k) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -3967,36 +4075,6 @@
 
 </details>
 
-### <a id="trie"></a>Trie (18)
-
-<details>
-<summary><b>View 18 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 14 | Longest Common Prefix | Easy | [Code](./solutions/problems/longest_common_prefix) |
-| 208 | Implement Trie (Prefix Tree) | Medium | [Code](./solutions/problems/implement_trie_%28prefix_tree%29) |
-| 211 | Design Add and Search Words Data Structure | Medium | [Code](./solutions/problems/design_add_and_search_words_data_structure) |
-| 212 | Word Search II | Hard | [Code](./solutions/problems/word_search_ii) |
-| 386 | Lexicographical Numbers | Medium | [Code](./solutions/problems/lexicographical_numbers) |
-| 421 | Maximum XOR of Two Numbers in an Array | Medium | [Code](./solutions/problems/maximum_xor_of_two_numbers_in_an_array) |
-| 440 | K-th Smallest in Lexicographical Order | Hard | [Code](./solutions/problems/k-th_smallest_in_lexicographical_order) |
-| 648 | Replace Words | Medium | [Code](./solutions/problems/replace_words) |
-| 676 | Implement Magic Dictionary | Medium | [Code](./solutions/problems/implement_magic_dictionary) |
-| 677 | Map Sum Pairs | Medium | [Code](./solutions/problems/map_sum_pairs) |
-| 692 | Top K Frequent Words | Medium | [Code](./solutions/problems/top_k_frequent_words) |
-| 720 | Longest Word in Dictionary | Medium | [Code](./solutions/problems/longest_word_in_dictionary) |
-| 1023 | Camelcase Matching | Medium | [Code](./solutions/problems/camelcase_matching) |
-| 1178 | Number of Valid Words for Each Puzzle | Hard | [Code](./solutions/problems/number_of_valid_words_for_each_puzzle) |
-| 1233 | Remove Sub-Folders from the Filesystem | Medium | [Code](./solutions/problems/remove_sub-folders_from_the_filesystem) |
-| 2452 | Words Within Two Edits of Dictionary | Medium | [Code](./solutions/problems/words_within_two_edits_of_dictionary) |
-| 3043 | Find the Length of the Longest Common Prefix | Medium | [Code](./solutions/problems/find_the_length_of_the_longest_common_prefix) |
-| 3093 | Longest Common Suffix Queries | Hard | [Code](./solutions/problems/longest_common_suffix_queries) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
 ### <a id="segment-tree"></a>Segment Tree (17)
 
 <details>
@@ -4049,6 +4127,34 @@
 | 1872 | Stone Game VIII | Hard | [Code](./solutions/problems/stone_game_viii) |
 | 1927 | Sum Game | Medium | [Code](./solutions/problems/sum_game) |
 | 2029 | Stone Game IX | Medium | [Code](./solutions/problems/stone_game_ix) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
+### <a id="graph-theory"></a>Graph Theory (16)
+
+<details>
+<summary><b>View 16 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 133 | Clone Graph | Medium | [Code](./solutions/problems/clone_graph) |
+| 310 | Minimum Height Trees | Medium | [Code](./solutions/problems/minimum_height_trees) |
+| 329 | Longest Increasing Path in a Matrix | Hard | [Code](./solutions/problems/longest_increasing_path_in_a_matrix) |
+| 399 | Evaluate Division | Medium | [Code](./solutions/problems/evaluate_division) |
+| 547 | Number of Provinces | Medium | [Code](./solutions/problems/number_of_provinces) |
+| 743 | Network Delay Time | Medium | [Code](./solutions/problems/network_delay_time) |
+| 765 | Couples Holding Hands | Hard | [Code](./solutions/problems/couples_holding_hands) |
+| 785 | Is Graph Bipartite? | Medium | [Code](./solutions/problems/is_graph_bipartite%3F) |
+| 787 | Cheapest Flights Within K Stops | Medium | [Code](./solutions/problems/cheapest_flights_within_k_stops) |
+| 797 | All Paths From Source to Target | Medium | [Code](./solutions/problems/all_paths_from_source_to_target) |
+| 802 | Find Eventual Safe States | Medium | [Code](./solutions/problems/find_eventual_safe_states) |
+| 841 | Keys and Rooms | Medium | [Code](./solutions/problems/keys_and_rooms) |
+| 997 | Find the Town Judge | Easy | [Code](./solutions/problems/find_the_town_judge) |
+| 2076 | Process Restricted Friend Requests | Hard | [Code](./solutions/problems/process_restricted_friend_requests) |
+| 2097 | Valid Arrangement of Pairs | Hard | [Code](./solutions/problems/valid_arrangement_of_pairs) |
+| 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [Code](./solutions/problems/shortest_path_with_at_most_k_consecutive_identical_characters) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -4158,24 +4264,24 @@
 
 </details>
 
-### <a id="graph-theory"></a>Graph Theory (11)
+### <a id="minimax"></a>Minimax (11)
 
 <details>
 <summary><b>View 11 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
-| 133 | Clone Graph | Medium | [Code](./solutions/problems/clone_graph) |
-| 310 | Minimum Height Trees | Medium | [Code](./solutions/problems/minimum_height_trees) |
-| 329 | Longest Increasing Path in a Matrix | Hard | [Code](./solutions/problems/longest_increasing_path_in_a_matrix) |
-| 399 | Evaluate Division | Medium | [Code](./solutions/problems/evaluate_division) |
-| 547 | Number of Provinces | Medium | [Code](./solutions/problems/number_of_provinces) |
-| 765 | Couples Holding Hands | Hard | [Code](./solutions/problems/couples_holding_hands) |
-| 785 | Is Graph Bipartite? | Medium | [Code](./solutions/problems/is_graph_bipartite%3F) |
-| 841 | Keys and Rooms | Medium | [Code](./solutions/problems/keys_and_rooms) |
-| 997 | Find the Town Judge | Easy | [Code](./solutions/problems/find_the_town_judge) |
-| 2076 | Process Restricted Friend Requests | Hard | [Code](./solutions/problems/process_restricted_friend_requests) |
-| 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [Code](./solutions/problems/shortest_path_with_at_most_k_consecutive_identical_characters) |
+| 292 | Nim Game | Easy | [Code](./solutions/problems/nim_game) |
+| 486 | Predict the Winner | Medium | [Code](./solutions/problems/predict_the_winner) |
+| 778 | Swim in Rising Water | Hard | [Code](./solutions/problems/swim_in_rising_water) |
+| 877 | Stone Game | Medium | [Code](./solutions/problems/stone_game) |
+| 1140 | Stone Game II | Medium | [Code](./solutions/problems/stone_game_ii) |
+| 1406 | Stone Game III | Hard | [Code](./solutions/problems/stone_game_iii) |
+| 1510 | Stone Game IV | Hard | [Code](./solutions/problems/stone_game_iv) |
+| 1686 | Stone Game VI | Medium | [Code](./solutions/problems/stone_game_vi) |
+| 1690 | Stone Game VII | Medium | [Code](./solutions/problems/stone_game_vii) |
+| 1872 | Stone Game VIII | Hard | [Code](./solutions/problems/stone_game_viii) |
+| 2029 | Stone Game IX | Medium | [Code](./solutions/problems/stone_game_ix) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -4220,28 +4326,6 @@
 | 1049 | Last Stone Weight II | Medium | [Code](./solutions/problems/last_stone_weight_ii) |
 | 1449 | Form Largest Integer With Digits That Add up to Target | Hard | [Code](./solutions/problems/form_largest_integer_with_digits_that_add_up_to_target) |
 | 1774 | Closest Dessert Cost | Medium | [Code](./solutions/problems/closest_dessert_cost) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
-### <a id="minimax"></a>Minimax (10)
-
-<details>
-<summary><b>View 10 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 292 | Nim Game | Easy | [Code](./solutions/problems/nim_game) |
-| 486 | Predict the Winner | Medium | [Code](./solutions/problems/predict_the_winner) |
-| 877 | Stone Game | Medium | [Code](./solutions/problems/stone_game) |
-| 1140 | Stone Game II | Medium | [Code](./solutions/problems/stone_game_ii) |
-| 1406 | Stone Game III | Hard | [Code](./solutions/problems/stone_game_iii) |
-| 1510 | Stone Game IV | Hard | [Code](./solutions/problems/stone_game_iv) |
-| 1686 | Stone Game VI | Medium | [Code](./solutions/problems/stone_game_vi) |
-| 1690 | Stone Game VII | Medium | [Code](./solutions/problems/stone_game_vii) |
-| 1872 | Stone Game VIII | Hard | [Code](./solutions/problems/stone_game_viii) |
-| 2029 | Stone Game IX | Medium | [Code](./solutions/problems/stone_game_ix) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -4771,6 +4855,22 @@
 
 </details>
 
+### <a id="shortest-path"></a>Shortest Path (4)
+
+<details>
+<summary><b>View 4 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 399 | Evaluate Division | Medium | [Code](./solutions/problems/evaluate_division) |
+| 743 | Network Delay Time | Medium | [Code](./solutions/problems/network_delay_time) |
+| 787 | Cheapest Flights Within K Stops | Medium | [Code](./solutions/problems/cheapest_flights_within_k_stops) |
+| 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [Code](./solutions/problems/shortest_path_with_at_most_k_consecutive_identical_characters) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
 ### <a id="treap"></a>Treap (4)
 
 <details>
@@ -4843,6 +4943,36 @@
 | 75 | Sort Colors | Medium | [Code](./solutions/problems/sort_colors) |
 | 1051 | Height Checker | Easy | [Code](./solutions/problems/height_checker) |
 | 1122 | Relative Sort Array | Easy | [Code](./solutions/problems/relative_sort_array) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
+### <a id="dijkstras-algorithm"></a>Dijkstra's Algorithm (3)
+
+<details>
+<summary><b>View 3 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 743 | Network Delay Time | Medium | [Code](./solutions/problems/network_delay_time) |
+| 778 | Swim in Rising Water | Hard | [Code](./solutions/problems/swim_in_rising_water) |
+| 1631 | Path With Minimum Effort | Medium | [Code](./solutions/problems/path_with_minimum_effort) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
+### <a id="directed-acyclic-graph"></a>Directed Acyclic Graph (3)
+
+<details>
+<summary><b>View 3 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 329 | Longest Increasing Path in a Matrix | Hard | [Code](./solutions/problems/longest_increasing_path_in_a_matrix) |
+| 797 | All Paths From Source to Target | Medium | [Code](./solutions/problems/all_paths_from_source_to_target) |
+| 1461 | Check If a String Contains All Binary Codes of Size K | Medium | [Code](./solutions/problems/check_if_a_string_contains_all_binary_codes_of_size_k) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -4953,6 +5083,35 @@
 
 </details>
 
+### <a id="topological-sort"></a>Topological Sort (3)
+
+<details>
+<summary><b>View 3 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 310 | Minimum Height Trees | Medium | [Code](./solutions/problems/minimum_height_trees) |
+| 329 | Longest Increasing Path in a Matrix | Hard | [Code](./solutions/problems/longest_increasing_path_in_a_matrix) |
+| 802 | Find Eventual Safe States | Medium | [Code](./solutions/problems/find_eventual_safe_states) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
+### <a id="a-search"></a>A* Search (2)
+
+<details>
+<summary><b>View 2 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 773 | Sliding Puzzle | Hard | [Code](./solutions/problems/sliding_puzzle) |
+| 818 | Race Car | Hard | [Code](./solutions/problems/race_car) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
 ### <a id="binary-lifting"></a>Binary Lifting (2)
 
 <details>
@@ -5009,20 +5168,6 @@
 
 </details>
 
-### <a id="directed-acyclic-graph"></a>Directed Acyclic Graph (2)
-
-<details>
-<summary><b>View 2 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 329 | Longest Increasing Path in a Matrix | Hard | [Code](./solutions/problems/longest_increasing_path_in_a_matrix) |
-| 1461 | Check If a String Contains All Binary Codes of Size K | Medium | [Code](./solutions/problems/check_if_a_string_contains_all_binary_codes_of_size_k) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
 ### <a id="extended-euclidean-algorithm"></a>Extended Euclidean Algorithm (2)
 
 <details>
@@ -5060,6 +5205,20 @@
 | :---: | :--- | :---: | :---: |
 | 785 | Is Graph Bipartite? | Medium | [Code](./solutions/problems/is_graph_bipartite%3F) |
 | 1411 | Number of Ways to Paint N × 3 Grid | Hard | [Code](./solutions/problems/number_of_ways_to_paint_n_%C3%97_3_grid) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
+### <a id="heuristic-search"></a>Heuristic Search (2)
+
+<details>
+<summary><b>View 2 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 773 | Sliding Puzzle | Hard | [Code](./solutions/problems/sliding_puzzle) |
+| 818 | Race Car | Hard | [Code](./solutions/problems/race_car) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -5177,20 +5336,6 @@
 
 </details>
 
-### <a id="shortest-path"></a>Shortest Path (2)
-
-<details>
-<summary><b>View 2 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 399 | Evaluate Division | Medium | [Code](./solutions/problems/evaluate_division) |
-| 3970 | Shortest Path With At Most K Consecutive Identical Characters | Medium | [Code](./solutions/problems/shortest_path_with_at_most_k_consecutive_identical_characters) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
 ### <a id="ternary-search"></a>Ternary Search (2)
 
 <details>
@@ -5200,33 +5345,6 @@
 | :---: | :--- | :---: | :---: |
 | 852 | Peak Index in a Mountain Array | Medium | [Code](./solutions/problems/peak_index_in_a_mountain_array) |
 | 1095 | Find in Mountain Array | Hard | [Code](./solutions/problems/find_in_mountain_array) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
-### <a id="topological-sort"></a>Topological Sort (2)
-
-<details>
-<summary><b>View 2 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 310 | Minimum Height Trees | Medium | [Code](./solutions/problems/minimum_height_trees) |
-| 329 | Longest Increasing Path in a Matrix | Hard | [Code](./solutions/problems/longest_increasing_path_in_a_matrix) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
-### <a id="a-search"></a>A* Search (1)
-
-<details>
-<summary><b>View 1 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 773 | Sliding Puzzle | Hard | [Code](./solutions/problems/sliding_puzzle) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -5284,19 +5402,6 @@
 
 </details>
 
-### <a id="dijkstras-algorithm"></a>Dijkstra's Algorithm (1)
-
-<details>
-<summary><b>View 1 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 1631 | Path With Minimum Effort | Medium | [Code](./solutions/problems/path_with_minimum_effort) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
 ### <a id="dinics-algorithm"></a>Dinic's Algorithm (1)
 
 <details>
@@ -5323,6 +5428,32 @@
 
 </details>
 
+### <a id="eulerian-circuit"></a>Eulerian Circuit (1)
+
+<details>
+<summary><b>View 1 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 2097 | Valid Arrangement of Pairs | Hard | [Code](./solutions/problems/valid_arrangement_of_pairs) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
+### <a id="eulerian-path"></a>Eulerian Path (1)
+
+<details>
+<summary><b>View 1 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 2097 | Valid Arrangement of Pairs | Hard | [Code](./solutions/problems/valid_arrangement_of_pairs) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
 ### <a id="floydwarshall-algorithm"></a>Floyd–Warshall Algorithm (1)
 
 <details>
@@ -5344,19 +5475,6 @@
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
 | 980 | Unique Paths III | Hard | [Code](./solutions/problems/unique_paths_iii) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
-### <a id="heuristic-search"></a>Heuristic Search (1)
-
-<details>
-<summary><b>View 1 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 773 | Sliding Puzzle | Hard | [Code](./solutions/problems/sliding_puzzle) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -5396,6 +5514,19 @@
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
 | 973 | K Closest Points to Origin | Medium | [Code](./solutions/problems/k_closest_points_to_origin) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
+### <a id="kosarajus-algorithm"></a>Kosaraju's Algorithm (1)
+
+<details>
+<summary><b>View 1 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 802 | Find Eventual Safe States | Medium | [Code](./solutions/problems/find_eventual_safe_states) |
 
 [⬆️ Back to Top](#quick-navigation)
 
@@ -5583,6 +5714,19 @@
 
 </details>
 
+### <a id="semi-eulerian-graph"></a>Semi-Eulerian Graph (1)
+
+<details>
+<summary><b>View 1 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 2097 | Valid Arrangement of Pairs | Hard | [Code](./solutions/problems/valid_arrangement_of_pairs) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
 ### <a id="sparse-table"></a>Sparse Table (1)
 
 <details>
@@ -5656,6 +5800,19 @@
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
 | 3934 | Smallest Unique Subarray | Hard | [Code](./solutions/problems/smallest_unique_subarray) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
+### <a id="tarjans-scc-algorithm"></a>Tarjan's SCC Algorithm (1)
+
+<details>
+<summary><b>View 1 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 802 | Find Eventual Safe States | Medium | [Code](./solutions/problems/find_eventual_safe_states) |
 
 [⬆️ Back to Top](#quick-navigation)
 

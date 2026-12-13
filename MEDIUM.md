@@ -1,4 +1,4 @@
-# 🟡 LeetCode Medium Problems (676)
+# 🟡 LeetCode Medium Problems (689)
 
 [Easy Problems 🟢](./EASY.md) | [⬅️ Back to All Problems](./README.md) | [Problems by Topics 📚](./TOPICS.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -287,6 +287,7 @@
 | 714 | Best Time to Buy and Sell Stock with Transaction Fee | `Array`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/best_time_to_buy_and_sell_stock_with_transaction_fee) |
 | 718 | Maximum Length of Repeated Subarray | `Array`, `Binary Search`, `Dynamic Programming`, `Sliding Window`, `Rolling Hash`, `Hash Function` | [Code](./solutions/problems/maximum_length_of_repeated_subarray) |
 | 720 | Longest Word in Dictionary | `Array`, `Hash Table`, `String`, `Trie`, `Sorting` | [Code](./solutions/problems/longest_word_in_dictionary) |
+| 721 | Accounts Merge | `Array`, `Hash Table`, `String`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Sorting` | [Code](./solutions/problems/accounts_merge) |
 | 722 | Remove Comments | `Array`, `String` | [Code](./solutions/problems/remove_comments) |
 | 725 | Split Linked List in Parts | `Linked List` | [Code](./solutions/problems/split_linked_list_in_parts) |
 | 729 | My Calendar I | `Array`, `Binary Search`, `Design`, `Segment Tree`, `Ordered Set` | [Code](./solutions/problems/my_calendar_i) |
@@ -295,10 +296,12 @@
 | 738 | Monotone Increasing Digits | `Math`, `Greedy` | [Code](./solutions/problems/monotone_increasing_digits) |
 | 739 | Daily Temperatures | `Array`, `Stack`, `Monotonic Stack` | [Code](./solutions/problems/daily_temperatures) |
 | 740 | Delete and Earn | `Array`, `Hash Table`, `Dynamic Programming` | [Code](./solutions/problems/delete_and_earn) |
+| 743 | Network Delay Time | `Depth-First Search`, `Breadth-First Search`, `Graph Theory`, `Heap (Priority Queue)`, `Shortest Path`, `Dijkstra's Algorithm` | [Code](./solutions/problems/network_delay_time) |
 | 752 | Open the Lock | `Array`, `Hash Table`, `String`, `Breadth-First Search`, `Bidirectional Search` | [Code](./solutions/problems/open_the_lock) |
 | 754 | Reach a Number | `Math`, `Binary Search` | [Code](./solutions/problems/reach_a_number) |
 | 756 | Pyramid Transition Matrix | `Hash Table`, `String`, `Backtracking`, `Bit Manipulation` | [Code](./solutions/problems/pyramid_transition_matrix) |
 | 763 | Partition Labels | `Hash Table`, `Two Pointers`, `String`, `Greedy` | [Code](./solutions/problems/partition_labels) |
+| 764 | Largest Plus Sign | `Array`, `Dynamic Programming` | [Code](./solutions/problems/largest_plus_sign) |
 | 767 | Reorganize String | `Hash Table`, `String`, `Greedy`, `Sorting`, `Heap (Priority Queue)`, `Counting` | [Code](./solutions/problems/reorganize_string) |
 | 769 | Max Chunks To Make Sorted | `Array`, `Stack`, `Greedy`, `Sorting`, `Monotonic Stack` | [Code](./solutions/problems/max_chunks_to_make_sorted) |
 | 775 | Global and Local Inversions | `Array`, `Math` | [Code](./solutions/problems/global_and_local_inversions) |
@@ -308,19 +311,26 @@
 | 784 | Letter Case Permutation | `String`, `Backtracking`, `Bit Manipulation` | [Code](./solutions/problems/letter_case_permutation) |
 | 785 | Is Graph Bipartite? | `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Graph Theory`, `Graph Coloring`, `Bipartite Graph` | [Code](./solutions/problems/is_graph_bipartite%3F) |
 | 786 | K-th Smallest Prime Fraction | `Array`, `Two Pointers`, `Binary Search`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/k-th_smallest_prime_fraction) |
+| 787 | Cheapest Flights Within K Stops | `Dynamic Programming`, `Depth-First Search`, `Breadth-First Search`, `Graph Theory`, `Heap (Priority Queue)`, `Shortest Path` | [Code](./solutions/problems/cheapest_flights_within_k_stops) |
 | 788 | Rotated Digits | `Math`, `Dynamic Programming` | [Code](./solutions/problems/rotated_digits) |
 | 789 | Escape The Ghosts | `Array`, `Math` | [Code](./solutions/problems/escape_the_ghosts) |
 | 790 | Domino and Tromino Tiling | `Dynamic Programming` | [Code](./solutions/problems/domino_and_tromino_tiling) |
 | 791 | Custom Sort String | `Hash Table`, `String`, `Sorting` | [Code](./solutions/problems/custom_sort_string) |
+| 792 | Number of Matching Subsequences | `Array`, `Hash Table`, `String`, `Binary Search`, `Dynamic Programming`, `Trie`, `Sorting` | [Code](./solutions/problems/number_of_matching_subsequences) |
 | 794 | Valid Tic-Tac-Toe State | `Array`, `Matrix` | [Code](./solutions/problems/valid_tic-tac-toe_state) |
 | 795 | Number of Subarrays with Bounded Maximum | `Array`, `Two Pointers` | [Code](./solutions/problems/number_of_subarrays_with_bounded_maximum) |
+| 797 | All Paths From Source to Target | `Backtracking`, `Depth-First Search`, `Breadth-First Search`, `Graph Theory`, `Directed Acyclic Graph` | [Code](./solutions/problems/all_paths_from_source_to_target) |
 | 799 | Champagne Tower | `Dynamic Programming` | [Code](./solutions/problems/champagne_tower) |
+| 802 | Find Eventual Safe States | `Depth-First Search`, `Breadth-First Search`, `Graph Theory`, `Topological Sort`, `Kosaraju's Algorithm`, `Tarjan's SCC Algorithm` | [Code](./solutions/problems/find_eventual_safe_states) |
 | 807 | Max Increase to Keep City Skyline | `Array`, `Greedy`, `Matrix` | [Code](./solutions/problems/max_increase_to_keep_city_skyline) |
 | 808 | Soup Servings | `Math`, `Dynamic Programming`, `Probability and Statistics` | [Code](./solutions/problems/soup_servings) |
 | 809 | Expressive Words | `Array`, `Two Pointers`, `String` | [Code](./solutions/problems/expressive_words) |
 | 811 | Subdomain Visit Count | `Array`, `Hash Table`, `String`, `Counting` | [Code](./solutions/problems/subdomain_visit_count) |
 | 813 | Largest Sum of Averages | `Array`, `Dynamic Programming`, `Prefix Sum` | [Code](./solutions/problems/largest_sum_of_averages) |
+| 814 | Binary Tree Pruning | `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/binary_tree_pruning) |
 | 816 | Ambiguous Coordinates | `String`, `Backtracking`, `Enumeration` | [Code](./solutions/problems/ambiguous_coordinates) |
+| 817 | Linked List Components | `Array`, `Hash Table`, `Linked List` | [Code](./solutions/problems/linked_list_components) |
+| 820 | Short Encoding of Words | `Array`, `Hash Table`, `String`, `Trie` | [Code](./solutions/problems/short_encoding_of_words) |
 | 822 | Card Flipping Game | `Array`, `Hash Table` | [Code](./solutions/problems/card_flipping_game) |
 | 825 | Friends Of Appropriate Ages | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [Code](./solutions/problems/friends_of_appropriate_ages) |
 | 826 | Most Profit Assigning Work | `Array`, `Two Pointers`, `Binary Search`, `Greedy`, `Sorting` | [Code](./solutions/problems/most_profit_assigning_work) |
@@ -448,6 +458,7 @@
 | 1190 | Reverse Substrings Between Each Pair of Parentheses | `String`, `Stack`, `Bracket Sequences` | [Code](./solutions/problems/reverse_substrings_between_each_pair_of_parentheses) |
 | 1191 | K-Concatenation Maximum Sum | `Array`, `Dynamic Programming` | [Code](./solutions/problems/k-concatenation_maximum_sum) |
 | 1201 | Ugly Number III | `Math`, `Binary Search`, `Combinatorics`, `Number Theory`, `Least Common Multiple`, `Euclidean Algorithm`, `Greatest Common Divisor`, `Inclusion-Exclusion Principle` | [Code](./solutions/problems/ugly_number_iii) |
+| 1202 | Smallest String With Swaps | `Array`, `Hash Table`, `String`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Sorting` | [Code](./solutions/problems/smallest_string_with_swaps) |
 | 1208 | Get Equal Substrings Within Budget | `String`, `Binary Search`, `Sliding Window`, `Prefix Sum` | [Code](./solutions/problems/get_equal_substrings_within_budget) |
 | 1209 | Remove All Adjacent Duplicates in String II | `String`, `Stack` | [Code](./solutions/problems/remove_all_adjacent_duplicates_in_string_ii) |
 | 1218 | Longest Arithmetic Subsequence of Given Difference | `Array`, `Hash Table`, `Dynamic Programming` | [Code](./solutions/problems/longest_arithmetic_subsequence_of_given_difference) |
@@ -490,6 +501,7 @@
 | 1347 | Minimum Number of Steps to Make Two Strings Anagram | `Hash Table`, `String`, `Counting` | [Code](./solutions/problems/minimum_number_of_steps_to_make_two_strings_anagram) |
 | 1352 | Product of the Last K Numbers | `Array`, `Math`, `Design`, `Data Stream`, `Prefix Sum` | [Code](./solutions/problems/product_of_the_last_k_numbers) |
 | 1353 | Maximum Number of Events That Can Be Attended | `Array`, `Greedy`, `Sorting`, `Heap (Priority Queue)` | [Code](./solutions/problems/maximum_number_of_events_that_can_be_attended) |
+| 1357 | Apply Discount Every n Orders | `Array`, `Hash Table`, `Design` | [Code](./solutions/problems/apply_discount_every_n_orders) |
 | 1358 | Number of Substrings Containing All Three Characters | `Hash Table`, `String`, `Sliding Window` | [Code](./solutions/problems/number_of_substrings_containing_all_three_characters) |
 | 1362 | Closest Divisors | `Math`, `Prime Factorization` | [Code](./solutions/problems/closest_divisors) |
 | 1366 | Rank Teams by Votes | `Array`, `Hash Table`, `String`, `Sorting`, `Counting` | [Code](./solutions/problems/rank_teams_by_votes) |
@@ -652,6 +664,7 @@
 | 3488 | Closest Equal Element Queries | `Array`, `Hash Table`, `Binary Search` | [Code](./solutions/problems/closest_equal_element_queries) |
 | 3546 | Equal Sum Grid Partition I | `Array`, `Matrix`, `Enumeration`, `Prefix Sum` | [Code](./solutions/problems/equal_sum_grid_partition_i) |
 | 3551 | Minimum Swaps to Sort by Digit Sum | `Array`, `Hash Table`, `Sorting` | [Code](./solutions/problems/minimum_swaps_to_sort_by_digit_sum) |
+| 3561 | Resulting String After Adjacent Removals | `String`, `Stack`, `Simulation` | [Code](./solutions/problems/resulting_string_after_adjacent_removals) |
 | 3573 | Best Time to Buy and Sell Stock V | `Array`, `Dynamic Programming` | [Code](./solutions/problems/best_time_to_buy_and_sell_stock_v) |
 | 3619 | Count Islands With Total Value Divisible by K | `Array`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Matrix` | [Code](./solutions/problems/count_islands_with_total_value_divisible_by_k) |
 | 3629 | Minimum Jumps to Reach End via Prime Teleportation | `Array`, `Hash Table`, `Math`, `Breadth-First Search`, `Number Theory` | [Code](./solutions/problems/minimum_jumps_to_reach_end_via_prime_teleportation) |
