@@ -3,76 +3,102 @@ import re
 import urllib.parse
 import requests
 
-# กำหนด Path ของโฟลเดอร์โจทย์
-solutions_path = "solutions/problems"
-if not os.path.exists(solutions_path):
-    solutions_path = "solutions"
+# 1. สแกนหาทุกโฟลเดอร์ที่มีไฟล์โค้ดอยู่ข้างใน (รองรับทั้งโฟลเดอร์ซ้อนหลายชั้นและชั้นเดียว)
+base_path = "solutions"
+problem_folders = []  # เก็บ tuple (folder_name, relative_path)
 
-folders = [d for d in os.listdir(solutions_path) if os.path.isdir(os.path.join(solutions_path, d))]
+if os.path.exists(base_path):
+    for root, dirs, files in os.walk(base_path):
+        # กรองเอาเฉพาะโฟลเดอร์ที่มีไฟล์โค้ดอยู่ข้างในจริงๆ
+        code_files = [f for f in files if not f.startswith(".") and f != "README.md"]
+        if code_files and root != base_path:
+            folder_name = os.path.basename(root)
+            rel_path = root.replace("\\", "/")
+            problem_folders.append((folder_name, rel_path))
 
-print(f"พบโฟลเดอร์โจทย์ทั้งหมด {len(folders)} ข้อ กำลังดึงข้อมูลโจทย์...")
+print(f"พบโฟลเดอร์โจทย์ทั้งหมด {len(problem_folders)} ข้อ กำลังดึงข้อมูลโจทย์...")
 
-tags_dataset_url = "https://raw.githubusercontent.com/WilliamZhang20/leetcode-clusters/master/data/problems.json"
+# 2. ดึงข้อมูลโจทย์ล่าสุดทั้งหมดจาก LeetCode Official API (ครบทุกข้อถึงปัจจุบัน)
+leetcode_api_url = "https://leetcode.com/api/problems/all/"
+headers = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+}
 try:
-    response = requests.get(tags_dataset_url, timeout=15)
-    response.raise_for_status()
-    data = response.json()
+    lc_resp = requests.get(leetcode_api_url, headers=headers, timeout=20)
+    lc_resp.raise_for_status()
+    lc_data = lc_resp.json()
 except (requests.RequestException, ValueError) as e:
-    raise SystemExit(f"ข้อผิดพลาด: ไม่สามารถดึงข้อมูลโจทย์ได้ ({e})") from e
+    raise SystemExit(f"ข้อผิดพลาด: ไม่สามารถดึงข้อมูลจาก LeetCode API ได้ ({e})") from e
 
-if not isinstance(data, dict) or not isinstance(data.get("problems"), list):
-    raise SystemExit("ข้อผิดพลาด: รูปแบบข้อมูลโจทย์ที่ได้รับไม่ถูกต้อง")
+# ดึง Tags เสริมจาก dataset เดิม
+print("กำลังจัดเตรียมข้อมูล Topics / Tags...")
+tags_dataset_url = "https://raw.githubusercontent.com/WilliamZhang20/leetcode-clusters/master/data/problems.json"
+tags_map = {}
+try:
+    t_resp = requests.get(tags_dataset_url, timeout=15)
+    if t_resp.ok:
+        t_data = t_resp.json()
+        tag_name_lookup = {t["slug"]: t["name"] for t in t_data.get("tags", [])}
+        for p in t_data.get("problems", []):
+            p_tags = [tag_name_lookup.get(t, t.title()) for t in p.get("tags", [])]
+            tags_map[p["slug"]] = p_tags
+except Exception:
+    pass
 
 def normalize_key(s):
+    # ตัดเลขข้อนำหน้าออกก่อน เช่น "0001-two-sum" หรือ "1. Two Sum" -> "two-sum"
+    s = re.sub(r'^\d+[\.\-\_\s]*', '', s)
     return re.sub(r'[^a-z0-9]', '', s.lower())
 
-# สร้าง Map ของข้อมูลโจทย์และ Topics / Tags
-print("กำลังจัดเตรียมข้อมูล Topics / Tags...")
-tags_map = {}
-tag_name_lookup = {t["slug"]: t["name"] for t in data.get("tags", [])}
-
-# สร้าง Map จับคู่ด้วย title_slug และ title
+diff_lookup = {1: "Easy", 2: "Medium", 3: "Hard"}
 problem_map = {}
-for p in data["problems"]:
-    title_slug = p["slug"]
-    question_id = int(p["id"])
-    title = p["title"].strip()
-    p_tags = [tag_name_lookup.get(t, t.title()) for t in p.get("tags", [])]
 
-    item = {
-        "id": question_id,
+for item in lc_data.get("stat_status_pairs", []):
+    stat = item["stat"]
+    qid = int(stat["frontend_question_id"])
+    title = stat["question__title"].strip()
+    slug = stat["question__title_slug"]
+    diff = diff_lookup.get(item["difficulty"]["level"], "-")
+    p_tags = tags_map.get(slug, [])
+
+    info = {
+        "id": qid,
         "title": title,
-        "difficulty": p["difficulty"],
-        "slug": title_slug
+        "difficulty": diff,
+        "slug": slug,
+        "tags": p_tags
     }
-    problem_map[title_slug] = item
-    problem_map[normalize_key(title_slug)] = item
-    problem_map[normalize_key(title)] = item
-    tags_map[title_slug] = p_tags
-    tags_map[normalize_key(title_slug)] = p_tags
-    tags_map[normalize_key(title)] = p_tags
+    problem_map[slug] = info
+    problem_map[normalize_key(slug)] = info
+    problem_map[normalize_key(title)] = info
+    problem_map[str(qid)] = info  # รองรับการจับคู่ด้วยเลขข้อตรงๆ
 
-# รวบรวมข้อมูลโจทย์ พร้อมแมตช์เลขข้อและ Topics
+# 3. รวบรวมข้อมูลโจทย์ พร้อมแมตช์เลขข้อและ Topics
 solved_problems = []
 
-for folder in folders:
-    slug = folder.replace("_", "-").lower()
+for folder, rel_path in problem_folders:
+    slug_guess = folder.replace("_", "-").lower()
     norm_key = normalize_key(folder)
-    info = problem_map.get(slug) or problem_map.get(norm_key)
-    
-    folder_encoded = urllib.parse.quote(folder)
-    link = f"[Code](./{solutions_path}/{folder_encoded})"
-    
-    # ค้นหา Tags ของโจทย์
-    tags = tags_map.get(slug) or tags_map.get(norm_key)
-    tags = tags or []
-    
+    # เช็กว่าชื่อโฟลเดอร์ขึ้นต้นด้วยเลขข้อไหม เผื่อใช้จับคู่สำรอง
+    num_match = re.match(r'^0*(\d+)', folder)
+    num_key = num_match.group(1) if num_match else ""
+
+    info = (
+        problem_map.get(slug_guess)
+        or problem_map.get(norm_key)
+        or (problem_map.get(num_key) if num_key else None)
+    )
+
+    # เข้ารหัส URL ทีละส่วนของ path เพื่อให้ลิงก์กดเปิดได้จริงบน GitHub
+    encoded_path = "/".join(urllib.parse.quote(part) for part in rel_path.split("/"))
+    link = f"[Code](./{encoded_path})"
+
     if info:
         solved_problems.append({
             "id": info["id"],
             "title": info["title"],
             "difficulty": info["difficulty"],
-            "tags": tags,
+            "tags": info["tags"],
             "link": link
         })
     else:
@@ -80,7 +106,7 @@ for folder in folders:
             "id": 9999,
             "title": folder,
             "difficulty": "-",
-            "tags": tags,
+            "tags": [],
             "link": link
         })
 
@@ -130,7 +156,7 @@ markdown_content += '<a id="contents"></a>\n'
 markdown_content += "## 📌 Contents\n\n"
 markdown_content += "- [📖 My LeetCode Journey](#my-leetcode-journey)\n"
 markdown_content += "- [📂 Browse Problems by Category](#browse-problems)\n"
-markdown_content += f"- [📋 All Solved Problems ({len(folders)} Problems)](#all-solved-problems)\n"
+markdown_content += f"- [📋 All Solved Problems ({len(solved_problems)} Problems)](#all-solved-problems)\n"
 markdown_content += "- [⚙️ How to Set This Up Yourself](#how-to-set-this-up-yourself)\n\n"
 markdown_content += "---\n\n"
 
@@ -157,7 +183,7 @@ markdown_content += "[⬆️ Back to Contents](#contents)\n\n"
 markdown_content += "---\n\n"
 
 # ส่วนที่ 3: สถิติและตารางสารบัญรวม
-markdown_content += f'### <a id="all-solved-problems"></a>📋 All Solved Problems ({len(folders)} Problems)\n\n'
+markdown_content += f'### <a id="all-solved-problems"></a>📋 All Solved Problems ({len(solved_problems)} Problems)\n\n'
 markdown_content += generate_markdown_table(solved_problems, include_difficulty=True)
 markdown_content += "\n[⬆️ Back to Contents](#contents)\n\n"
 
@@ -266,4 +292,4 @@ for t in sorted_topics:
 with open("TOPICS.md", "w", encoding="utf-8") as f:
     f.write(topics_content)
 
-print(f"สร้างไฟล์ README.md, EASY.md ({len(easy_problems)}), MEDIUM.md ({len(medium_problems)}), HARD.md ({len(hard_problems)}), TOPICS.md ({len(sorted_topics)} topics) สำเร็จ!")
+print(f"สร้างไฟล์ README.md ({len(solved_problems)}), EASY.md ({len(easy_problems)}), MEDIUM.md ({len(medium_problems)}), HARD.md ({len(hard_problems)}), TOPICS.md ({len(sorted_topics)} topics) สำเร็จ!")
