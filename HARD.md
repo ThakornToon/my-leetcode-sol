@@ -1,4 +1,4 @@
-# 🔴 LeetCode Hard Problems (223)
+# 🔴 LeetCode Hard Problems (225)
 
 [Easy Problems 🟢](./EASY.md) | [Medium Problems 🟡](./MEDIUM.md) | [Problems by Topics 📚](./TOPICS.md) | [⬅️ Back to All Problems](./README.md)
 
@@ -134,6 +134,7 @@
 | 1001 | Grid Illumination | `Array`, `Hash Table` | [Code](./solutions/problems/grid_illumination) |
 | 1012 | Numbers With Repeated Digits | `Math`, `Dynamic Programming` | [Code](./solutions/problems/numbers_with_repeated_digits) |
 | 1028 | Recover a Tree From Preorder Traversal | `String`, `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/recover_a_tree_from_preorder_traversal) |
+| 1032 | Stream of Characters | `Array`, `String`, `Design`, `Trie`, `Data Stream`, `Aho–Corasick Algorithm` | [Code](./solutions/problems/stream_of_characters) |
 | 1036 | Escape a Large Maze | `Array`, `Hash Table`, `Depth-First Search`, `Breadth-First Search`, `Bidirectional Search` | [Code](./solutions/problems/escape_a_large_maze) |
 | 1074 | Number of Submatrices That Sum to Target | `Array`, `Hash Table`, `Matrix`, `Prefix Sum` | [Code](./solutions/problems/number_of_submatrices_that_sum_to_target) |
 | 1095 | Find in Mountain Array | `Array`, `Binary Search`, `Interactive`, `Ternary Search` | [Code](./solutions/problems/find_in_mountain_array) |
@@ -211,6 +212,7 @@
 | 2076 | Process Restricted Friend Requests | `Union-Find`, `Graph Theory` | [Code](./solutions/problems/process_restricted_friend_requests) |
 | 2088 | Count Fertile Pyramids in a Land | `Array`, `Dynamic Programming`, `Matrix` | [Code](./solutions/problems/count_fertile_pyramids_in_a_land) |
 | 2097 | Valid Arrangement of Pairs | `Array`, `Depth-First Search`, `Graph Theory`, `Eulerian Circuit`, `Eulerian Path`, `Semi-Eulerian Graph` | [Code](./solutions/problems/valid_arrangement_of_pairs) |
+| 2262 | Total Appeal of A String | `Hash Table`, `String`, `Dynamic Programming` | [Code](./solutions/problems/total_appeal_of_a_string) |
 | 2267 | Check if There Is a Valid Parentheses String Path | `Array`, `Dynamic Programming`, `Matrix`, `Bracket Sequences` | [Code](./solutions/problems/_check_if_there_is_a_valid_parentheses_string_path) |
 | 2484 | Count Palindromic Subsequences | `String`, `Dynamic Programming` | [Code](./solutions/problems/count_palindromic_subsequences) |
 | 2897 | Apply Operations on Array to Maximize Sum of Squares | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [Code](./solutions/problems/apply_operations_on_array_to_maximize_sum_of_squares) |

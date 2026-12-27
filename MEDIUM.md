@@ -1,4 +1,4 @@
-# 🟡 LeetCode Medium Problems (718)
+# 🟡 LeetCode Medium Problems (721)
 
 [Easy Problems 🟢](./EASY.md) | [⬅️ Back to All Problems](./README.md) | [Problems by Topics 📚](./TOPICS.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -443,6 +443,7 @@
 | 1033 | Moving Stones Until Consecutive | `Math`, `Brainteaser` | [Code](./solutions/problems/moving_stones_until_consecutive) |
 | 1034 | Coloring A Border | `Array`, `Depth-First Search`, `Breadth-First Search`, `Matrix` | [Code](./solutions/problems/coloring_a_border) |
 | 1035 | Uncrossed Lines | `Array`, `Dynamic Programming`, `Longest Common Subsequence` | [Code](./solutions/problems/uncrossed_lines) |
+| 1038 | Binary Search Tree to Greater Sum Tree | `Tree`, `Depth-First Search`, `Binary Search Tree`, `Binary Tree` | [Code](./solutions/problems/binary_search_tree_to_greater_sum_tree) |
 | 1040 | Moving Stones Until Consecutive II | `Array`, `Math`, `Sliding Window`, `Sorting` | [Code](./solutions/problems/moving_stones_until_consecutive_ii) |
 | 1041 | Robot Bounded In Circle | `Math`, `String`, `Simulation` | [Code](./solutions/problems/robot_bounded_in_circle) |
 | 1043 | Partition Array for Maximum Sum | `Array`, `Dynamic Programming` | [Code](./solutions/problems/partition_array_for_maximum_sum) |
@@ -451,6 +452,7 @@
 | 1052 | Grumpy Bookstore Owner | `Array`, `Sliding Window` | [Code](./solutions/problems/grumpy_bookstore_owner) |
 | 1053 | Previous Permutation With One Swap | `Array`, `Greedy` | [Code](./solutions/problems/previous_permutation_with_one_swap) |
 | 1054 | Distant Barcodes | `Array`, `Hash Table`, `Greedy`, `Sorting`, `Heap (Priority Queue)`, `Counting` | [Code](./solutions/problems/distant_barcodes) |
+| 1061 | Lexicographically Smallest Equivalent String | `String`, `Union-Find` | [Code](./solutions/problems/lexicographically_smallest_equivalent_string) |
 | 1073 | Adding Two Negabinary Numbers | `Array`, `Math` | [Code](./solutions/problems/adding_two_negabinary_numbers) |
 | 1079 | Letter Tile Possibilities | `Hash Table`, `String`, `Backtracking`, `Counting` | [Code](./solutions/problems/letter_tile_possibilities) |
 | 1081 | Smallest Subsequence of Distinct Characters | `String`, `Stack`, `Greedy`, `Monotonic Stack` | [Code](./solutions/problems/smallest_subsequence_of_distinct_characters) |
@@ -659,6 +661,7 @@
 | 2029 | Stone Game IX | `Array`, `Math`, `Greedy`, `Minimax`, `Counting`, `Game Theory`, `Nim Game`, `Zero-Sum Game` | [Code](./solutions/problems/stone_game_ix) |
 | 2075 | Decode the Slanted Ciphertext | `String`, `Simulation` | [Code](./solutions/problems/decode_the_slanted_ciphertext) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | `String`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/minimum_number_of_food_buckets_to_feed_the_hamsters) |
+| 2104 | Sum of Subarray Ranges | `Array`, `Stack`, `Monotonic Stack` | [Code](./solutions/problems/sum_of_subarray_ranges) |
 | 2126 | Destroying Asteroids | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/destroying_asteroids) |
 | 2161 | Partition Array According to Given Pivot | `Array`, `Two Pointers`, `Simulation` | [Code](./solutions/problems/partition_array_according_to_given_pivot) |
 | 2256 | Minimum Average Difference | `Array`, `Prefix Sum` | [Code](./solutions/problems/minimum_average_difference) |
