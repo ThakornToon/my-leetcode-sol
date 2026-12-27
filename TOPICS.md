@@ -6,14 +6,14 @@
 
 > Click on any topic to jump to its problem list.
 
-[`Array` (758)](#array) · [`String` (342)](#string) · [`Hash Table` (273)](#hash-table) · [`Math` (244)](#math) · [`Dynamic Programming` (240)](#dynamic-programming) · [`Sorting` (197)](#sorting) · [`Greedy` (160)](#greedy) · [`Depth-First Search` (125)](#depth-first-search) · [`Matrix` (118)](#matrix) · [`Two Pointers` (116)](#two-pointers) · [`Binary Search` (113)](#binary-search) · [`Breadth-First Search` (103)](#breadth-first-search) · [`Bit Manipulation` (94)](#bit-manipulation) · [`Tree` (86)](#tree) · [`Binary Tree` (80)](#binary-tree) · [`Stack` (80)](#stack) · [`Prefix Sum` (77)](#prefix-sum) · [`Simulation` (69)](#simulation) · [`Heap (Priority Queue)` (65)](#heap-priority-queue) · [`Sliding Window` (59)](#sliding-window) · [`Backtracking` (56)](#backtracking) · [`Counting` (53)](#counting) · [`Linked List` (43)](#linked-list) · [`Design` (40)](#design) · [`Union-Find` (29)](#union-find) · [`Recursion` (28)](#recursion) · [`Divide and Conquer` (26)](#divide-and-conquer) · [`Monotonic Stack` (26)](#monotonic-stack) · [`Enumeration` (23)](#enumeration) · [`Graph Theory` (22)](#graph-theory) · [`Trie` (21)](#trie) · [`Binary Search Tree` (20)](#binary-search-tree) · [`Geometry` (20)](#geometry) · [`Ordered Set` (20)](#ordered-set) · [`Queue` (18)](#queue) · [`Segment Tree` (17)](#segment-tree) · [`Game Theory` (16)](#game-theory) · [`Memoization` (16)](#memoization) · [`Bracket Sequences` (13)](#bracket-sequences) · [`Bitmask` (12)](#bitmask) · [`Knapsack Problem` (11)](#knapsack-problem) · [`Minimax` (11)](#minimax) · [`Number Theory` (11)](#number-theory) · [`Binary Indexed Tree` (10)](#binary-indexed-tree) · [`Zero-Sum Game` (10)](#zero-sum-game) · [`Greatest Common Divisor` (9)](#greatest-common-divisor) · [`Longest Increasing Subsequence` (9)](#longest-increasing-subsequence) · [`String Matching` (9)](#string-matching) · [`Combinatorics` (8)](#combinatorics) · [`DP on Trees` (8)](#dp-on-trees) · [`Euclidean Algorithm` (8)](#euclidean-algorithm) · [`Brainteaser` (7)](#brainteaser) · [`Hash Function` (7)](#hash-function) · [`Monotonic Queue` (7)](#monotonic-queue) · [`0-1 Knapsack` (6)](#0-1-knapsack) · [`Bucket Sort` (6)](#bucket-sort) · [`Counting Sort` (6)](#counting-sort) · [`Data Stream` (6)](#data-stream) · [`Merge Sort` (6)](#merge-sort) · [`Doubly-Linked List` (5)](#doubly-linked-list) · [`Floyd's Cycle Finding Algorithm` (5)](#floyds-cycle-finding-algorithm) · [`Longest Common Subsequence` (5)](#longest-common-subsequence) · [`Pigeonhole Principle` (5)](#pigeonhole-principle) · [`Probability and Statistics` (5)](#probability-and-statistics) · [`Quickselect` (5)](#quickselect) · [`Quicksort` (5)](#quicksort) · [`Shortest Path` (5)](#shortest-path) · [`Bidirectional Search` (4)](#bidirectional-search) · [`Binary Lifting` (4)](#binary-lifting) · [`Complete Knapsack` (4)](#complete-knapsack) · [`Dijkstra's Algorithm` (4)](#dijkstras-algorithm) · [`Directed Acyclic Graph` (4)](#directed-acyclic-graph) · [`Interactive` (4)](#interactive) · [`Lowest Common Ancestor` (4)](#lowest-common-ancestor) · [`Primality Test` (4)](#primality-test) · [`Prime Factorization` (4)](#prime-factorization) · [`Randomized` (4)](#randomized) · [`Rolling Hash` (4)](#rolling-hash) · [`Topological Sort` (4)](#topological-sort) · [`Treap` (4)](#treap) · [`Z Algorithm` (4)](#z-algorithm) · [`Algorithm X` (3)](#algorithm-x) · [`Bipartite Graph` (3)](#bipartite-graph) · [`Boyer–Moore String-Search Algorithm` (3)](#boyermoore-string-search-algorithm) · [`Bubble Sort` (3)](#bubble-sort) · [`Impartial Game` (3)](#impartial-game) · [`Knuth–Morris–Pratt Algorithm` (3)](#knuthmorrispratt-algorithm) · [`Least Common Multiple` (3)](#least-common-multiple) · [`Meet in the Middle` (3)](#meet-in-the-middle) · [`Nim Game` (3)](#nim-game) · [`Sieve Theory` (3)](#sieve-theory) · [`Sweep Line` (3)](#sweep-line) · [`A* Search` (2)](#a-search) · [`Boyer–Moore Majority Vote Algorithm` (2)](#boyermoore-majority-vote-algorithm) · [`Bézout's Lemma` (2)](#bzouts-lemma) · [`Extended Euclidean Algorithm` (2)](#extended-euclidean-algorithm) · [`Flow Network` (2)](#flow-network) · [`Graph Coloring` (2)](#graph-coloring) · [`Heuristic Search` (2)](#heuristic-search) · [`Inclusion-Exclusion Principle` (2)](#inclusion-exclusion-principle) · [`Iterator` (2)](#iterator) · [`Polygons` (2)](#polygons) · [`Prime Number Sieve` (2)](#prime-number-sieve) · [`Radix Sort` (2)](#radix-sort) · [`Range Minimum/Maximum Query` (2)](#range-minimummaximum-query) · [`Reservoir Sampling` (2)](#reservoir-sampling) · [`Ternary Search` (2)](#ternary-search) · [`Articulation Point` (1)](#articulation-point) · [`Bellman–Ford Algorithm` (1)](#bellmanford-algorithm) · [`Brute-Force Search` (1)](#brute-force-search) · [`Cartesian Tree` (1)](#cartesian-tree) · [`Dancing Links` (1)](#dancing-links) · [`Dinic's Algorithm` (1)](#dinics-algorithm) · [`Edmonds–Karp Algorithm` (1)](#edmondskarp-algorithm) · [`Eulerian Circuit` (1)](#eulerian-circuit) · [`Eulerian Path` (1)](#eulerian-path) · [`Floyd–Warshall Algorithm` (1)](#floydwarshall-algorithm) · [`Hamiltonian Path` (1)](#hamiltonian-path) · [`Hungarian Algorithm` (1)](#hungarian-algorithm) · [`K-D Tree` (1)](#k-d-tree) · [`Kosaraju's Algorithm` (1)](#kosarajus-algorithm) · [`Lexicographically Minimal String Rotation` (1)](#lexicographically-minimal-string-rotation) · [`Linear Algebra` (1)](#linear-algebra) · [`Lyndon Factorization` (1)](#lyndon-factorization) · [`MPM Algorithm` (1)](#mpm-algorithm) · [`Manacher` (1)](#manacher) · [`Matching (Graph)` (1)](#matching-graph) · [`Maximum Flow` (1)](#maximum-flow) · [`Maximum Matching` (1)](#maximum-matching) · [`Minimum Cut` (1)](#minimum-cut) · [`Mixed Knapsack` (1)](#mixed-knapsack) · [`Newton's Method` (1)](#newtons-method) · [`Planar Graph` (1)](#planar-graph) · [`Push-Relabel Algorithm` (1)](#push-relabel-algorithm) · [`Rejection Sampling` (1)](#rejection-sampling) · [`Semi-Eulerian Graph` (1)](#semi-eulerian-graph) · [`Sparse Table` (1)](#sparse-table) · [`Sprague–Grundy Theorem` (1)](#spraguegrundy-theorem) · [`Sqrt Decomposition` (1)](#sqrt-decomposition) · [`Strongly Connected Component` (1)](#strongly-connected-component) · [`Successive Shortest Path Algorithm` (1)](#successive-shortest-path-algorithm) · [`Suffix Array` (1)](#suffix-array) · [`Tarjan's SCC Algorithm` (1)](#tarjans-scc-algorithm) · [`Timsort` (1)](#timsort) · [`Tournament Sort` (1)](#tournament-sort)
+[`Array` (765)](#array) · [`String` (344)](#string) · [`Hash Table` (273)](#hash-table) · [`Math` (245)](#math) · [`Dynamic Programming` (242)](#dynamic-programming) · [`Sorting` (197)](#sorting) · [`Greedy` (160)](#greedy) · [`Depth-First Search` (128)](#depth-first-search) · [`Matrix` (120)](#matrix) · [`Two Pointers` (117)](#two-pointers) · [`Binary Search` (113)](#binary-search) · [`Breadth-First Search` (104)](#breadth-first-search) · [`Bit Manipulation` (94)](#bit-manipulation) · [`Tree` (89)](#tree) · [`Binary Tree` (83)](#binary-tree) · [`Stack` (82)](#stack) · [`Prefix Sum` (77)](#prefix-sum) · [`Simulation` (69)](#simulation) · [`Heap (Priority Queue)` (65)](#heap-priority-queue) · [`Sliding Window` (59)](#sliding-window) · [`Backtracking` (56)](#backtracking) · [`Counting` (53)](#counting) · [`Linked List` (45)](#linked-list) · [`Design` (40)](#design) · [`Union-Find` (29)](#union-find) · [`Monotonic Stack` (28)](#monotonic-stack) · [`Recursion` (28)](#recursion) · [`Divide and Conquer` (26)](#divide-and-conquer) · [`Enumeration` (24)](#enumeration) · [`Graph Theory` (22)](#graph-theory) · [`Binary Search Tree` (21)](#binary-search-tree) · [`Trie` (21)](#trie) · [`Geometry` (20)](#geometry) · [`Ordered Set` (20)](#ordered-set) · [`Queue` (18)](#queue) · [`Segment Tree` (17)](#segment-tree) · [`Game Theory` (16)](#game-theory) · [`Memoization` (16)](#memoization) · [`Bracket Sequences` (13)](#bracket-sequences) · [`Bitmask` (12)](#bitmask) · [`Knapsack Problem` (11)](#knapsack-problem) · [`Minimax` (11)](#minimax) · [`Number Theory` (11)](#number-theory) · [`Binary Indexed Tree` (10)](#binary-indexed-tree) · [`Zero-Sum Game` (10)](#zero-sum-game) · [`Greatest Common Divisor` (9)](#greatest-common-divisor) · [`Longest Increasing Subsequence` (9)](#longest-increasing-subsequence) · [`String Matching` (9)](#string-matching) · [`Combinatorics` (8)](#combinatorics) · [`DP on Trees` (8)](#dp-on-trees) · [`Euclidean Algorithm` (8)](#euclidean-algorithm) · [`Brainteaser` (7)](#brainteaser) · [`Hash Function` (7)](#hash-function) · [`Monotonic Queue` (7)](#monotonic-queue) · [`0-1 Knapsack` (6)](#0-1-knapsack) · [`Bucket Sort` (6)](#bucket-sort) · [`Counting Sort` (6)](#counting-sort) · [`Data Stream` (6)](#data-stream) · [`Merge Sort` (6)](#merge-sort) · [`Doubly-Linked List` (5)](#doubly-linked-list) · [`Floyd's Cycle Finding Algorithm` (5)](#floyds-cycle-finding-algorithm) · [`Longest Common Subsequence` (5)](#longest-common-subsequence) · [`Pigeonhole Principle` (5)](#pigeonhole-principle) · [`Probability and Statistics` (5)](#probability-and-statistics) · [`Quickselect` (5)](#quickselect) · [`Quicksort` (5)](#quicksort) · [`Shortest Path` (5)](#shortest-path) · [`Bidirectional Search` (4)](#bidirectional-search) · [`Binary Lifting` (4)](#binary-lifting) · [`Complete Knapsack` (4)](#complete-knapsack) · [`Dijkstra's Algorithm` (4)](#dijkstras-algorithm) · [`Directed Acyclic Graph` (4)](#directed-acyclic-graph) · [`Interactive` (4)](#interactive) · [`Lowest Common Ancestor` (4)](#lowest-common-ancestor) · [`Primality Test` (4)](#primality-test) · [`Prime Factorization` (4)](#prime-factorization) · [`Randomized` (4)](#randomized) · [`Rolling Hash` (4)](#rolling-hash) · [`Topological Sort` (4)](#topological-sort) · [`Treap` (4)](#treap) · [`Z Algorithm` (4)](#z-algorithm) · [`Algorithm X` (3)](#algorithm-x) · [`Bipartite Graph` (3)](#bipartite-graph) · [`Boyer–Moore String-Search Algorithm` (3)](#boyermoore-string-search-algorithm) · [`Bubble Sort` (3)](#bubble-sort) · [`Impartial Game` (3)](#impartial-game) · [`Knuth–Morris–Pratt Algorithm` (3)](#knuthmorrispratt-algorithm) · [`Least Common Multiple` (3)](#least-common-multiple) · [`Meet in the Middle` (3)](#meet-in-the-middle) · [`Nim Game` (3)](#nim-game) · [`Sieve Theory` (3)](#sieve-theory) · [`Sweep Line` (3)](#sweep-line) · [`A* Search` (2)](#a-search) · [`Boyer–Moore Majority Vote Algorithm` (2)](#boyermoore-majority-vote-algorithm) · [`Bézout's Lemma` (2)](#bzouts-lemma) · [`Extended Euclidean Algorithm` (2)](#extended-euclidean-algorithm) · [`Flow Network` (2)](#flow-network) · [`Graph Coloring` (2)](#graph-coloring) · [`Heuristic Search` (2)](#heuristic-search) · [`Inclusion-Exclusion Principle` (2)](#inclusion-exclusion-principle) · [`Iterator` (2)](#iterator) · [`Polygons` (2)](#polygons) · [`Prime Number Sieve` (2)](#prime-number-sieve) · [`Radix Sort` (2)](#radix-sort) · [`Range Minimum/Maximum Query` (2)](#range-minimummaximum-query) · [`Reservoir Sampling` (2)](#reservoir-sampling) · [`Ternary Search` (2)](#ternary-search) · [`Articulation Point` (1)](#articulation-point) · [`Bellman–Ford Algorithm` (1)](#bellmanford-algorithm) · [`Brute-Force Search` (1)](#brute-force-search) · [`Cartesian Tree` (1)](#cartesian-tree) · [`Dancing Links` (1)](#dancing-links) · [`Dinic's Algorithm` (1)](#dinics-algorithm) · [`Edmonds–Karp Algorithm` (1)](#edmondskarp-algorithm) · [`Eulerian Circuit` (1)](#eulerian-circuit) · [`Eulerian Path` (1)](#eulerian-path) · [`Floyd–Warshall Algorithm` (1)](#floydwarshall-algorithm) · [`Hamiltonian Path` (1)](#hamiltonian-path) · [`Hungarian Algorithm` (1)](#hungarian-algorithm) · [`K-D Tree` (1)](#k-d-tree) · [`Kosaraju's Algorithm` (1)](#kosarajus-algorithm) · [`Lexicographically Minimal String Rotation` (1)](#lexicographically-minimal-string-rotation) · [`Linear Algebra` (1)](#linear-algebra) · [`Lyndon Factorization` (1)](#lyndon-factorization) · [`MPM Algorithm` (1)](#mpm-algorithm) · [`Manacher` (1)](#manacher) · [`Matching (Graph)` (1)](#matching-graph) · [`Maximum Flow` (1)](#maximum-flow) · [`Maximum Matching` (1)](#maximum-matching) · [`Minimum Cut` (1)](#minimum-cut) · [`Mixed Knapsack` (1)](#mixed-knapsack) · [`Newton's Method` (1)](#newtons-method) · [`Planar Graph` (1)](#planar-graph) · [`Push-Relabel Algorithm` (1)](#push-relabel-algorithm) · [`Rejection Sampling` (1)](#rejection-sampling) · [`Semi-Eulerian Graph` (1)](#semi-eulerian-graph) · [`Sparse Table` (1)](#sparse-table) · [`Sprague–Grundy Theorem` (1)](#spraguegrundy-theorem) · [`Sqrt Decomposition` (1)](#sqrt-decomposition) · [`Strongly Connected Component` (1)](#strongly-connected-component) · [`Successive Shortest Path Algorithm` (1)](#successive-shortest-path-algorithm) · [`Suffix Array` (1)](#suffix-array) · [`Tarjan's SCC Algorithm` (1)](#tarjans-scc-algorithm) · [`Timsort` (1)](#timsort) · [`Tournament Sort` (1)](#tournament-sort)
 
 ---
 
-### <a id="array"></a>Array (758)
+### <a id="array"></a>Array (765)
 
 <details>
-<summary><b>View 758 problems</b></summary>
+<summary><b>View 765 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -400,11 +400,13 @@
 | 1004 | Max Consecutive Ones III | Medium | [Code](./solutions/problems/max_consecutive_ones_iii) |
 | 1005 | Maximize Sum Of Array After K Negations | Easy | [Code](./solutions/problems/maximize_sum_of_array_after_k_negations) |
 | 1007 | Minimum Domino Rotations For Equal Row | Medium | [Code](./solutions/problems/minimum_domino_rotations_for_equal_row) |
+| 1008 | Construct Binary Search Tree from Preorder Traversal | Medium | [Code](./solutions/problems/construct_binary_search_tree_from_preorder_traversal) |
 | 1010 | Pairs of Songs With Total Durations Divisible by 60 | Medium | [Code](./solutions/problems/pairs_of_songs_with_total_durations_divisible_by_60) |
 | 1011 | Capacity To Ship Packages Within D Days | Medium | [Code](./solutions/problems/capacity_to_ship_packages_within_d_days) |
 | 1013 | Partition Array Into Three Parts With Equal Sum | Easy | [Code](./solutions/problems/partition_array_into_three_parts_with_equal_sum) |
 | 1014 | Best Sightseeing Pair | Medium | [Code](./solutions/problems/best_sightseeing_pair) |
 | 1018 | Binary Prefix Divisible By 5 | Easy | [Code](./solutions/problems/binary_prefix_divisible_by_5) |
+| 1019 | Next Greater Node In Linked List | Medium | [Code](./solutions/problems/next_greater_node_in_linked_list) |
 | 1020 | Number of Enclaves | Medium | [Code](./solutions/problems/number_of_enclaves) |
 | 1023 | Camelcase Matching | Medium | [Code](./solutions/problems/camelcase_matching) |
 | 1024 | Video Stitching | Medium | [Code](./solutions/problems/video_stitching) |
@@ -682,13 +684,16 @@
 | 1886 | Determine Whether Matrix Can Be Obtained By Rotation | Easy | [Code](./solutions/problems/determine_whether_matrix_can_be_obtained_by_rotation) |
 | 1895 | Largest Magic Square | Medium | [Code](./solutions/problems/largest_magic_square) |
 | 1914 | Cyclically Rotating a Grid | Medium | [Code](./solutions/problems/cyclically_rotating_a_grid) |
+| 1961 | Check If String Is a Prefix of Array | Easy | [Code](./solutions/problems/check_if_string_is_a_prefix_of_array) |
 | 1967 | Number of Strings That Appear as Substrings in Word | Easy | [Code](./solutions/problems/number_of_strings_that_appear_as_substrings_in_word) |
 | 1975 | Maximum Matrix Sum | Medium | [Code](./solutions/problems/maximum_matrix_sum) |
 | 1980 | Find Unique Binary String | Medium | [Code](./solutions/problems/find_unique_binary_string) |
 | 1984 | Minimum Difference Between Highest and Lowest of K Scores | Easy | [Code](./solutions/problems/minimum_difference_between_highest_and_lowest_of_k_scores) |
+| 1992 | Find All Groups of Farmland | Medium | [Code](./solutions/problems/find_all_groups_of_farmland) |
 | 2022 | Convert 1D Array Into 2D Array | Easy | [Code](./solutions/problems/convert_1d_array_into_2d_array) |
 | 2029 | Stone Game IX | Medium | [Code](./solutions/problems/stone_game_ix) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | [Code](./solutions/problems/two_furthest_houses_with_different_colors) |
+| 2088 | Count Fertile Pyramids in a Land | Hard | [Code](./solutions/problems/count_fertile_pyramids_in_a_land) |
 | 2089 | Find Target Indices After Sorting Array | Easy | [Code](./solutions/problems/find_target_indices_after_sorting_array) |
 | 2097 | Valid Arrangement of Pairs | Hard | [Code](./solutions/problems/valid_arrangement_of_pairs) |
 | 2126 | Destroying Asteroids | Medium | [Code](./solutions/problems/destroying_asteroids) |
@@ -764,11 +769,13 @@
 | 3727 | Maximum Alternating Sum of Squares | Medium | [Code](./solutions/problems/maximum_alternating_sum_of_squares) |
 | 3732 | Maximum Product of Three Elements After One Replacement | Medium | [Code](./solutions/problems/maximum_product_of_three_elements_after_one_replacement) |
 | 3736 | Minimum Moves to Equal Array Elements III | Easy | [Code](./solutions/problems/minimum_moves_to_equal_array_elements_iii) |
+| 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Medium | [Code](./solutions/problems/longest_non-decreasing_subarray_after_replacing_at_most_one_element) |
 | 3740 | Minimum Distance Between Three Equal Elements I | Easy | [Code](./solutions/problems/minimum_distance_between_three_equal_elements_i) |
 | 3741 | Minimum Distance Between Three Equal Elements II | Medium | [Code](./solutions/problems/minimum_distance_between_three_equal_elements_ii) |
 | 3742 | Maximum Path Score in a Grid | Medium | [Code](./solutions/problems/maximum_path_score_in_a_grid) |
 | 3761 | Minimum Absolute Distance Between Mirror Pairs | Medium | [Code](./solutions/problems/minimum_absolute_distance_between_mirror_pairs) |
 | 3838 | Weighted Word Mapping | Easy | [Code](./solutions/problems/weighted_word_mapping) |
+| 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Medium | [Code](./solutions/problems/longest_arithmetic_sequence_after_changing_at_most_one_element) |
 | 3882 | Minimum XOR Path in a Grid | Medium | [Code](./solutions/problems/minimum_xor_path_in_a_grid) |
 | 3886 | Sum of Sortable Integers | Hard | [Code](./solutions/problems/sum_of_sortable_integers) |
 | 3934 | Smallest Unique Subarray | Hard | [Code](./solutions/problems/smallest_unique_subarray) |
@@ -780,10 +787,10 @@
 
 </details>
 
-### <a id="string"></a>String (342)
+### <a id="string"></a>String (344)
 
 <details>
-<summary><b>View 342 problems</b></summary>
+<summary><b>View 344 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -982,6 +989,7 @@
 | 1016 | Binary String With Substrings Representing 1 To N | Medium | [Code](./solutions/problems/binary_string_with_substrings_representing_1_to_n) |
 | 1021 | Remove Outermost Parentheses | Easy | [Code](./solutions/problems/remove_outermost_parentheses) |
 | 1023 | Camelcase Matching | Medium | [Code](./solutions/problems/camelcase_matching) |
+| 1028 | Recover a Tree From Preorder Traversal | Hard | [Code](./solutions/problems/recover_a_tree_from_preorder_traversal) |
 | 1041 | Robot Bounded In Circle | Medium | [Code](./solutions/problems/robot_bounded_in_circle) |
 | 1047 | Remove All Adjacent Duplicates In String | Easy | [Code](./solutions/problems/remove_all_adjacent_duplicates_in_string) |
 | 1048 | Longest String Chain | Medium | [Code](./solutions/problems/longest_string_chain) |
@@ -1100,6 +1108,7 @@
 | 1844 | Replace All Digits with Characters | Easy | [Code](./solutions/problems/replace_all_digits_with_characters) |
 | 1871 | Jump Game VII | Medium | [Code](./solutions/problems/jump_game_vii) |
 | 1927 | Sum Game | Medium | [Code](./solutions/problems/sum_game) |
+| 1961 | Check If String Is a Prefix of Array | Easy | [Code](./solutions/problems/check_if_string_is_a_prefix_of_array) |
 | 1967 | Number of Strings That Appear as Substrings in Word | Easy | [Code](./solutions/problems/number_of_strings_that_appear_as_substrings_in_word) |
 | 1980 | Find Unique Binary String | Medium | [Code](./solutions/problems/find_unique_binary_string) |
 | 2075 | Decode the Slanted Ciphertext | Medium | [Code](./solutions/problems/decode_the_slanted_ciphertext) |
@@ -1419,10 +1428,10 @@
 
 </details>
 
-### <a id="math"></a>Math (244)
+### <a id="math"></a>Math (245)
 
 <details>
-<summary><b>View 244 problems</b></summary>
+<summary><b>View 245 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -1601,6 +1610,7 @@
 | 1266 | Minimum Time Visiting All Points | Easy | [Code](./solutions/problems/minimum_time_visiting_all_points) |
 | 1276 | Number of Burgers with No Waste of Ingredients | Medium | [Code](./solutions/problems/number_of_burgers_with_no_waste_of_ingredients) |
 | 1281 | Subtract the Product and Sum of Digits of an Integer | Easy | [Code](./solutions/problems/subtract_the_product_and_sum_of_digits_of_an_integer) |
+| 1290 | Convert Binary Number in a Linked List to Integer | Easy | [Code](./solutions/problems/convert_binary_number_in_a_linked_list_to_integer) |
 | 1295 | Find Numbers with Even Number of Digits | Easy | [Code](./solutions/problems/find_numbers_with_even_number_of_digits) |
 | 1304 | Find N Unique Integers Sum up to Zero | Easy | [Code](./solutions/problems/find_n_unique_integers_sum_up_to_zero) |
 | 1317 | Convert Integer to the Sum of Two No-Zero Integers | Easy | [Code](./solutions/problems/convert_integer_to_the_sum_of_two_no-zero_integers) |
@@ -1675,10 +1685,10 @@
 
 </details>
 
-### <a id="dynamic-programming"></a>Dynamic Programming (240)
+### <a id="dynamic-programming"></a>Dynamic Programming (242)
 
 <details>
-<summary><b>View 240 problems</b></summary>
+<summary><b>View 242 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -1904,6 +1914,7 @@
 | 1871 | Jump Game VII | Medium | [Code](./solutions/problems/jump_game_vii) |
 | 1872 | Stone Game VIII | Hard | [Code](./solutions/problems/stone_game_viii) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | [Code](./solutions/problems/minimum_number_of_food_buckets_to_feed_the_hamsters) |
+| 2088 | Count Fertile Pyramids in a Land | Hard | [Code](./solutions/problems/count_fertile_pyramids_in_a_land) |
 | 2267 | Check if There Is a Valid Parentheses String Path | Hard | [Code](./solutions/problems/_check_if_there_is_a_valid_parentheses_string_path) |
 | 2484 | Count Palindromic Subsequences | Hard | [Code](./solutions/problems/count_palindromic_subsequences) |
 | 2770 | Maximum Number of Jumps to Reach the Last Index | Medium | [Code](./solutions/problems/maximum_number_of_jumps_to_reach_the_last_index) |
@@ -1917,6 +1928,7 @@
 | 3665 | Twisted Mirror Path Count | Medium | [Code](./solutions/problems/twisted_mirror_path_count) |
 | 3693 | Climbing Stairs II | Medium | [Code](./solutions/problems/climbing_stairs_ii) |
 | 3699 | Number of ZigZag Arrays I | Hard | [Code](./solutions/problems/number_of_zigzag_arrays_i) |
+| 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Medium | [Code](./solutions/problems/longest_non-decreasing_subarray_after_replacing_at_most_one_element) |
 | 3742 | Maximum Path Score in a Grid | Medium | [Code](./solutions/problems/maximum_path_score_in_a_grid) |
 | 3751 | Total Waviness of Numbers in Range I | Medium | [Code](./solutions/problems/total_waviness_of_numbers_in_range_i) |
 | 3753 | Total Waviness of Numbers in Range II | Hard | [Code](./solutions/problems/total_waviness_of_numbers_in_range_ii) |
@@ -2308,10 +2320,10 @@
 
 </details>
 
-### <a id="depth-first-search"></a>Depth-First Search (125)
+### <a id="depth-first-search"></a>Depth-First Search (128)
 
 <details>
-<summary><b>View 125 problems</b></summary>
+<summary><b>View 128 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -2421,6 +2433,8 @@
 | 993 | Cousins in Binary Tree | Easy | [Code](./solutions/problems/cousins_in_binary_tree) |
 | 1020 | Number of Enclaves | Medium | [Code](./solutions/problems/number_of_enclaves) |
 | 1022 | Sum of Root To Leaf Binary Numbers | Easy | [Code](./solutions/problems/sum_of_root_to_leaf_binary_numbers) |
+| 1026 | Maximum Difference Between Node and Ancestor | Medium | [Code](./solutions/problems/maximum_difference_between_node_and_ancestor) |
+| 1028 | Recover a Tree From Preorder Traversal | Hard | [Code](./solutions/problems/recover_a_tree_from_preorder_traversal) |
 | 1034 | Coloring A Border | Medium | [Code](./solutions/problems/coloring_a_border) |
 | 1036 | Escape a Large Maze | Hard | [Code](./solutions/problems/escape_a_large_maze) |
 | 1123 | Lowest Common Ancestor of Deepest Leaves | Medium | [Code](./solutions/problems/lowest_common_ancestor_of_deepest_leaves) |
@@ -2436,6 +2450,7 @@
 | 1625 | Lexicographically Smallest String After Applying Operations | Medium | [Code](./solutions/problems/lexicographically_smallest_string_after_applying_operations) |
 | 1631 | Path With Minimum Effort | Medium | [Code](./solutions/problems/path_with_minimum_effort) |
 | 1743 | Restore the Array From Adjacent Pairs | Medium | [Code](./solutions/problems/restore_the_array_from_adjacent_pairs) |
+| 1992 | Find All Groups of Farmland | Medium | [Code](./solutions/problems/find_all_groups_of_farmland) |
 | 2097 | Valid Arrangement of Pairs | Hard | [Code](./solutions/problems/valid_arrangement_of_pairs) |
 | 2596 | Check Knight Tour Configuration | Medium | [Code](./solutions/problems/check_knight_tour_configuration) |
 | 3331 | Find Subtree Sizes After Changes | Medium | [Code](./solutions/problems/find_subtree_sizes_after_changes) |
@@ -2445,10 +2460,10 @@
 
 </details>
 
-### <a id="matrix"></a>Matrix (118)
+### <a id="matrix"></a>Matrix (120)
 
 <details>
-<summary><b>View 118 problems</b></summary>
+<summary><b>View 120 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -2556,7 +2571,9 @@
 | 1895 | Largest Magic Square | Medium | [Code](./solutions/problems/largest_magic_square) |
 | 1914 | Cyclically Rotating a Grid | Medium | [Code](./solutions/problems/cyclically_rotating_a_grid) |
 | 1975 | Maximum Matrix Sum | Medium | [Code](./solutions/problems/maximum_matrix_sum) |
+| 1992 | Find All Groups of Farmland | Medium | [Code](./solutions/problems/find_all_groups_of_farmland) |
 | 2022 | Convert 1D Array Into 2D Array | Easy | [Code](./solutions/problems/convert_1d_array_into_2d_array) |
+| 2088 | Count Fertile Pyramids in a Land | Hard | [Code](./solutions/problems/count_fertile_pyramids_in_a_land) |
 | 2267 | Check if There Is a Valid Parentheses String Path | Hard | [Code](./solutions/problems/_check_if_there_is_a_valid_parentheses_string_path) |
 | 2596 | Check Knight Tour Configuration | Medium | [Code](./solutions/problems/check_knight_tour_configuration) |
 | 2906 | Construct Product Matrix | Medium | [Code](./solutions/problems/construct_product_matrix) |
@@ -2575,10 +2592,10 @@
 
 </details>
 
-### <a id="two-pointers"></a>Two Pointers (116)
+### <a id="two-pointers"></a>Two Pointers (117)
 
 <details>
-<summary><b>View 116 problems</b></summary>
+<summary><b>View 117 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -2690,6 +2707,7 @@
 | 1855 | Maximum Distance Between a Pair of Values | Medium | [Code](./solutions/problems/maximum_distance_between_a_pair_of_values) |
 | 1861 | Rotating the Box | Medium | [Code](./solutions/problems/rotating_the_box) |
 | 1877 | Minimize Maximum Pair Sum in Array | Medium | [Code](./solutions/problems/minimize_maximum_pair_sum_in_array) |
+| 1961 | Check If String Is a Prefix of Array | Easy | [Code](./solutions/problems/check_if_string_is_a_prefix_of_array) |
 | 2161 | Partition Array According to Given Pivot | Medium | [Code](./solutions/problems/partition_array_according_to_given_pivot) |
 | 2540 | Minimum Common Value | Easy | [Code](./solutions/problems/minimum_common_value) |
 | 2911 | Minimum Changes to Make K Semi-palindromes | Hard | [Code](./solutions/problems/minimum_changes_to_make_k_semi-palindromes) |
@@ -2828,10 +2846,10 @@
 
 </details>
 
-### <a id="breadth-first-search"></a>Breadth-First Search (103)
+### <a id="breadth-first-search"></a>Breadth-First Search (104)
 
 <details>
-<summary><b>View 103 problems</b></summary>
+<summary><b>View 104 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -2935,6 +2953,7 @@
 | 1631 | Path With Minimum Effort | Medium | [Code](./solutions/problems/path_with_minimum_effort) |
 | 1654 | Minimum Jumps to Reach Home | Medium | [Code](./solutions/problems/minimum_jumps_to_reach_home) |
 | 1765 | Map of Highest Peak | Medium | [Code](./solutions/problems/map_of_highest_peak) |
+| 1992 | Find All Groups of Farmland | Medium | [Code](./solutions/problems/find_all_groups_of_farmland) |
 | 2596 | Check Knight Tour Configuration | Medium | [Code](./solutions/problems/check_knight_tour_configuration) |
 | 3619 | Count Islands With Total Value Divisible by K | Medium | [Code](./solutions/problems/count_islands_with_total_value_divisible_by_k) |
 | 3629 | Minimum Jumps to Reach End via Prime Teleportation | Medium | [Code](./solutions/problems/minimum_jumps_to_reach_end_via_prime_teleportation) |
@@ -3049,10 +3068,10 @@
 
 </details>
 
-### <a id="tree"></a>Tree (86)
+### <a id="tree"></a>Tree (89)
 
 <details>
-<summary><b>View 86 problems</b></summary>
+<summary><b>View 89 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3138,7 +3157,10 @@
 | 988 | Smallest String Starting From Leaf | Medium | [Code](./solutions/problems/smallest_string_starting_from_leaf) |
 | 993 | Cousins in Binary Tree | Easy | [Code](./solutions/problems/cousins_in_binary_tree) |
 | 998 | Maximum Binary Tree II | Medium | [Code](./solutions/problems/maximum_binary_tree_ii) |
+| 1008 | Construct Binary Search Tree from Preorder Traversal | Medium | [Code](./solutions/problems/construct_binary_search_tree_from_preorder_traversal) |
 | 1022 | Sum of Root To Leaf Binary Numbers | Easy | [Code](./solutions/problems/sum_of_root_to_leaf_binary_numbers) |
+| 1026 | Maximum Difference Between Node and Ancestor | Medium | [Code](./solutions/problems/maximum_difference_between_node_and_ancestor) |
+| 1028 | Recover a Tree From Preorder Traversal | Hard | [Code](./solutions/problems/recover_a_tree_from_preorder_traversal) |
 | 1123 | Lowest Common Ancestor of Deepest Leaves | Medium | [Code](./solutions/problems/lowest_common_ancestor_of_deepest_leaves) |
 | 1161 | Maximum Level Sum of a Binary Tree | Medium | [Code](./solutions/problems/maximum_level_sum_of_a_binary_tree) |
 | 3331 | Find Subtree Sizes After Changes | Medium | [Code](./solutions/problems/find_subtree_sizes_after_changes) |
@@ -3147,10 +3169,10 @@
 
 </details>
 
-### <a id="binary-tree"></a>Binary Tree (80)
+### <a id="binary-tree"></a>Binary Tree (83)
 
 <details>
-<summary><b>View 80 problems</b></summary>
+<summary><b>View 83 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3231,7 +3253,10 @@
 | 988 | Smallest String Starting From Leaf | Medium | [Code](./solutions/problems/smallest_string_starting_from_leaf) |
 | 993 | Cousins in Binary Tree | Easy | [Code](./solutions/problems/cousins_in_binary_tree) |
 | 998 | Maximum Binary Tree II | Medium | [Code](./solutions/problems/maximum_binary_tree_ii) |
+| 1008 | Construct Binary Search Tree from Preorder Traversal | Medium | [Code](./solutions/problems/construct_binary_search_tree_from_preorder_traversal) |
 | 1022 | Sum of Root To Leaf Binary Numbers | Easy | [Code](./solutions/problems/sum_of_root_to_leaf_binary_numbers) |
+| 1026 | Maximum Difference Between Node and Ancestor | Medium | [Code](./solutions/problems/maximum_difference_between_node_and_ancestor) |
+| 1028 | Recover a Tree From Preorder Traversal | Hard | [Code](./solutions/problems/recover_a_tree_from_preorder_traversal) |
 | 1123 | Lowest Common Ancestor of Deepest Leaves | Medium | [Code](./solutions/problems/lowest_common_ancestor_of_deepest_leaves) |
 | 1161 | Maximum Level Sum of a Binary Tree | Medium | [Code](./solutions/problems/maximum_level_sum_of_a_binary_tree) |
 
@@ -3239,10 +3264,10 @@
 
 </details>
 
-### <a id="stack"></a>Stack (80)
+### <a id="stack"></a>Stack (82)
 
 <details>
-<summary><b>View 80 problems</b></summary>
+<summary><b>View 82 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3303,6 +3328,8 @@
 | 975 | Odd Even Jump | Hard | [Code](./solutions/problems/odd_even_jump) |
 | 1003 | Check If Word Is Valid After Substitutions | Medium | [Code](./solutions/problems/check_if_word_is_valid_after_substitutions) |
 | 1006 | Clumsy Factorial | Medium | [Code](./solutions/problems/clumsy_factorial) |
+| 1008 | Construct Binary Search Tree from Preorder Traversal | Medium | [Code](./solutions/problems/construct_binary_search_tree_from_preorder_traversal) |
+| 1019 | Next Greater Node In Linked List | Medium | [Code](./solutions/problems/next_greater_node_in_linked_list) |
 | 1021 | Remove Outermost Parentheses | Easy | [Code](./solutions/problems/remove_outermost_parentheses) |
 | 1047 | Remove All Adjacent Duplicates In String | Easy | [Code](./solutions/problems/remove_all_adjacent_duplicates_in_string) |
 | 1081 | Smallest Subsequence of Distinct Characters | Medium | [Code](./solutions/problems/smallest_subsequence_of_distinct_characters) |
@@ -3782,10 +3809,10 @@
 
 </details>
 
-### <a id="linked-list"></a>Linked List (43)
+### <a id="linked-list"></a>Linked List (45)
 
 <details>
-<summary><b>View 43 problems</b></summary>
+<summary><b>View 45 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -3831,6 +3858,8 @@
 | 725 | Split Linked List in Parts | Medium | [Code](./solutions/problems/split_linked_list_in_parts) |
 | 817 | Linked List Components | Medium | [Code](./solutions/problems/linked_list_components) |
 | 876 | Middle of the Linked List | Easy | [Code](./solutions/problems/middle_of_the_linked_list) |
+| 1019 | Next Greater Node In Linked List | Medium | [Code](./solutions/problems/next_greater_node_in_linked_list) |
+| 1290 | Convert Binary Number in a Linked List to Integer | Easy | [Code](./solutions/problems/convert_binary_number_in_a_linked_list_to_integer) |
 | 3507 | Minimum Pair Removal to Sort Array I | Easy | [Code](./solutions/problems/minimum_pair_removal_to_sort_array_i) |
 
 [⬆️ Back to Top](#quick-navigation)
@@ -3930,6 +3959,46 @@
 
 </details>
 
+### <a id="monotonic-stack"></a>Monotonic Stack (28)
+
+<details>
+<summary><b>View 28 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 42 | Trapping Rain Water | Hard | [Code](./solutions/problems/trapping_rain_water) |
+| 84 | Largest Rectangle in Histogram | Hard | [Code](./solutions/problems/largest_rectangle_in_histogram) |
+| 85 | Maximal Rectangle | Hard | [Code](./solutions/problems/maximal_rectangle) |
+| 316 | Remove Duplicate Letters | Medium | [Code](./solutions/problems/remove_duplicate_letters) |
+| 321 | Create Maximum Number | Hard | [Code](./solutions/problems/create_maximum_number) |
+| 402 | Remove K Digits | Medium | [Code](./solutions/problems/remove_k_digits) |
+| 456 | 132 Pattern | Medium | [Code](./solutions/problems/132_pattern) |
+| 496 | Next Greater Element I | Easy | [Code](./solutions/problems/next_greater_element_i) |
+| 503 | Next Greater Element II | Medium | [Code](./solutions/problems/next_greater_element_ii) |
+| 581 | Shortest Unsorted Continuous Subarray | Medium | [Code](./solutions/problems/shortest_unsorted_continuous_subarray) |
+| 654 | Maximum Binary Tree | Medium | [Code](./solutions/problems/maximum_binary_tree) |
+| 739 | Daily Temperatures | Medium | [Code](./solutions/problems/daily_temperatures) |
+| 768 | Max Chunks To Make Sorted II | Hard | [Code](./solutions/problems/max_chunks_to_make_sorted_ii) |
+| 769 | Max Chunks To Make Sorted | Medium | [Code](./solutions/problems/max_chunks_to_make_sorted) |
+| 853 | Car Fleet | Medium | [Code](./solutions/problems/car_fleet) |
+| 901 | Online Stock Span | Medium | [Code](./solutions/problems/online_stock_span) |
+| 907 | Sum of Subarray Minimums | Medium | [Code](./solutions/problems/sum_of_subarray_minimums) |
+| 962 | Maximum Width Ramp | Medium | [Code](./solutions/problems/maximum_width_ramp) |
+| 975 | Odd Even Jump | Hard | [Code](./solutions/problems/odd_even_jump) |
+| 1008 | Construct Binary Search Tree from Preorder Traversal | Medium | [Code](./solutions/problems/construct_binary_search_tree_from_preorder_traversal) |
+| 1019 | Next Greater Node In Linked List | Medium | [Code](./solutions/problems/next_greater_node_in_linked_list) |
+| 1081 | Smallest Subsequence of Distinct Characters | Medium | [Code](./solutions/problems/smallest_subsequence_of_distinct_characters) |
+| 1124 | Longest Well-Performing Interval | Medium | [Code](./solutions/problems/longest_well-performing_interval) |
+| 1475 | Final Prices With a Special Discount in a Shop | Easy | [Code](./solutions/problems/final_prices_with_a_special_discount_in_a_shop) |
+| 1504 | Count Submatrices With All Ones | Medium | [Code](./solutions/problems/count_submatrices_with_all_ones) |
+| 1526 | Minimum Number of Increments on Subarrays to Form a Target Array | Hard | [Code](./solutions/problems/minimum_number_of_increments_on_subarrays_to_form_a_target_array) |
+| 1673 | Find the Most Competitive Subsequence | Medium | [Code](./solutions/problems/find_the_most_competitive_subsequence) |
+| 3420 | Count Non-Decreasing Subarrays After K Operations | Hard | [Code](./solutions/problems/count_non-decreasing_subarrays_after_k_operations) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
 ### <a id="recursion"></a>Recursion (28)
 
 <details>
@@ -4008,48 +4077,10 @@
 
 </details>
 
-### <a id="monotonic-stack"></a>Monotonic Stack (26)
+### <a id="enumeration"></a>Enumeration (24)
 
 <details>
-<summary><b>View 26 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 42 | Trapping Rain Water | Hard | [Code](./solutions/problems/trapping_rain_water) |
-| 84 | Largest Rectangle in Histogram | Hard | [Code](./solutions/problems/largest_rectangle_in_histogram) |
-| 85 | Maximal Rectangle | Hard | [Code](./solutions/problems/maximal_rectangle) |
-| 316 | Remove Duplicate Letters | Medium | [Code](./solutions/problems/remove_duplicate_letters) |
-| 321 | Create Maximum Number | Hard | [Code](./solutions/problems/create_maximum_number) |
-| 402 | Remove K Digits | Medium | [Code](./solutions/problems/remove_k_digits) |
-| 456 | 132 Pattern | Medium | [Code](./solutions/problems/132_pattern) |
-| 496 | Next Greater Element I | Easy | [Code](./solutions/problems/next_greater_element_i) |
-| 503 | Next Greater Element II | Medium | [Code](./solutions/problems/next_greater_element_ii) |
-| 581 | Shortest Unsorted Continuous Subarray | Medium | [Code](./solutions/problems/shortest_unsorted_continuous_subarray) |
-| 654 | Maximum Binary Tree | Medium | [Code](./solutions/problems/maximum_binary_tree) |
-| 739 | Daily Temperatures | Medium | [Code](./solutions/problems/daily_temperatures) |
-| 768 | Max Chunks To Make Sorted II | Hard | [Code](./solutions/problems/max_chunks_to_make_sorted_ii) |
-| 769 | Max Chunks To Make Sorted | Medium | [Code](./solutions/problems/max_chunks_to_make_sorted) |
-| 853 | Car Fleet | Medium | [Code](./solutions/problems/car_fleet) |
-| 901 | Online Stock Span | Medium | [Code](./solutions/problems/online_stock_span) |
-| 907 | Sum of Subarray Minimums | Medium | [Code](./solutions/problems/sum_of_subarray_minimums) |
-| 962 | Maximum Width Ramp | Medium | [Code](./solutions/problems/maximum_width_ramp) |
-| 975 | Odd Even Jump | Hard | [Code](./solutions/problems/odd_even_jump) |
-| 1081 | Smallest Subsequence of Distinct Characters | Medium | [Code](./solutions/problems/smallest_subsequence_of_distinct_characters) |
-| 1124 | Longest Well-Performing Interval | Medium | [Code](./solutions/problems/longest_well-performing_interval) |
-| 1475 | Final Prices With a Special Discount in a Shop | Easy | [Code](./solutions/problems/final_prices_with_a_special_discount_in_a_shop) |
-| 1504 | Count Submatrices With All Ones | Medium | [Code](./solutions/problems/count_submatrices_with_all_ones) |
-| 1526 | Minimum Number of Increments on Subarrays to Form a Target Array | Hard | [Code](./solutions/problems/minimum_number_of_increments_on_subarrays_to_form_a_target_array) |
-| 1673 | Find the Most Competitive Subsequence | Medium | [Code](./solutions/problems/find_the_most_competitive_subsequence) |
-| 3420 | Count Non-Decreasing Subarrays After K Operations | Hard | [Code](./solutions/problems/count_non-decreasing_subarrays_after_k_operations) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
-### <a id="enumeration"></a>Enumeration (23)
-
-<details>
-<summary><b>View 23 problems</b></summary>
+<summary><b>View 24 problems</b></summary>
 
 | No | Name | Difficulty | Code Link |
 | :---: | :--- | :---: | :---: |
@@ -4075,6 +4106,7 @@
 | 3546 | Equal Sum Grid Partition I | Medium | [Code](./solutions/problems/equal_sum_grid_partition_i) |
 | 3713 | Longest Balanced Substring I | Medium | [Code](./solutions/problems/longest_balanced_substring_i) |
 | 3751 | Total Waviness of Numbers in Range I | Medium | [Code](./solutions/problems/total_waviness_of_numbers_in_range_i) |
+| 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Medium | [Code](./solutions/problems/longest_arithmetic_sequence_after_changing_at_most_one_element) |
 | 3886 | Sum of Sortable Integers | Hard | [Code](./solutions/problems/sum_of_sortable_integers) |
 
 [⬆️ Back to Top](#quick-navigation)
@@ -4115,6 +4147,39 @@
 
 </details>
 
+### <a id="binary-search-tree"></a>Binary Search Tree (21)
+
+<details>
+<summary><b>View 21 problems</b></summary>
+
+| No | Name | Difficulty | Code Link |
+| :---: | :--- | :---: | :---: |
+| 98 | Validate Binary Search Tree | Medium | [Code](./solutions/problems/validate_binary_search_tree) |
+| 99 | Recover Binary Search Tree | Medium | [Code](./solutions/problems/recover_binary_search_tree) |
+| 108 | Convert Sorted Array to Binary Search Tree | Easy | [Code](./solutions/problems/convert_sorted_array_to_binary_search_tree) |
+| 109 | Convert Sorted List to Binary Search Tree | Medium | [Code](./solutions/problems/convert_sorted_list_to_binary_search_tree) |
+| 173 | Binary Search Tree Iterator | Medium | [Code](./solutions/problems/binary_search_tree_iterator) |
+| 230 | Kth Smallest Element in a BST | Medium | [Code](./solutions/problems/kth_smallest_element_in_a_bst) |
+| 235 | Lowest Common Ancestor of a Binary Search Tree | Medium | [Code](./solutions/problems/lowest_common_ancestor_of_a_binary_search_tree) |
+| 449 | Serialize and Deserialize BST | Medium | [Code](./solutions/problems/serialize_and_deserialize_bst) |
+| 450 | Delete Node in a BST | Medium | [Code](./solutions/problems/delete_node_in_a_bst) |
+| 501 | Find Mode in Binary Search Tree | Easy | [Code](./solutions/problems/find_mode_in_binary_search_tree) |
+| 530 | Minimum Absolute Difference in BST | Easy | [Code](./solutions/problems/minimum_absolute_difference_in_bst) |
+| 538 | Convert BST to Greater Tree | Medium | [Code](./solutions/problems/convert_bst_to_greater_tree) |
+| 653 | Two Sum IV - Input is a BST | Easy | [Code](./solutions/problems/two_sum_iv_-_input_is_a_bst) |
+| 669 | Trim a Binary Search Tree | Medium | [Code](./solutions/problems/trim_a_binary_search_tree) |
+| 700 | Search in a Binary Search Tree | Easy | [Code](./solutions/problems/search_in_a_binary_search_tree) |
+| 701 | Insert into a Binary Search Tree | Medium | [Code](./solutions/problems/insert_into_a_binary_search_tree) |
+| 703 | Kth Largest Element in a Stream | Easy | [Code](./solutions/problems/kth_largest_element_in_a_stream) |
+| 783 | Minimum Distance Between BST Nodes | Easy | [Code](./solutions/problems/minimum_distance_between_bst_nodes) |
+| 897 | Increasing Order Search Tree | Easy | [Code](./solutions/problems/increasing_order_search_tree) |
+| 938 | Range Sum of BST | Easy | [Code](./solutions/problems/range_sum_of_bst) |
+| 1008 | Construct Binary Search Tree from Preorder Traversal | Medium | [Code](./solutions/problems/construct_binary_search_tree_from_preorder_traversal) |
+
+[⬆️ Back to Top](#quick-navigation)
+
+</details>
+
 ### <a id="trie"></a>Trie (21)
 
 <details>
@@ -4143,38 +4208,6 @@
 | 2452 | Words Within Two Edits of Dictionary | Medium | [Code](./solutions/problems/words_within_two_edits_of_dictionary) |
 | 3043 | Find the Length of the Longest Common Prefix | Medium | [Code](./solutions/problems/find_the_length_of_the_longest_common_prefix) |
 | 3093 | Longest Common Suffix Queries | Hard | [Code](./solutions/problems/longest_common_suffix_queries) |
-
-[⬆️ Back to Top](#quick-navigation)
-
-</details>
-
-### <a id="binary-search-tree"></a>Binary Search Tree (20)
-
-<details>
-<summary><b>View 20 problems</b></summary>
-
-| No | Name | Difficulty | Code Link |
-| :---: | :--- | :---: | :---: |
-| 98 | Validate Binary Search Tree | Medium | [Code](./solutions/problems/validate_binary_search_tree) |
-| 99 | Recover Binary Search Tree | Medium | [Code](./solutions/problems/recover_binary_search_tree) |
-| 108 | Convert Sorted Array to Binary Search Tree | Easy | [Code](./solutions/problems/convert_sorted_array_to_binary_search_tree) |
-| 109 | Convert Sorted List to Binary Search Tree | Medium | [Code](./solutions/problems/convert_sorted_list_to_binary_search_tree) |
-| 173 | Binary Search Tree Iterator | Medium | [Code](./solutions/problems/binary_search_tree_iterator) |
-| 230 | Kth Smallest Element in a BST | Medium | [Code](./solutions/problems/kth_smallest_element_in_a_bst) |
-| 235 | Lowest Common Ancestor of a Binary Search Tree | Medium | [Code](./solutions/problems/lowest_common_ancestor_of_a_binary_search_tree) |
-| 449 | Serialize and Deserialize BST | Medium | [Code](./solutions/problems/serialize_and_deserialize_bst) |
-| 450 | Delete Node in a BST | Medium | [Code](./solutions/problems/delete_node_in_a_bst) |
-| 501 | Find Mode in Binary Search Tree | Easy | [Code](./solutions/problems/find_mode_in_binary_search_tree) |
-| 530 | Minimum Absolute Difference in BST | Easy | [Code](./solutions/problems/minimum_absolute_difference_in_bst) |
-| 538 | Convert BST to Greater Tree | Medium | [Code](./solutions/problems/convert_bst_to_greater_tree) |
-| 653 | Two Sum IV - Input is a BST | Easy | [Code](./solutions/problems/two_sum_iv_-_input_is_a_bst) |
-| 669 | Trim a Binary Search Tree | Medium | [Code](./solutions/problems/trim_a_binary_search_tree) |
-| 700 | Search in a Binary Search Tree | Easy | [Code](./solutions/problems/search_in_a_binary_search_tree) |
-| 701 | Insert into a Binary Search Tree | Medium | [Code](./solutions/problems/insert_into_a_binary_search_tree) |
-| 703 | Kth Largest Element in a Stream | Easy | [Code](./solutions/problems/kth_largest_element_in_a_stream) |
-| 783 | Minimum Distance Between BST Nodes | Easy | [Code](./solutions/problems/minimum_distance_between_bst_nodes) |
-| 897 | Increasing Order Search Tree | Easy | [Code](./solutions/problems/increasing_order_search_tree) |
-| 938 | Range Sum of BST | Easy | [Code](./solutions/problems/range_sum_of_bst) |
 
 [⬆️ Back to Top](#quick-navigation)
 

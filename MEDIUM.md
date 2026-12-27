@@ -1,4 +1,4 @@
-# 🟡 LeetCode Medium Problems (712)
+# 🟡 LeetCode Medium Problems (718)
 
 [Easy Problems 🟢](./EASY.md) | [⬅️ Back to All Problems](./README.md) | [Problems by Topics 📚](./TOPICS.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -425,15 +425,18 @@
 | 1004 | Max Consecutive Ones III | `Array`, `Binary Search`, `Sliding Window`, `Prefix Sum` | [Code](./solutions/problems/max_consecutive_ones_iii) |
 | 1006 | Clumsy Factorial | `Math`, `Stack`, `Simulation` | [Code](./solutions/problems/clumsy_factorial) |
 | 1007 | Minimum Domino Rotations For Equal Row | `Array`, `Greedy` | [Code](./solutions/problems/minimum_domino_rotations_for_equal_row) |
+| 1008 | Construct Binary Search Tree from Preorder Traversal | `Array`, `Stack`, `Tree`, `Binary Search Tree`, `Monotonic Stack`, `Binary Tree` | [Code](./solutions/problems/construct_binary_search_tree_from_preorder_traversal) |
 | 1010 | Pairs of Songs With Total Durations Divisible by 60 | `Array`, `Hash Table`, `Counting` | [Code](./solutions/problems/pairs_of_songs_with_total_durations_divisible_by_60) |
 | 1011 | Capacity To Ship Packages Within D Days | `Array`, `Binary Search` | [Code](./solutions/problems/capacity_to_ship_packages_within_d_days) |
 | 1014 | Best Sightseeing Pair | `Array`, `Dynamic Programming` | [Code](./solutions/problems/best_sightseeing_pair) |
 | 1015 | Smallest Integer Divisible by K | `Hash Table`, `Math`, `Pigeonhole Principle` | [Code](./solutions/problems/smallest_integer_divisible_by_k) |
 | 1016 | Binary String With Substrings Representing 1 To N | `Hash Table`, `String`, `Bit Manipulation`, `Sliding Window` | [Code](./solutions/problems/binary_string_with_substrings_representing_1_to_n) |
 | 1017 | Convert to Base -2 | `Math` | [Code](./solutions/problems/convert_to_base_-2) |
+| 1019 | Next Greater Node In Linked List | `Array`, `Linked List`, `Stack`, `Monotonic Stack` | [Code](./solutions/problems/next_greater_node_in_linked_list) |
 | 1020 | Number of Enclaves | `Array`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Matrix` | [Code](./solutions/problems/number_of_enclaves) |
 | 1023 | Camelcase Matching | `Array`, `Two Pointers`, `String`, `Trie`, `String Matching` | [Code](./solutions/problems/camelcase_matching) |
 | 1024 | Video Stitching | `Array`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/video_stitching) |
+| 1026 | Maximum Difference Between Node and Ancestor | `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/maximum_difference_between_node_and_ancestor) |
 | 1027 | Longest Arithmetic Subsequence | `Array`, `Hash Table`, `Binary Search`, `Dynamic Programming` | [Code](./solutions/problems/longest_arithmetic_subsequence) |
 | 1029 | Two City Scheduling | `Array`, `Greedy`, `Sorting`, `Hungarian Algorithm`, `Successive Shortest Path Algorithm` | [Code](./solutions/problems/two_city_scheduling) |
 | 1031 | Maximum Sum of Two Non-Overlapping Subarrays | `Array`, `Dynamic Programming`, `Sliding Window` | [Code](./solutions/problems/maximum_sum_of_two_non-overlapping_subarrays) |
@@ -652,6 +655,7 @@
 | 1927 | Sum Game | `Math`, `String`, `Greedy`, `Game Theory` | [Code](./solutions/problems/sum_game) |
 | 1975 | Maximum Matrix Sum | `Array`, `Greedy`, `Matrix` | [Code](./solutions/problems/maximum_matrix_sum) |
 | 1980 | Find Unique Binary String | `Array`, `Hash Table`, `String`, `Backtracking` | [Code](./solutions/problems/find_unique_binary_string) |
+| 1992 | Find All Groups of Farmland | `Array`, `Depth-First Search`, `Breadth-First Search`, `Matrix` | [Code](./solutions/problems/find_all_groups_of_farmland) |
 | 2029 | Stone Game IX | `Array`, `Math`, `Greedy`, `Minimax`, `Counting`, `Game Theory`, `Nim Game`, `Zero-Sum Game` | [Code](./solutions/problems/stone_game_ix) |
 | 2075 | Decode the Slanted Ciphertext | `String`, `Simulation` | [Code](./solutions/problems/decode_the_slanted_ciphertext) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | `String`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/minimum_number_of_food_buckets_to_feed_the_hamsters) |
@@ -704,12 +708,14 @@
 | 3723 | Maximize Sum of Squares of Digits | `Math`, `Greedy` | [Code](./solutions/problems/maximize_sum_of_squares_of_digits) |
 | 3727 | Maximum Alternating Sum of Squares | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/maximum_alternating_sum_of_squares) |
 | 3732 | Maximum Product of Three Elements After One Replacement | `Array`, `Math`, `Greedy`, `Sorting` | [Code](./solutions/problems/maximum_product_of_three_elements_after_one_replacement) |
+| 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | `Array`, `Dynamic Programming` | [Code](./solutions/problems/longest_non-decreasing_subarray_after_replacing_at_most_one_element) |
 | 3741 | Minimum Distance Between Three Equal Elements II | `Array`, `Hash Table` | [Code](./solutions/problems/minimum_distance_between_three_equal_elements_ii) |
 | 3742 | Maximum Path Score in a Grid | `Array`, `Dynamic Programming`, `Matrix` | [Code](./solutions/problems/maximum_path_score_in_a_grid) |
 | 3751 | Total Waviness of Numbers in Range I | `Math`, `Dynamic Programming`, `Enumeration` | [Code](./solutions/problems/total_waviness_of_numbers_in_range_i) |
 | 3761 | Minimum Absolute Distance Between Mirror Pairs | `Array`, `Hash Table`, `Math` | [Code](./solutions/problems/minimum_absolute_distance_between_mirror_pairs) |
 | 3789 | Minimum Cost to Acquire Required Items | `Math`, `Greedy` | [Code](./solutions/problems/minimum_cost_to_acquire_required_items) |
 | 3863 | Minimum Operations to Sort a String | `String` | [Code](./solutions/problems/minimum_operations_to_sort_a_string) |
+| 3872 | Longest Arithmetic Sequence After Changing At Most One Element | `Array`, `Enumeration` | [Code](./solutions/problems/longest_arithmetic_sequence_after_changing_at_most_one_element) |
 | 3882 | Minimum XOR Path in a Grid | `Array`, `Dynamic Programming`, `Bit Manipulation`, `Matrix` | [Code](./solutions/problems/minimum_xor_path_in_a_grid) |
 | 3942 | Minimum Operations to Sort a Permutation | `Array` | [Code](./solutions/problems/minimum_operations_to_sort_a_permutation) |
 | 3946 | Maximum Number of Items From Sale I | `Array`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/maximum_number_of_items_from_sale_i) |

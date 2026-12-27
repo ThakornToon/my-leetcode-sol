@@ -1,4 +1,4 @@
-# 🟢 LeetCode Easy Problems (370)
+# 🟢 LeetCode Easy Problems (372)
 
 [⬅️ Back to All Problems](./README.md) | [Problems by Topics 📚](./TOPICS.md) | [Medium Problems 🟡](./MEDIUM.md) | [Hard Problems 🔴](./HARD.md)
 
@@ -238,6 +238,7 @@
 | 1275 | Find Winner on a Tic Tac Toe Game | `Array`, `Hash Table`, `Matrix`, `Simulation` | [Code](./solutions/problems/find_winner_on_a_tic_tac_toe_game) |
 | 1281 | Subtract the Product and Sum of Digits of an Integer | `Math` | [Code](./solutions/problems/subtract_the_product_and_sum_of_digits_of_an_integer) |
 | 1287 | Element Appearing More Than 25% In Sorted Array | `Array` | [Code](./solutions/problems/element_appearing_more_than_25%25_in_sorted_array) |
+| 1290 | Convert Binary Number in a Linked List to Integer | `Linked List`, `Math` | [Code](./solutions/problems/convert_binary_number_in_a_linked_list_to_integer) |
 | 1295 | Find Numbers with Even Number of Digits | `Array`, `Math` | [Code](./solutions/problems/find_numbers_with_even_number_of_digits) |
 | 1299 | Replace Elements with Greatest Element on Right Side | `Array` | [Code](./solutions/problems/replace_elements_with_greatest_element_on_right_side) |
 | 1304 | Find N Unique Integers Sum up to Zero | `Array`, `Math` | [Code](./solutions/problems/find_n_unique_integers_sum_up_to_zero) |
@@ -334,6 +335,7 @@
 | 1844 | Replace All Digits with Characters | `String` | [Code](./solutions/problems/replace_all_digits_with_characters) |
 | 1848 | Minimum Distance to the Target Element | `Array` | [Code](./solutions/problems/minimum_distance_to_the_target_element) |
 | 1886 | Determine Whether Matrix Can Be Obtained By Rotation | `Array`, `Matrix` | [Code](./solutions/problems/determine_whether_matrix_can_be_obtained_by_rotation) |
+| 1961 | Check If String Is a Prefix of Array | `Array`, `Two Pointers`, `String` | [Code](./solutions/problems/check_if_string_is_a_prefix_of_array) |
 | 1967 | Number of Strings That Appear as Substrings in Word | `Array`, `String` | [Code](./solutions/problems/number_of_strings_that_appear_as_substrings_in_word) |
 | 1984 | Minimum Difference Between Highest and Lowest of K Scores | `Array`, `Sliding Window`, `Sorting` | [Code](./solutions/problems/minimum_difference_between_highest_and_lowest_of_k_scores) |
 | 2022 | Convert 1D Array Into 2D Array | `Array`, `Matrix`, `Simulation` | [Code](./solutions/problems/convert_1d_array_into_2d_array) |

@@ -5,7 +5,7 @@
 
 - [📖 My LeetCode Journey](#my-leetcode-journey)
 - [📂 Browse Problems by Category](#browse-problems)
-- [📋 All Solved Problems (1303 Problems)](#all-solved-problems)
+- [📋 All Solved Problems (1313 Problems)](#all-solved-problems)
 - [⚙️ How to Set This Up Yourself](#how-to-set-this-up-yourself)
 
 ---
@@ -27,16 +27,16 @@
 
 ### <a id="browse-problems"></a>📂 Browse Problems
 
-- 🟢 **[Easy Problems (370)](./EASY.md)**
-- 🟡 **[Medium Problems (712)](./MEDIUM.md)**
-- 🔴 **[Hard Problems (221)](./HARD.md)**
+- 🟢 **[Easy Problems (372)](./EASY.md)**
+- 🟡 **[Medium Problems (718)](./MEDIUM.md)**
+- 🔴 **[Hard Problems (223)](./HARD.md)**
 - 📚 **[Problems by Topics (145 Topics)](./TOPICS.md)**
 
 [⬆️ Back to Contents](#contents)
 
 ---
 
-### <a id="all-solved-problems"></a>📋 All Solved Problems (1303 Problems)
+### <a id="all-solved-problems"></a>📋 All Solved Problems (1313 Problems)
 
 | No | Name | Difficulty | Topics | Code Link |
 | :---: | :--- | :---: | :--- | :---: |
@@ -787,6 +787,7 @@
 | 1005 | Maximize Sum Of Array After K Negations | Easy | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/maximize_sum_of_array_after_k_negations) |
 | 1006 | Clumsy Factorial | Medium | `Math`, `Stack`, `Simulation` | [Code](./solutions/problems/clumsy_factorial) |
 | 1007 | Minimum Domino Rotations For Equal Row | Medium | `Array`, `Greedy` | [Code](./solutions/problems/minimum_domino_rotations_for_equal_row) |
+| 1008 | Construct Binary Search Tree from Preorder Traversal | Medium | `Array`, `Stack`, `Tree`, `Binary Search Tree`, `Monotonic Stack`, `Binary Tree` | [Code](./solutions/problems/construct_binary_search_tree_from_preorder_traversal) |
 | 1009 | Complement of Base 10 Integer | Easy | `Bit Manipulation` | [Code](./solutions/problems/complement_of_base_10_integer) |
 | 1010 | Pairs of Songs With Total Durations Divisible by 60 | Medium | `Array`, `Hash Table`, `Counting` | [Code](./solutions/problems/pairs_of_songs_with_total_durations_divisible_by_60) |
 | 1011 | Capacity To Ship Packages Within D Days | Medium | `Array`, `Binary Search` | [Code](./solutions/problems/capacity_to_ship_packages_within_d_days) |
@@ -797,13 +798,16 @@
 | 1016 | Binary String With Substrings Representing 1 To N | Medium | `Hash Table`, `String`, `Bit Manipulation`, `Sliding Window` | [Code](./solutions/problems/binary_string_with_substrings_representing_1_to_n) |
 | 1017 | Convert to Base -2 | Medium | `Math` | [Code](./solutions/problems/convert_to_base_-2) |
 | 1018 | Binary Prefix Divisible By 5 | Easy | `Array`, `Bit Manipulation` | [Code](./solutions/problems/binary_prefix_divisible_by_5) |
+| 1019 | Next Greater Node In Linked List | Medium | `Array`, `Linked List`, `Stack`, `Monotonic Stack` | [Code](./solutions/problems/next_greater_node_in_linked_list) |
 | 1020 | Number of Enclaves | Medium | `Array`, `Depth-First Search`, `Breadth-First Search`, `Union-Find`, `Matrix` | [Code](./solutions/problems/number_of_enclaves) |
 | 1021 | Remove Outermost Parentheses | Easy | `String`, `Stack`, `Bracket Sequences` | [Code](./solutions/problems/remove_outermost_parentheses) |
 | 1022 | Sum of Root To Leaf Binary Numbers | Easy | `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/sum_of_root_to_leaf_binary_numbers) |
 | 1023 | Camelcase Matching | Medium | `Array`, `Two Pointers`, `String`, `Trie`, `String Matching` | [Code](./solutions/problems/camelcase_matching) |
 | 1024 | Video Stitching | Medium | `Array`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/video_stitching) |
 | 1025 | Divisor Game | Easy | `Math`, `Dynamic Programming`, `Brainteaser`, `Game Theory`, `Impartial Game` | [Code](./solutions/problems/divisor_game) |
+| 1026 | Maximum Difference Between Node and Ancestor | Medium | `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/maximum_difference_between_node_and_ancestor) |
 | 1027 | Longest Arithmetic Subsequence | Medium | `Array`, `Hash Table`, `Binary Search`, `Dynamic Programming` | [Code](./solutions/problems/longest_arithmetic_subsequence) |
+| 1028 | Recover a Tree From Preorder Traversal | Hard | `String`, `Tree`, `Depth-First Search`, `Binary Tree` | [Code](./solutions/problems/recover_a_tree_from_preorder_traversal) |
 | 1029 | Two City Scheduling | Medium | `Array`, `Greedy`, `Sorting`, `Hungarian Algorithm`, `Successive Shortest Path Algorithm` | [Code](./solutions/problems/two_city_scheduling) |
 | 1030 | Matrix Cells in Distance Order | Easy | `Array`, `Math`, `Geometry`, `Sorting`, `Matrix` | [Code](./solutions/problems/matrix_cells_in_distance_order) |
 | 1031 | Maximum Sum of Two Non-Overlapping Subarrays | Medium | `Array`, `Dynamic Programming`, `Sliding Window` | [Code](./solutions/problems/maximum_sum_of_two_non-overlapping_subarrays) |
@@ -920,6 +924,7 @@
 | 1287 | Element Appearing More Than 25% In Sorted Array | Easy | `Array` | [Code](./solutions/problems/element_appearing_more_than_25%25_in_sorted_array) |
 | 1288 | Remove Covered Intervals | Medium | `Array`, `Sorting` | [Code](./solutions/problems/remove_covered_intervals) |
 | 1289 | Minimum Falling Path Sum II | Hard | `Array`, `Dynamic Programming`, `Matrix` | [Code](./solutions/problems/minimum_falling_path_sum_ii) |
+| 1290 | Convert Binary Number in a Linked List to Integer | Easy | `Linked List`, `Math` | [Code](./solutions/problems/convert_binary_number_in_a_linked_list_to_integer) |
 | 1291 | Sequential Digits | Medium | `Enumeration` | [Code](./solutions/problems/sequential_digits) |
 | 1292 | Maximum Side Length of a Square with Sum Less than or Equal to Threshold | Medium | `Array`, `Binary Search`, `Matrix`, `Prefix Sum` | [Code](./solutions/problems/maximum_side_length_of_a_square_with_sum_less_than_or_equal_to_threshold) |
 | 1293 | Shortest Path in a Grid with Obstacles Elimination | Hard | `Array`, `Breadth-First Search`, `Matrix` | [Code](./solutions/problems/shortest_path_in_a_grid_with_obstacles_elimination) |
@@ -1219,16 +1224,19 @@
 | 1895 | Largest Magic Square | Medium | `Array`, `Matrix`, `Prefix Sum` | [Code](./solutions/problems/largest_magic_square) |
 | 1914 | Cyclically Rotating a Grid | Medium | `Array`, `Matrix`, `Simulation` | [Code](./solutions/problems/cyclically_rotating_a_grid) |
 | 1927 | Sum Game | Medium | `Math`, `String`, `Greedy`, `Game Theory` | [Code](./solutions/problems/sum_game) |
+| 1961 | Check If String Is a Prefix of Array | Easy | `Array`, `Two Pointers`, `String` | [Code](./solutions/problems/check_if_string_is_a_prefix_of_array) |
 | 1967 | Number of Strings That Appear as Substrings in Word | Easy | `Array`, `String` | [Code](./solutions/problems/number_of_strings_that_appear_as_substrings_in_word) |
 | 1975 | Maximum Matrix Sum | Medium | `Array`, `Greedy`, `Matrix` | [Code](./solutions/problems/maximum_matrix_sum) |
 | 1980 | Find Unique Binary String | Medium | `Array`, `Hash Table`, `String`, `Backtracking` | [Code](./solutions/problems/find_unique_binary_string) |
 | 1984 | Minimum Difference Between Highest and Lowest of K Scores | Easy | `Array`, `Sliding Window`, `Sorting` | [Code](./solutions/problems/minimum_difference_between_highest_and_lowest_of_k_scores) |
+| 1992 | Find All Groups of Farmland | Medium | `Array`, `Depth-First Search`, `Breadth-First Search`, `Matrix` | [Code](./solutions/problems/find_all_groups_of_farmland) |
 | 2022 | Convert 1D Array Into 2D Array | Easy | `Array`, `Matrix`, `Simulation` | [Code](./solutions/problems/convert_1d_array_into_2d_array) |
 | 2029 | Stone Game IX | Medium | `Array`, `Math`, `Greedy`, `Minimax`, `Counting`, `Game Theory`, `Nim Game`, `Zero-Sum Game` | [Code](./solutions/problems/stone_game_ix) |
 | 2075 | Decode the Slanted Ciphertext | Medium | `String`, `Simulation` | [Code](./solutions/problems/decode_the_slanted_ciphertext) |
 | 2076 | Process Restricted Friend Requests | Hard | `Union-Find`, `Graph Theory` | [Code](./solutions/problems/process_restricted_friend_requests) |
 | 2078 | Two Furthest Houses With Different Colors | Easy | `Array`, `Greedy` | [Code](./solutions/problems/two_furthest_houses_with_different_colors) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Medium | `String`, `Dynamic Programming`, `Greedy` | [Code](./solutions/problems/minimum_number_of_food_buckets_to_feed_the_hamsters) |
+| 2088 | Count Fertile Pyramids in a Land | Hard | `Array`, `Dynamic Programming`, `Matrix` | [Code](./solutions/problems/count_fertile_pyramids_in_a_land) |
 | 2089 | Find Target Indices After Sorting Array | Easy | `Array`, `Binary Search`, `Sorting` | [Code](./solutions/problems/find_target_indices_after_sorting_array) |
 | 2097 | Valid Arrangement of Pairs | Hard | `Array`, `Depth-First Search`, `Graph Theory`, `Eulerian Circuit`, `Eulerian Path`, `Semi-Eulerian Graph` | [Code](./solutions/problems/valid_arrangement_of_pairs) |
 | 2124 | Check if All A's Appears Before All B's | Easy | `String` | [Code](./solutions/problems/check_if_all_a%27s_appears_before_all_b%27s) |
@@ -1323,6 +1331,7 @@
 | 3727 | Maximum Alternating Sum of Squares | Medium | `Array`, `Greedy`, `Sorting` | [Code](./solutions/problems/maximum_alternating_sum_of_squares) |
 | 3732 | Maximum Product of Three Elements After One Replacement | Medium | `Array`, `Math`, `Greedy`, `Sorting` | [Code](./solutions/problems/maximum_product_of_three_elements_after_one_replacement) |
 | 3736 | Minimum Moves to Equal Array Elements III | Easy | `Array`, `Math` | [Code](./solutions/problems/minimum_moves_to_equal_array_elements_iii) |
+| 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Medium | `Array`, `Dynamic Programming` | [Code](./solutions/problems/longest_non-decreasing_subarray_after_replacing_at_most_one_element) |
 | 3740 | Minimum Distance Between Three Equal Elements I | Easy | `Array`, `Hash Table` | [Code](./solutions/problems/minimum_distance_between_three_equal_elements_i) |
 | 3741 | Minimum Distance Between Three Equal Elements II | Medium | `Array`, `Hash Table` | [Code](./solutions/problems/minimum_distance_between_three_equal_elements_ii) |
 | 3742 | Maximum Path Score in a Grid | Medium | `Array`, `Dynamic Programming`, `Matrix` | [Code](./solutions/problems/maximum_path_score_in_a_grid) |
@@ -1333,6 +1342,7 @@
 | 3789 | Minimum Cost to Acquire Required Items | Medium | `Math`, `Greedy` | [Code](./solutions/problems/minimum_cost_to_acquire_required_items) |
 | 3838 | Weighted Word Mapping | Easy | `Array`, `String`, `Simulation` | [Code](./solutions/problems/weighted_word_mapping) |
 | 3863 | Minimum Operations to Sort a String | Medium | `String` | [Code](./solutions/problems/minimum_operations_to_sort_a_string) |
+| 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Medium | `Array`, `Enumeration` | [Code](./solutions/problems/longest_arithmetic_sequence_after_changing_at_most_one_element) |
 | 3882 | Minimum XOR Path in a Grid | Medium | `Array`, `Dynamic Programming`, `Bit Manipulation`, `Matrix` | [Code](./solutions/problems/minimum_xor_path_in_a_grid) |
 | 3884 | First Matching Character From Both Ends | Easy | `Two Pointers`, `String` | [Code](./solutions/problems/first_matching_character_from_both_ends) |
 | 3886 | Sum of Sortable Integers | Hard | `Array`, `Math`, `Sorting`, `Enumeration` | [Code](./solutions/problems/sum_of_sortable_integers) |
