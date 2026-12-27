@@ -31,6 +31,9 @@ jobs:
           leetcode-csrf-token: ${{ secrets.CSRFTOKEN }}
           destination-folder: "solutions"
 
+      - name: Pull synced solutions
+        run: git pull --ff-only origin main
+
       - name: Generate README files
         run: python generate_readme.py
 
